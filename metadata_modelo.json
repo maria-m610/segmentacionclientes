@@ -1,0 +1,132 @@
+{
+  "proyecto": "AndesRetail - Segmentación de clientes (K-means sobre RFM)",
+  "fecha": "2026-12-05",
+  "registros_iniciales": 1212,
+  "registros_finales": 1196,
+  "limpieza": [
+    {
+      "motivo": "Recencia negativa o igual a 999 (valor imposible o código de «sin dato»)",
+      "registros": 2
+    },
+    {
+      "motivo": "Gasto <= 0 o ticket promedio > 1.000 USD (error de captura)",
+      "registros": 3
+    },
+    {
+      "motivo": "Cliente duplicado (mismo CustomerID y mismos datos)",
+      "registros": 11
+    }
+  ],
+  "imputacion": {
+    "Puntaje_Satisfaccion": "mediana = 4.1",
+    "Canal_Principal": "moda = App Móvil"
+  },
+  "variables_clustering": [
+    "Recencia_Dias",
+    "Frecuencia_Compras",
+    "Gasto_Total_USD"
+  ],
+  "transformacion": "Yeo-Johnson (normalización) + StandardScaler (escalamiento)",
+  "codificacion": "OneHotEncoder en Pais, Categoria_Favorita y Canal_Principal (se usa para comparar y caracterizar; no entra al modelo final)",
+  "comparacion_variables_silueta": [
+    {
+      "Variables que entran a la distancia": "RFM (3 numéricas)",
+      "Columnas": 3,
+      "Silueta con k = 4": 0.4912
+    },
+    {
+      "Variables que entran a la distancia": "RFM + categóricas codificadas",
+      "Columnas": 16,
+      "Silueta con k = 4": 0.1915
+    },
+    {
+      "Variables que entran a la distancia": "7 variables numéricas",
+      "Columnas": 7,
+      "Silueta con k = 4": 0.2619
+    },
+    {
+      "Variables que entran a la distancia": "Todas: 7 numéricas + categóricas codificadas",
+      "Columnas": 20,
+      "Silueta con k = 4": 0.1758
+    }
+  ],
+  "k": 4,
+  "silueta_final": 0.4912,
+  "metricas_k": [
+    {
+      "k": 2,
+      "Inercia": 1941.928,
+      "Silueta": 0.3981,
+      "Calinski-Harabasz": 1012.0921,
+      "Davies-Bouldin": 0.9591,
+      "Estabilidad (ARI)": 0.9693
+    },
+    {
+      "k": 3,
+      "Inercia": 1075.2964,
+      "Silueta": 0.4426,
+      "Calinski-Harabasz": 1393.8873,
+      "Davies-Bouldin": 0.792,
+      "Estabilidad (ARI)": 0.9754
+    },
+    {
+      "k": 4,
+      "Inercia": 687.7342,
+      "Silueta": 0.4912,
+      "Calinski-Harabasz": 1675.6072,
+      "Davies-Bouldin": 0.675,
+      "Estabilidad (ARI)": 0.9928
+    },
+    {
+      "k": 5,
+      "Inercia": 577.0866,
+      "Silueta": 0.4797,
+      "Calinski-Harabasz": 1553.492,
+      "Davies-Bouldin": 0.7495,
+      "Estabilidad (ARI)": 0.9882
+    },
+    {
+      "k": 6,
+      "Inercia": 500.7297,
+      "Silueta": 0.4522,
+      "Calinski-Harabasz": 1467.3993,
+      "Davies-Bouldin": 0.7554,
+      "Estabilidad (ARI)": 0.9597
+    },
+    {
+      "k": 7,
+      "Inercia": 432.5382,
+      "Silueta": 0.4259,
+      "Calinski-Harabasz": 1445.6698,
+      "Davies-Bouldin": 0.8039,
+      "Estabilidad (ARI)": 0.919
+    },
+    {
+      "k": 8,
+      "Inercia": 373.0624,
+      "Silueta": 0.4013,
+      "Calinski-Harabasz": 1462.5457,
+      "Davies-Bouldin": 0.8861,
+      "Estabilidad (ARI)": 0.945
+    }
+  ],
+  "rangos_validos": {
+    "Recencia_Dias": "mayor o igual a 0 (999 es un código de sin dato)",
+    "Frecuencia_Compras": [
+      1,
+      200
+    ],
+    "Gasto_Total_USD": [
+      1,
+      10000
+    ],
+    "ticket_promedio_maximo": 1000
+  },
+  "versiones": {
+    "python": "3.13.18",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0"
+  }
+}

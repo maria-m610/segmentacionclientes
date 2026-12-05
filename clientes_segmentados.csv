@@ -1,0 +1,1197 @@
+CustomerID,Pais,Categoria_Favorita,Canal_Principal,Antiguedad_Meses,Recencia_Dias,Frecuencia_Compras,Gasto_Total_USD,Articulos_Por_Orden,Descuento_Promedio_Pct,Puntaje_Satisfaccion,Cluster,Segmento,PC1,PC2,PC3
+CLI-10801,Perú,Salud y Belleza,App Móvil,37,13,17,2756.68,3.5,18.8,4.7,0,Campeones VIP,2.2598,-0.2205,-0.1677
+CLI-10677,Chile,Hogar y Decoración,Web Desktop,15,10,10,560.48,1.8,4.0,4.1,3,Clientes Leales Activos,0.7363,-0.8315,0.2811
+CLI-10043,Colombia,Moda y Accesorios,Social Commerce,4,39,2,60.76,1.1,4.0,4.1,2,Nuevos / Prometedores,-2.0281,-0.5201,0.118
+CLI-10990,Argentina,Salud y Belleza,App Móvil,6,1,4,127.06,1.0,11.0,4.7,2,Nuevos / Prometedores,-0.6134,-2.3753,0.1769
+CLI-10070,Perú,Moda y Accesorios,Web Desktop,5,27,2,65.7,2.1,10.7,3.4,2,Nuevos / Prometedores,-1.9184,-0.787,0.0666
+CLI-10704,Colombia,Hogar y Decoración,App Móvil,48,15,24,4714.84,1.7,3.7,4.1,0,Campeones VIP,3.0029,0.0792,-0.1482
+CLI-10908,México,Deportes,Web Desktop,19,29,9,548.52,1.3,2.4,4.5,3,Clientes Leales Activos,0.4219,-0.1178,0.2228
+CLI-10210,Colombia,Hogar y Decoración,Social Commerce,18,225,7,467.03,2.2,11.5,1.9,1,En Riesgo / Inactivos,-0.3685,1.5159,0.1547
+CLI-10599,Colombia,Hogar y Decoración,App Móvil,19,29,16,1314.98,4.4,31.1,4.6,0,Campeones VIP,1.5543,0.1785,0.2965
+CLI-10306,Chile,Moda y Accesorios,App Móvil,8,48,6,477.67,1.6,5.2,4.1,3,Clientes Leales Activos,-0.1469,0.1627,-0.0746
+CLI-10478,Perú,Moda y Accesorios,App Móvil,8,65,3,12.0,2.8,15.4,4.1,2,Nuevos / Prometedores,-2.5223,-0.2667,1.1267
+CLI-10948,Chile,Salud y Belleza,App Móvil,5,48,3,218.04,2.7,1.4,4.6,2,Nuevos / Prometedores,-1.1568,-0.0971,-0.2284
+CLI-10875,Chile,Tecnología,Web Desktop,26,33,13,2553.88,4.0,14.1,5.0,0,Campeones VIP,1.7408,0.3671,-0.3801
+CLI-10597,Perú,Salud y Belleza,App Móvil,32,5,26,4494.72,5.1,3.1,4.8,0,Campeones VIP,3.2431,-0.5954,-0.051
+CLI-11069,México,Tecnología,Social Commerce,10,28,7,707.61,2.9,8.9,3.8,3,Clientes Leales Activos,0.3353,-0.1479,-0.1848
+CLI-11162,Colombia,Deportes,Web Desktop,15,35,7,747.94,3.4,21.4,4.2,3,Clientes Leales Activos,0.3238,0.0308,-0.2104
+CLI-10231,Colombia,Deportes,Web Desktop,16,54,7,616.69,1.0,11.1,4.1,3,Clientes Leales Activos,0.1194,0.3339,-0.0748
+CLI-10838,México,Hogar y Decoración,App Móvil,15,248,4,399.68,1.8,13.3,2.2,1,En Riesgo / Inactivos,-0.9757,1.4736,-0.2615
+CLI-10371,México,Moda y Accesorios,App Móvil,28,4,17,3439.42,2.2,15.5,4.6,0,Campeones VIP,2.6005,-0.8788,-0.3621
+CLI-10713,Colombia,Hogar y Decoración,App Móvil,19,41,11,542.8,2.2,11.8,3.6,3,Clientes Leales Activos,0.5489,0.1873,0.4525
+CLI-10425,Chile,Moda y Accesorios,Web Desktop,16,275,4,393.11,1.0,11.2,2.9,1,En Riesgo / Inactivos,-1.0107,1.5677,-0.2469
+CLI-11164,Colombia,Moda y Accesorios,Social Commerce,31,8,17,2181.8,4.3,20.9,4.7,0,Campeones VIP,2.1842,-0.5825,-0.0203
+CLI-10781,Perú,Tecnología,App Móvil,12,236,3,229.6,2.7,6.6,4.1,1,En Riesgo / Inactivos,-1.4929,1.283,-0.1862
+CLI-11152,Colombia,Deportes,Web Desktop,17,226,7,691.02,2.5,7.2,2.4,1,En Riesgo / Inactivos,-0.1413,1.5926,-0.0807
+CLI-10294,Chile,Salud y Belleza,App Móvil,14,12,13,1486.58,4.8,10.1,5.0,0,Campeones VIP,1.5736,-0.4656,-0.0478
+CLI-10451,México,Hogar y Decoración,Social Commerce,12,166,4,153.05,3.1,11.0,2.6,1,En Riesgo / Inactivos,-1.3911,0.9421,0.2492
+CLI-10589,Colombia,Tecnología,App Móvil,28,9,19,3224.34,3.6,20.6,4.3,0,Campeones VIP,2.5552,-0.3983,-0.1633
+CLI-10410,Argentina,Deportes,App Móvil,14,5,11,604.99,2.3,22.4,3.5,3,Clientes Leales Activos,0.9882,-1.2117,0.3144
+CLI-10585,México,Moda y Accesorios,Web Desktop,7,52,4,389.31,1.2,7.3,5.0,3,Clientes Leales Activos,-0.6316,0.1149,-0.3158
+CLI-10949,Colombia,Moda y Accesorios,App Móvil,19,163,8,744.3,1.9,9.2,4.5,1,En Riesgo / Inactivos,0.1098,1.3356,-0.0096
+CLI-10693,Chile,Moda y Accesorios,Social Commerce,16,32,12,515.94,2.5,18.7,4.4,3,Clientes Leales Activos,0.6602,0.0071,0.5664
+CLI-10578,Argentina,Hogar y Decoración,App Móvil,11,46,7,628.32,1.0,7.2,4.8,3,Clientes Leales Activos,0.1641,0.21,-0.0927
+CLI-11158,Colombia,Tecnología,App Móvil,4,31,2,129.5,2.1,4.1,4.0,2,Nuevos / Prometedores,-1.6196,-0.5802,-0.2647
+CLI-10888,Perú,Hogar y Decoración,Social Commerce,28,26,17,1797.53,5.3,6.0,4.1,0,Campeones VIP,1.8441,0.1758,0.1531
+CLI-10890,Colombia,Tecnología,Web Desktop,12,228,3,197.86,1.6,8.5,4.1,1,En Riesgo / Inactivos,-1.5627,1.226,-0.107
+CLI-10196,Perú,Salud y Belleza,Web Desktop,17,245,7,335.63,2.9,2.5,4.3,1,En Riesgo / Inactivos,-0.5749,1.5362,0.3502
+CLI-10743,Colombia,Deportes,App Móvil,10,49,7,807.25,1.5,9.8,3.7,3,Clientes Leales Activos,0.3003,0.3074,-0.2443
+CLI-10365,Chile,Moda y Accesorios,Web Desktop,19,15,11,655.73,3.8,11.4,4.7,3,Clientes Leales Activos,0.8545,-0.5132,0.3005
+CLI-10123,Perú,Salud y Belleza,App Móvil,41,19,20,2989.38,1.8,32.0,4.7,0,Campeones VIP,2.4282,0.0968,-0.0237
+CLI-11037,Colombia,Moda y Accesorios,Social Commerce,18,273,5,524.72,3.2,13.4,4.0,1,En Riesgo / Inactivos,-0.6553,1.6532,-0.2212
+CLI-10044,Colombia,Hogar y Decoración,App Móvil,16,23,10,699.92,1.7,1.4,4.4,3,Clientes Leales Activos,0.7161,-0.2204,0.1754
+CLI-10756,México,Moda y Accesorios,Web Desktop,10,168,3,333.55,2.1,6.6,4.0,1,En Riesgo / Inactivos,-1.2085,1.0359,-0.4106
+CLI-10679,México,Salud y Belleza,Social Commerce,4,22,2,42.39,3.6,7.3,4.2,2,Nuevos / Prometedores,-2.0763,-0.9994,0.2628
+CLI-10935,Colombia,Deportes,App Móvil,13,5,9,829.91,2.3,9.3,4.6,3,Clientes Leales Activos,0.9737,-1.1948,-0.09
+CLI-11180,Chile,Moda y Accesorios,Social Commerce,5,3,3,88.85,3.9,2.1,3.7,2,Nuevos / Prometedores,-1.129,-2.0484,0.1446
+CLI-10439,Colombia,Tecnología,App Móvil,31,15,15,1864.05,4.9,14.0,3.7,0,Campeones VIP,1.8345,-0.2363,-0.0333
+CLI-11015,México,Moda y Accesorios,Social Commerce,5,33,2,108.18,2.2,15.2,3.6,2,Nuevos / Prometedores,-1.721,-0.5612,-0.1706
+CLI-10107,México,Deportes,Web Desktop,10,112,4,376.29,1.0,14.8,3.6,1,En Riesgo / Inactivos,-0.8198,0.7473,-0.2634
+CLI-10081,Argentina,Salud y Belleza,Web Desktop,12,174,5,416.37,1.0,26.0,3.5,1,En Riesgo / Inactivos,-0.6771,1.1951,-0.1063
+CLI-11120,Colombia,Tecnología,Social Commerce,6,13,3,46.27,3.3,10.9,3.9,2,Nuevos / Prometedores,-1.6556,-1.2924,0.4989
+CLI-11198,México,Hogar y Decoración,Web Desktop,10,159,4,402.02,4.4,7.8,4.3,1,En Riesgo / Inactivos,-0.8645,1.0676,-0.2858
+CLI-10170,México,Moda y Accesorios,Web Desktop,12,215,5,345.69,2.2,12.2,2.5,1,En Riesgo / Inactivos,-0.8322,1.3553,0.0109
+CLI-10538,Argentina,Tecnología,App Móvil,12,28,10,926.33,1.6,8.7,4.0,3,Clientes Leales Activos,0.847,-0.0221,0.0081
+CLI-10997,Argentina,Tecnología,App Móvil,43,4,21,3649.43,3.2,22.7,5.0,0,Campeones VIP,2.8794,-0.8153,-0.1597
+CLI-10992,Colombia,Hogar y Decoración,Social Commerce,23,40,13,1304.99,3.3,8.7,4.1,3,Clientes Leales Activos,1.2608,0.3744,0.0826
+CLI-10277,México,Tecnología,App Móvil,23,227,8,583.87,1.4,13.6,2.3,1,En Riesgo / Inactivos,-0.1139,1.5922,0.1542
+CLI-10076,Chile,Salud y Belleza,Social Commerce,4,18,2,86.7,2.3,12.7,4.0,2,Nuevos / Prometedores,-1.7106,-1.0379,-0.0829
+CLI-10078,Colombia,Moda y Accesorios,App Móvil,25,42,14,838.06,4.2,14.5,4.6,3,Clientes Leales Activos,1.055,0.3417,0.4498
+CLI-10128,Colombia,Deportes,Web Desktop,39,1,19,3632.39,4.9,6.3,4.7,0,Campeones VIP,2.9152,-1.4155,-0.303
+CLI-10429,Chile,Tecnología,App Móvil,37,13,19,2543.75,4.3,20.0,4.6,0,Campeones VIP,2.329,-0.2116,0.0171
+CLI-10049,Perú,Deportes,Web Desktop,16,32,8,602.67,2.4,6.5,3.8,3,Clientes Leales Activos,0.3417,-0.0509,0.0504
+CLI-10344,Colombia,Hogar y Decoración,App Móvil,21,30,12,793.12,2.2,22.2,4.3,3,Clientes Leales Activos,0.9266,0.0391,0.3022
+CLI-10762,Colombia,Moda y Accesorios,App Móvil,18,44,8,634.66,1.0,9.2,4.7,3,Clientes Leales Activos,0.3071,0.204,0.0316
+CLI-11125,Colombia,Salud y Belleza,Web Desktop,19,228,7,416.25,1.4,10.6,1.8,1,En Riesgo / Inactivos,-0.4371,1.5074,0.2228
+CLI-10813,México,Deportes,App Móvil,4,26,2,122.36,3.6,10.9,3.5,2,Nuevos / Prometedores,-1.6131,-0.7201,-0.2423
+CLI-10244,México,Tecnología,Social Commerce,28,8,14,2632.59,3.2,9.9,4.7,0,Campeones VIP,2.0995,-0.587,-0.3699
+CLI-10567,Colombia,Hogar y Decoración,Web Desktop,13,48,9,881.47,3.1,9.8,4.0,3,Clientes Leales Activos,0.6014,0.3597,-0.0486
+CLI-11113,Argentina,Hogar y Decoración,Social Commerce,17,214,5,345.3,1.7,9.4,3.0,1,En Riesgo / Inactivos,-0.8317,1.3508,0.0113
+CLI-10905,Colombia,Salud y Belleza,Web Desktop,2,38,1,54.72,1.0,13.1,4.2,2,Nuevos / Prometedores,-2.4585,-0.6376,-0.235
+CLI-10382,Argentina,Deportes,Web Desktop,19,197,6,472.38,2.5,24.9,3.9,1,En Riesgo / Inactivos,-0.4726,1.3653,-0.0062
+CLI-10023,Perú,Moda y Accesorios,Web Desktop,10,62,6,444.27,3.0,10.1,3.9,3,Clientes Leales Activos,-0.2427,0.355,-0.0214
+CLI-10528,México,Deportes,App Móvil,23,6,12,1823.91,2.4,10.5,4.7,0,Campeones VIP,1.7363,-0.8713,-0.2941
+CLI-10965,Argentina,Tecnología,App Móvil,22,24,14,1152.74,1.7,12.7,3.9,3,Clientes Leales Activos,1.3635,-0.0182,0.2253
+CLI-10058,Argentina,Deportes,App Móvil,22,7,13,2142.06,6.1,5.4,5.0,0,Campeones VIP,1.9029,-0.7289,-0.3122
+CLI-11033,Chile,Tecnología,App Móvil,29,10,18,1724.33,5.1,5.3,4.6,0,Campeones VIP,2.0551,-0.4785,0.213
+CLI-10917,Chile,Salud y Belleza,Web Desktop,2,22,1,36.85,2.1,5.5,3.9,2,Nuevos / Prometedores,-2.5252,-1.101,-0.0755
+CLI-10323,México,Moda y Accesorios,App Móvil,23,48,14,815.48,3.1,19.3,4.6,3,Clientes Leales Activos,1.0107,0.4414,0.4723
+CLI-10355,Colombia,Moda y Accesorios,Web Desktop,11,204,3,230.65,1.1,25.1,3.2,1,En Riesgo / Inactivos,-1.4548,1.149,-0.1956
+CLI-11014,México,Moda y Accesorios,Web Desktop,9,141,4,384.27,2.6,22.5,4.1,1,En Riesgo / Inactivos,-0.8615,0.9525,-0.2651
+CLI-10660,México,Deportes,Social Commerce,13,32,11,542.08,3.6,7.9,4.1,3,Clientes Leales Activos,0.5985,-0.003,0.4436
+CLI-10292,Colombia,Hogar y Decoración,Web Desktop,10,72,4,190.77,1.6,28.5,5.0,1,En Riesgo / Inactivos,-1.0868,0.257,0.0953
+CLI-10332,México,Tecnología,App Móvil,25,3,13,1870.74,3.6,2.0,4.2,0,Campeones VIP,1.9348,-1.2165,-0.2431
+CLI-11009,Chile,Moda y Accesorios,Web Desktop,13,61,6,338.66,1.2,6.0,4.8,3,Clientes Leales Activos,-0.3912,0.2934,0.1348
+CLI-10536,Chile,Salud y Belleza,App Móvil,3,41,1,41.57,1.6,24.7,4.4,2,Nuevos / Prometedores,-2.5965,-0.6177,-0.1056
+CLI-10113,Chile,Moda y Accesorios,App Móvil,3,18,2,42.82,2.4,4.0,4.1,2,Nuevos / Prometedores,-2.034,-1.1407,0.2509
+CLI-10147,México,Hogar y Decoración,Web Desktop,12,60,8,706.19,2.7,17.0,4.0,3,Clientes Leales Activos,0.3048,0.4715,-0.021
+CLI-10101,Colombia,Tecnología,Web Desktop,12,170,5,673.42,1.2,7.5,2.9,1,En Riesgo / Inactivos,-0.3934,1.2626,-0.3944
+CLI-10051,Colombia,Salud y Belleza,App Móvil,1,15,1,40.53,3.2,13.2,2.4,2,Nuevos / Prometedores,-2.4126,-1.3569,-0.1319
+CLI-10308,Argentina,Tecnología,App Móvil,2,46,1,79.84,2.8,12.0,3.5,2,Nuevos / Prometedores,-2.3231,-0.433,-0.4078
+CLI-10667,Colombia,Tecnología,Web Desktop,30,18,19,2805.73,3.6,17.0,4.7,0,Campeones VIP,2.3368,0.0326,-0.0405
+CLI-10415,Argentina,Hogar y Decoración,Web Desktop,14,21,9,620.72,3.3,23.6,4.1,3,Clientes Leales Activos,0.5568,-0.331,0.1361
+CLI-10390,México,Moda y Accesorios,Social Commerce,6,1,4,69.11,3.0,4.9,3.3,2,Nuevos / Prometedores,-0.9066,-2.4685,0.4795
+CLI-10321,Colombia,Moda y Accesorios,Social Commerce,16,225,6,534.35,2.3,20.0,3.4,1,En Riesgo / Inactivos,-0.4341,1.5102,-0.0731
+CLI-10652,Colombia,Moda y Accesorios,App Móvil,20,189,8,1082.32,1.6,33.2,4.4,1,En Riesgo / Inactivos,0.303,1.5422,-0.2387
+CLI-10240,Perú,Deportes,Web Desktop,2,31,1,38.43,1.0,17.0,3.4,2,Nuevos / Prometedores,-2.574,-0.8425,-0.0813
+CLI-10233,México,Tecnología,App Móvil,18,46,10,714.1,3.9,14.8,4.6,3,Clientes Leales Activos,0.589,0.308,0.19
+CLI-10054,Perú,Moda y Accesorios,App Móvil,18,169,10,1295.7,2.2,24.6,2.4,1,En Riesgo / Inactivos,0.6641,1.5236,-0.1318
+CLI-11175,México,Moda y Accesorios,Social Commerce,16,178,7,623.06,2.0,16.8,2.5,1,En Riesgo / Inactivos,-0.1445,1.3543,-0.0287
+CLI-10109,Chile,Hogar y Decoración,App Móvil,24,16,13,1988.42,4.4,18.0,4.7,0,Campeones VIP,1.712,-0.211,-0.2337
+CLI-10056,México,Moda y Accesorios,App Móvil,34,18,17,1572.53,3.4,27.5,4.8,0,Campeones VIP,1.8272,-0.1163,0.2294
+CLI-10086,México,Tecnología,Web Desktop,24,205,9,1111.09,1.5,8.7,3.7,1,En Riesgo / Inactivos,0.4152,1.6462,-0.1322
+CLI-10706,México,Tecnología,App Móvil,13,23,8,799.39,2.7,14.9,4.9,3,Clientes Leales Activos,0.5745,-0.242,-0.1356
+CLI-11022,Chile,Hogar y Decoración,Social Commerce,6,63,4,116.36,2.2,8.5,3.0,2,Nuevos / Prometedores,-1.3081,0.0677,0.3481
+CLI-10543,México,Deportes,Web Desktop,12,159,4,442.51,3.8,27.0,2.5,1,En Riesgo / Inactivos,-0.8103,1.0848,-0.3417
+CLI-11174,Colombia,Moda y Accesorios,App Móvil,16,149,6,520.56,2.1,15.7,3.4,1,En Riesgo / Inactivos,-0.35,1.131,-0.0767
+CLI-10741,Argentina,Tecnología,Social Commerce,17,42,11,847.64,2.9,2.3,3.8,3,Clientes Leales Activos,0.8084,0.2902,0.1805
+CLI-10914,Chile,Deportes,Web Desktop,23,197,9,1036.38,2.3,12.0,3.6,1,En Riesgo / Inactivos,0.3816,1.5959,-0.0894
+CLI-10873,Colombia,Deportes,Web Desktop,16,26,11,462.04,1.5,11.0,3.8,3,Clientes Leales Activos,0.5476,-0.1871,0.5304
+CLI-11146,Colombia,Moda y Accesorios,Social Commerce,6,33,3,117.91,2.0,6.1,3.4,2,Nuevos / Prometedores,-1.3936,-0.4873,0.0806
+CLI-10657,Argentina,Hogar y Decoración,Web Desktop,11,27,7,835.05,2.6,13.5,4.4,3,Clientes Leales Activos,0.442,-0.1432,-0.289
+CLI-11019,Colombia,Tecnología,App Móvil,41,2,23,2723.02,3.6,11.0,4.4,0,Campeones VIP,2.8671,-1.1844,0.1413
+CLI-10554,Argentina,Salud y Belleza,App Móvil,9,54,4,97.99,2.3,4.4,4.1,2,Nuevos / Prometedores,-1.359,-0.0837,0.4283
+CLI-10209,Argentina,Deportes,App Móvil,27,45,14,2333.38,3.6,10.0,4.8,0,Campeones VIP,1.6953,0.6039,-0.223
+CLI-10634,México,Hogar y Decoración,App Móvil,48,45,23,3261.19,4.7,17.1,4.5,0,Campeones VIP,2.4777,0.794,0.1124
+CLI-10630,Argentina,Salud y Belleza,Web Desktop,18,262,5,563.68,3.9,15.9,2.9,1,En Riesgo / Inactivos,-0.6035,1.6277,-0.2661
+CLI-10409,Chile,Tecnología,App Móvil,29,1,14,1583.39,4.2,4.1,4.9,0,Campeones VIP,2.0191,-1.6649,-0.0712
+CLI-11031,Colombia,Deportes,Web Desktop,12,257,2,81.92,3.2,8.5,2.8,1,En Riesgo / Inactivos,-2.3164,1.1377,0.0571
+CLI-10643,Perú,Salud y Belleza,Web Desktop,15,9,10,546.13,2.4,11.7,4.2,3,Clientes Leales Activos,0.7389,-0.9031,0.2932
+CLI-10465,Perú,Moda y Accesorios,Social Commerce,16,60,11,599.71,3.5,8.3,4.2,3,Clientes Leales Activos,0.5268,0.5083,0.4081
+CLI-10405,Colombia,Deportes,App Móvil,6,26,3,106.09,2.1,1.7,4.0,2,Nuevos / Prometedores,-1.3982,-0.682,0.1249
+CLI-10309,México,Tecnología,Social Commerce,11,37,8,622.64,4.7,22.9,4.0,3,Clientes Leales Activos,0.3315,0.0659,0.0363
+CLI-10453,Chile,Hogar y Decoración,Social Commerce,4,50,2,93.55,2.3,16.1,4.5,2,Nuevos / Prometedores,-1.877,-0.2608,-0.0812
+CLI-10208,Colombia,Hogar y Decoración,Web Desktop,28,9,15,1914.33,4.3,7.9,5.0,0,Campeones VIP,1.9409,-0.566,-0.0686
+CLI-10736,Colombia,Tecnología,App Móvil,15,35,9,579.24,1.3,21.9,4.3,3,Clientes Leales Activos,0.416,0.0343,0.1973
+CLI-10243,México,Hogar y Decoración,App Móvil,7,11,4,375.42,2.2,10.0,3.9,2,Nuevos / Prometedores,-0.3524,-1.0215,-0.3528
+CLI-10155,Colombia,Moda y Accesorios,Social Commerce,25,49,11,943.81,1.2,3.4,3.8,3,Clientes Leales Activos,0.8418,0.4323,0.119
+CLI-11114,México,Moda y Accesorios,Social Commerce,21,198,8,1116.31,2.9,21.6,3.9,1,En Riesgo / Inactivos,0.311,1.5908,-0.2564
+CLI-11042,Perú,Hogar y Decoración,App Móvil,19,22,10,998.83,2.2,3.9,4.9,3,Clientes Leales Activos,0.9402,-0.184,-0.0488
+CLI-10834,México,Deportes,Web Desktop,16,40,8,778.98,2.4,8.7,3.0,3,Clientes Leales Activos,0.4488,0.1685,-0.0982
+CLI-10275,Perú,Hogar y Decoración,App Móvil,13,45,9,406.04,3.5,6.1,4.1,3,Clientes Leales Activos,0.1608,0.1643,0.4175
+CLI-10613,Perú,Hogar y Decoración,App Móvil,28,10,21,2259.98,3.4,21.8,4.7,0,Campeones VIP,2.408,-0.3847,0.2079
+CLI-10783,Colombia,Hogar y Decoración,Social Commerce,19,41,11,758.91,2.0,14.5,4.7,3,Clientes Leales Activos,0.7466,0.2502,0.2484
+CLI-10381,Chile,Moda y Accesorios,Web Desktop,14,316,2,167.05,2.1,17.3,1.9,1,En Riesgo / Inactivos,-2.0168,1.4454,-0.2957
+CLI-10692,Colombia,Hogar y Decoración,Social Commerce,18,22,11,941.48,1.5,13.2,4.3,3,Clientes Leales Activos,1.0011,-0.1749,0.0894
+CLI-10988,México,Moda y Accesorios,Web Desktop,21,55,9,554.98,3.1,19.3,4.2,3,Clientes Leales Activos,0.2972,0.3807,0.2413
+CLI-10789,Perú,Salud y Belleza,App Móvil,4,1,3,99.18,2.7,14.9,3.5,2,Nuevos / Prometedores,-0.962,-2.4621,0.0678
+CLI-10199,Colombia,Moda y Accesorios,Social Commerce,2,39,1,19.78,3.3,2.5,4.0,2,Nuevos / Prometedores,-2.8965,-0.7551,0.2127
+CLI-10490,Chile,Tecnología,Social Commerce,11,6,7,472.19,1.6,19.8,4.5,3,Clientes Leales Activos,0.371,-1.2486,0.0062
+CLI-10549,Chile,Hogar y Decoración,Social Commerce,2,1,2,45.15,2.4,30.8,4.2,2,Nuevos / Prometedores,-1.6117,-2.6385,0.1495
+CLI-10462,México,Deportes,App Móvil,20,235,9,1282.95,1.9,17.4,3.6,1,En Riesgo / Inactivos,0.4722,1.8012,-0.2191
+CLI-10730,México,Deportes,Social Commerce,28,7,18,2522.63,5.5,10.8,4.9,0,Campeones VIP,2.3669,-0.6189,-0.0598
+CLI-11155,México,Hogar y Decoración,Social Commerce,14,181,5,508.4,2.1,10.3,4.1,1,En Riesgo / Inactivos,-0.5727,1.267,-0.222
+CLI-10979,Chile,Moda y Accesorios,Social Commerce,15,254,6,377.13,2.5,16.2,3.7,1,En Riesgo / Inactivos,-0.6622,1.5602,0.1372
+CLI-10934,México,Tecnología,Web Desktop,39,9,18,2383.4,4.6,4.2,4.8,0,Campeones VIP,2.2876,-0.477,-0.0122
+CLI-10461,Chile,Moda y Accesorios,Web Desktop,9,162,4,195.57,1.1,13.8,2.8,1,En Riesgo / Inactivos,-1.2592,0.9603,0.1179
+CLI-10545,Perú,Hogar y Decoración,Web Desktop,16,6,10,758.06,1.2,12.7,4.7,3,Clientes Leales Activos,0.9973,-1.0864,0.0809
+CLI-10296,México,Deportes,Web Desktop,9,124,5,468.71,2.9,13.1,3.4,1,En Riesgo / Inactivos,-0.53,0.9153,-0.1911
+CLI-10711,México,Deportes,App Móvil,18,178,7,478.44,2.6,2.3,3.0,1,En Riesgo / Inactivos,-0.2978,1.3056,0.1295
+CLI-10432,Colombia,Hogar y Decoración,Web Desktop,14,205,4,196.79,1.0,15.1,3.5,1,En Riesgo / Inactivos,-1.3126,1.175,0.1255
+CLI-10259,México,Tecnología,App Móvil,34,18,25,3515.3,5.1,7.9,4.4,0,Campeones VIP,2.8078,0.149,0.1233
+CLI-10433,Colombia,Tecnología,App Móvil,35,2,17,2291.55,4.7,1.7,4.1,0,Campeones VIP,2.4084,-1.294,-0.0914
+CLI-10331,México,Hogar y Decoración,Web Desktop,15,216,5,346.28,3.3,6.9,2.7,1,En Riesgo / Inactivos,-0.8324,1.3599,0.0102
+CLI-10494,México,Hogar y Decoración,App Móvil,16,32,8,580.05,2.0,12.0,4.5,3,Clientes Leales Activos,0.3193,-0.058,0.0735
+CLI-10168,Colombia,Tecnología,App Móvil,48,23,27,1676.78,3.7,9.7,4.6,0,Campeones VIP,2.3514,0.1839,0.7424
+CLI-10135,Chile,Tecnología,Web Desktop,7,19,4,313.67,3.0,8.8,3.6,2,Nuevos / Prometedores,-0.5502,-0.6819,-0.2312
+CLI-10534,Perú,Deportes,App Móvil,14,217,5,399.56,3.1,10.8,3.6,1,En Riesgo / Inactivos,-0.7537,1.3895,-0.072
+CLI-10428,Colombia,Moda y Accesorios,Social Commerce,13,22,10,568.56,1.5,15.3,4.8,3,Clientes Leales Activos,0.6022,-0.2915,0.3001
+CLI-10328,Colombia,Moda y Accesorios,Social Commerce,18,25,11,927.5,2.6,17.5,4.4,3,Clientes Leales Activos,0.9673,-0.0849,0.1037
+CLI-10158,Chile,Moda y Accesorios,Social Commerce,11,22,7,423.5,2.6,33.9,3.8,3,Clientes Leales Activos,0.0841,-0.4192,0.1136
+CLI-10140,Argentina,Moda y Accesorios,Social Commerce,6,40,3,138.4,1.0,19.8,3.2,2,Nuevos / Prometedores,-1.3529,-0.3144,0.0058
+CLI-10868,México,Deportes,App Móvil,4,13,3,103.87,1.6,13.7,3.1,2,Nuevos / Prometedores,-1.2793,-1.1728,0.1105
+CLI-10314,Colombia,Moda y Accesorios,App Móvil,3,36,1,55.65,1.0,16.3,4.6,2,Nuevos / Prometedores,-2.4398,-0.6767,-0.245
+CLI-10174,Colombia,Tecnología,Web Desktop,16,249,6,407.38,3.9,6.7,3.4,1,En Riesgo / Inactivos,-0.614,1.5553,0.0916
+CLI-11102,Argentina,Hogar y Decoración,Social Commerce,9,31,4,225.02,1.1,2.6,4.8,2,Nuevos / Prometedores,-0.8238,-0.3814,-0.0283
+CLI-10218,México,Salud y Belleza,Web Desktop,10,128,3,50.91,2.2,19.2,3.8,2,Nuevos / Prometedores,-2.0833,0.4956,0.546
+CLI-10220,Perú,Tecnología,App Móvil,12,171,4,386.68,2.6,17.2,3.3,1,En Riesgo / Inactivos,-0.9037,1.1261,-0.2599
+CLI-10265,Argentina,Moda y Accesorios,Web Desktop,10,221,3,182.76,2.5,3.3,3.2,1,En Riesgo / Inactivos,-1.5963,1.184,-0.0659
+CLI-10866,Colombia,Tecnología,App Móvil,18,3,12,2051.38,4.9,23.6,4.2,0,Campeones VIP,1.9115,-1.2149,-0.3932
+CLI-10442,México,Tecnología,App Móvil,12,25,6,507.26,2.1,4.9,3.5,3,Clientes Leales Activos,0.0194,-0.3238,-0.1358
+CLI-10557,Colombia,Salud y Belleza,Web Desktop,22,12,17,2454.7,3.2,9.1,4.8,0,Campeones VIP,2.195,-0.2988,-0.0889
+CLI-10184,México,Moda y Accesorios,App Móvil,12,52,9,694.62,3.7,3.6,4.4,3,Clientes Leales Activos,0.4411,0.3777,0.1027
+CLI-10551,Colombia,Moda y Accesorios,Social Commerce,5,14,4,155.65,1.9,12.9,3.5,2,Nuevos / Prometedores,-0.8643,-1.0108,0.1399
+CLI-10945,Colombia,Hogar y Decoración,App Móvil,35,13,16,3119.5,3.9,22.8,4.7,0,Campeones VIP,2.2783,-0.2075,-0.3246
+CLI-10901,Chile,Moda y Accesorios,App Móvil,20,2,17,1958.7,3.1,6.9,4.6,0,Campeones VIP,2.3038,-1.3273,0.0166
+CLI-10163,México,Hogar y Decoración,Web Desktop,13,110,6,535.07,2.2,11.4,3.4,1,En Riesgo / Inactivos,-0.2635,0.8699,-0.1068
+CLI-10572,Chile,Hogar y Decoración,Web Desktop,19,35,11,658.39,2.4,3.3,4.3,3,Clientes Leales Activos,0.6942,0.1013,0.3295
+CLI-10950,México,Tecnología,Web Desktop,14,180,4,500.43,1.2,23.8,3.1,1,En Riesgo / Inactivos,-0.7697,1.219,-0.4085
+CLI-10156,Colombia,Tecnología,Social Commerce,15,218,5,460.55,1.0,8.0,2.3,1,En Riesgo / Inactivos,-0.6745,1.4193,-0.1548
+CLI-10885,Chile,Hogar y Decoración,App Móvil,15,35,12,1544.78,3.2,12.8,4.1,3,Clientes Leales Activos,1.3117,0.2881,-0.1212
+CLI-10506,México,Moda y Accesorios,Web Desktop,2,19,1,62.32,2.5,19.3,4.7,2,Nuevos / Prometedores,-2.2633,-1.1312,-0.3225
+CLI-11142,México,Hogar y Decoración,Social Commerce,15,216,6,458.32,2.8,27.9,1.4,1,En Riesgo / Inactivos,-0.5122,1.4444,0.016
+CLI-10925,México,Hogar y Decoración,App Móvil,19,12,14,1831.08,2.9,12.5,5.0,0,Campeones VIP,1.7881,-0.4057,-0.1059
+CLI-11035,Colombia,Deportes,Social Commerce,12,214,5,286.13,1.7,12.3,3.3,1,En Riesgo / Inactivos,-0.9347,1.318,0.1176
+CLI-10290,Colombia,Tecnología,Web Desktop,20,21,15,1668.04,2.4,10.5,4.8,0,Campeones VIP,1.6994,-0.0239,0.0538
+CLI-10682,México,Tecnología,Social Commerce,34,42,19,3036.46,4.4,20.6,5.0,0,Campeones VIP,2.2248,0.6781,-0.0644
+CLI-10998,Perú,Salud y Belleza,Social Commerce,6,17,4,252.99,3.1,21.6,4.4,2,Nuevos / Prometedores,-0.646,-0.7969,-0.115
+CLI-10764,Argentina,Salud y Belleza,Web Desktop,24,3,15,1962.16,5.0,1.8,4.3,0,Campeones VIP,2.1197,-1.174,-0.1169
+CLI-10192,México,Tecnología,Social Commerce,4,37,3,144.68,1.0,7.4,4.7,2,Nuevos / Prometedores,-1.3146,-0.3675,-0.0204
+CLI-10527,México,Deportes,Web Desktop,6,42,5,378.61,3.0,15.0,4.4,3,Clientes Leales Activos,-0.4133,-0.0185,-0.1127
+CLI-10438,México,Deportes,App Móvil,21,226,7,637.71,1.8,16.4,3.5,1,En Riesgo / Inactivos,-0.1888,1.5775,-0.0316
+CLI-10286,Argentina,Hogar y Decoración,Social Commerce,11,52,6,591.02,3.1,16.2,4.0,3,Clientes Leales Activos,-0.0406,0.2655,-0.1985
+CLI-10427,Chile,Deportes,App Móvil,3,32,2,36.88,1.0,12.2,3.5,2,Nuevos / Prometedores,-2.2102,-0.742,0.3396
+CLI-10976,Colombia,Hogar y Decoración,Web Desktop,13,192,6,905.94,4.0,30.0,4.0,1,En Riesgo / Inactivos,-0.0813,1.4642,-0.4048
+CLI-10573,México,Hogar y Decoración,Web Desktop,15,210,6,347.23,3.4,11.8,1.8,1,En Riesgo / Inactivos,-0.6613,1.3689,0.1756
+CLI-10532,Colombia,Moda y Accesorios,Social Commerce,2,12,1,64.29,1.0,30.8,5.0,2,Nuevos / Prometedores,-2.1657,-1.4409,-0.3535
+CLI-10752,Colombia,Tecnología,App Móvil,13,181,5,478.2,1.8,13.8,2.9,1,En Riesgo / Inactivos,-0.6078,1.2559,-0.1857
+CLI-10096,Perú,Hogar y Decoración,Web Desktop,11,139,6,556.65,3.0,7.3,3.9,1,En Riesgo / Inactivos,-0.2948,1.0817,-0.12
+CLI-11128,Colombia,Hogar y Decoración,Social Commerce,13,32,8,503.21,1.7,3.6,4.8,3,Clientes Leales Activos,0.2369,-0.0842,0.1585
+CLI-10836,Chile,Salud y Belleza,App Móvil,4,26,3,89.42,1.0,1.9,4.1,2,Nuevos / Prometedores,-1.4809,-0.7083,0.2102
+CLI-10178,Perú,Moda y Accesorios,Social Commerce,1,12,1,55.63,3.9,27.9,4.2,2,Nuevos / Prometedores,-2.2319,-1.4619,-0.2852
+CLI-10031,México,Hogar y Decoración,App Móvil,26,12,18,2099.02,3.3,8.9,4.9,0,Campeones VIP,2.1533,-0.3187,0.0852
+CLI-10727,Colombia,Deportes,App Móvil,4,38,2,129.5,2.1,10.8,3.6,2,Nuevos / Prometedores,-1.6607,-0.425,-0.2567
+CLI-10872,México,Deportes,Web Desktop,18,172,6,496.75,2.9,3.6,2.8,1,En Riesgo / Inactivos,-0.4111,1.2511,-0.0423
+CLI-10342,Perú,Hogar y Decoración,Web Desktop,17,3,12,2177.98,4.8,4.8,4.9,0,Campeones VIP,1.9514,-1.2023,-0.4344
+CLI-11062,México,Hogar y Decoración,Web Desktop,15,204,5,315.81,3.5,9.8,2.9,1,En Riesgo / Inactivos,-0.8692,1.2911,0.0598
+CLI-10247,Colombia,Hogar y Decoración,Social Commerce,2,14,2,69.54,2.1,5.3,2.7,2,Nuevos / Prometedores,-1.7687,-1.2441,0.0155
+CLI-10327,México,Moda y Accesorios,App Móvil,15,218,5,466.8,3.2,3.7,2.3,1,En Riesgo / Inactivos,-0.6668,1.4218,-0.1627
+CLI-10707,Chile,Hogar y Decoración,Social Commerce,2,6,1,16.25,3.1,18.4,3.8,2,Nuevos / Prometedores,-2.635,-2.0566,0.2265
+CLI-10380,Colombia,Tecnología,Web Desktop,29,17,19,1952.94,4.4,25.0,4.7,0,Campeones VIP,2.1034,-0.0849,0.2094
+CLI-10088,Colombia,Moda y Accesorios,App Móvil,4,6,2,70.07,3.3,5.5,3.7,2,Nuevos / Prometedores,-1.6238,-1.7762,-0.0155
+CLI-10618,Chile,Deportes,Social Commerce,4,29,2,46.15,2.9,3.4,4.5,2,Nuevos / Prometedores,-2.0925,-0.7848,0.2345
+CLI-10553,Perú,Moda y Accesorios,Web Desktop,18,176,8,612.96,4.4,10.4,2.6,1,En Riesgo / Inactivos,-0.0236,1.3681,0.1128
+CLI-10978,Chile,Moda y Accesorios,Web Desktop,13,54,7,613.14,1.0,13.8,4.5,3,Clientes Leales Activos,0.116,0.3329,-0.0713
+CLI-10869,Chile,Moda y Accesorios,Social Commerce,7,18,4,144.23,2.4,14.3,4.1,2,Nuevos / Prometedores,-0.9488,-0.8499,0.1887
+CLI-11050,Colombia,Hogar y Decoración,App Móvil,4,45,2,50.89,2.0,19.9,4.0,2,Nuevos / Prometedores,-2.1381,-0.4341,0.2067
+CLI-10319,México,Tecnología,App Móvil,13,24,8,494.22,3.0,33.6,3.2,3,Clientes Leales Activos,0.2832,-0.3011,0.1582
+CLI-10481,Colombia,Deportes,Web Desktop,16,110,8,718.42,1.8,21.2,2.9,1,En Riesgo / Inactivos,0.1805,0.9824,-0.0055
+CLI-10629,Colombia,Moda y Accesorios,Web Desktop,16,54,10,763.56,1.8,23.9,4.3,3,Clientes Leales Activos,0.5953,0.4483,0.1552
+CLI-10584,Colombia,Hogar y Decoración,App Móvil,20,231,6,659.32,2.8,12.1,3.1,1,En Riesgo / Inactivos,-0.3176,1.5737,-0.1988
+CLI-10352,Colombia,Tecnología,App Móvil,21,121,8,673.29,3.2,8.1,3.9,1,En Riesgo / Inactivos,0.12,1.0529,0.0385
+CLI-10602,Chile,Hogar y Decoración,Web Desktop,31,3,24,3513.96,2.7,14.0,5.0,0,Campeones VIP,3.0448,-0.9358,0.0193
+CLI-10614,México,Salud y Belleza,Social Commerce,4,38,2,101.93,1.3,4.3,3.3,2,Nuevos / Prometedores,-1.7786,-0.4625,-0.1351
+CLI-10358,Chile,Moda y Accesorios,App Móvil,6,12,3,107.95,2.5,0.7,3.5,2,Nuevos / Prometedores,-1.2464,-1.2199,0.0884
+CLI-10529,México,Salud y Belleza,Social Commerce,3,42,1,50.54,1.9,17.6,3.6,2,Nuevos / Prometedores,-2.5149,-0.5713,-0.194
+CLI-10010,Chile,Salud y Belleza,App Móvil,41,29,23,3164.75,2.3,8.9,4.5,0,Campeones VIP,2.5461,0.4506,0.1166
+CLI-10596,México,Hogar y Decoración,Web Desktop,19,193,8,593.78,2.5,16.8,2.9,1,En Riesgo / Inactivos,-0.0645,1.446,0.1363
+CLI-10413,México,Tecnología,Web Desktop,15,233,5,406.27,2.5,7.0,3.8,1,En Riesgo / Inactivos,-0.7618,1.4584,-0.0783
+CLI-10435,México,Deportes,Web Desktop,21,233,7,375.92,1.0,5.2,3.4,1,En Riesgo / Inactivos,-0.4996,1.5094,0.2829
+CLI-10059,Chile,Hogar y Decoración,Web Desktop,7,30,4,307.0,1.5,10.6,4.7,2,Nuevos / Prometedores,-0.6502,-0.3529,-0.202
+CLI-10310,Colombia,Hogar y Decoración,App Móvil,13,19,10,885.07,1.7,5.4,4.4,3,Clientes Leales Activos,0.8937,-0.3122,0.0224
+CLI-10063,Colombia,Hogar y Decoración,Social Commerce,12,34,9,741.71,2.2,20.8,4.4,3,Clientes Leales Activos,0.5681,0.0587,0.0453
+CLI-10298,México,Tecnología,Social Commerce,17,168,6,399.53,2.7,6.8,2.3,1,En Riesgo / Inactivos,-0.5292,1.1905,0.0844
+CLI-10350,México,Moda y Accesorios,App Móvil,18,60,8,447.04,1.2,6.9,4.1,3,Clientes Leales Activos,0.0387,0.3869,0.2536
+CLI-10716,México,Deportes,Social Commerce,2,9,2,74.94,2.7,8.3,4.9,2,Nuevos / Prometedores,-1.6573,-1.5213,-0.0354
+CLI-10673,Colombia,Salud y Belleza,Web Desktop,22,205,8,605.53,1.0,10.3,2.8,1,En Riesgo / Inactivos,-0.0676,1.5049,0.1273
+CLI-10708,Colombia,Moda y Accesorios,Web Desktop,12,56,9,773.8,3.3,11.5,3.6,3,Clientes Leales Activos,0.4899,0.4577,0.0392
+CLI-10367,Perú,Moda y Accesorios,App Móvil,5,28,3,99.27,1.0,10.0,3.6,2,Nuevos / Prometedores,-1.4451,-0.6375,0.1611
+CLI-10464,Colombia,Salud y Belleza,Social Commerce,7,1,4,298.71,1.7,6.4,3.3,2,Nuevos / Prometedores,-0.1679,-2.2336,-0.2829
+CLI-10806,Colombia,Salud y Belleza,App Móvil,2,39,1,51.93,1.7,8.0,4.4,2,Nuevos / Prometedores,-2.4874,-0.625,-0.2096
+CLI-10591,Colombia,Tecnología,Web Desktop,13,276,3,378.15,1.7,20.7,3.6,1,En Riesgo / Inactivos,-1.2603,1.5162,-0.459
+CLI-10361,Colombia,Hogar y Decoración,Web Desktop,16,240,6,488.01,2.8,26.6,4.1,1,En Riesgo / Inactivos,-0.5023,1.5536,-0.0161
+CLI-10266,México,Deportes,Web Desktop,14,244,3,195.69,3.2,16.1,3.8,1,En Riesgo / Inactivos,-1.5852,1.2873,-0.0979
+CLI-10879,Chile,Salud y Belleza,App Móvil,22,16,11,941.1,1.4,20.7,4.7,3,Clientes Leales Activos,1.0604,-0.3997,0.0781
+CLI-11134,Colombia,Moda y Accesorios,Web Desktop,15,203,8,559.83,4.1,12.4,2.6,1,En Riesgo / Inactivos,-0.1111,1.4813,0.1742
+CLI-11161,México,Tecnología,App Móvil,29,15,17,3320.96,5.0,2.9,4.6,0,Campeones VIP,2.3629,-0.0828,-0.2956
+CLI-11189,Colombia,Tecnología,Web Desktop,13,166,4,252.23,4.0,2.2,2.1,1,En Riesgo / Inactivos,-1.1306,1.0249,-0.0198
+CLI-10991,Colombia,Deportes,App Móvil,16,188,6,122.65,1.2,23.1,2.7,1,En Riesgo / Inactivos,-1.1802,1.094,0.7336
+CLI-10575,México,Moda y Accesorios,Web Desktop,4,18,2,113.05,1.5,29.8,3.5,2,Nuevos / Prometedores,-1.5821,-0.997,-0.2156
+CLI-10754,Chile,Moda y Accesorios,App Móvil,22,25,15,2915.76,3.5,23.8,4.5,0,Campeones VIP,2.0398,0.2214,-0.3256
+CLI-11127,México,Tecnología,Social Commerce,13,49,8,672.06,2.4,16.7,4.8,3,Clientes Leales Activos,0.3184,0.2996,0.001
+CLI-10987,Chile,Tecnología,Web Desktop,20,55,9,548.78,2.1,1.9,3.8,3,Clientes Leales Activos,0.2907,0.3786,0.248
+CLI-10270,Perú,Deportes,Social Commerce,2,1,1,64.59,3.4,9.3,4.2,2,Nuevos / Prometedores,-1.8378,-2.6692,-0.4188
+CLI-11067,México,Tecnología,Social Commerce,25,7,17,744.55,5.3,14.8,5.0,0,Campeones VIP,1.5248,-0.88,0.6782
+CLI-10083,Chile,Hogar y Decoración,App Móvil,40,13,20,3242.66,3.7,7.7,4.8,0,Campeones VIP,2.5538,-0.1463,-0.0953
+CLI-10129,México,Moda y Accesorios,Social Commerce,13,32,7,447.76,1.9,14.6,4.6,3,Clientes Leales Activos,0.0424,-0.1325,0.0952
+CLI-10636,Chile,Salud y Belleza,App Móvil,11,184,3,285.76,1.9,18.4,4.3,1,En Riesgo / Inactivos,-1.3149,1.0913,-0.3191
+CLI-10907,Colombia,Hogar y Decoración,Web Desktop,15,18,9,725.42,2.1,6.1,3.5,3,Clientes Leales Activos,0.6781,-0.4109,0.0351
+CLI-10916,Perú,Hogar y Decoración,Web Desktop,20,50,9,781.16,3.2,24.6,4.3,3,Clientes Leales Activos,0.5196,0.3688,0.0286
+CLI-10447,Perú,Hogar y Decoración,App Móvil,15,172,5,296.48,1.3,6.6,4.4,1,En Riesgo / Inactivos,-0.8625,1.1248,0.0875
+CLI-10260,México,Moda y Accesorios,Social Commerce,14,165,6,778.9,2.6,18.1,3.9,1,En Riesgo / Inactivos,-0.1366,1.2978,-0.3172
+CLI-10755,Chile,Hogar y Decoración,Social Commerce,5,21,4,246.15,1.0,18.8,4.7,2,Nuevos / Prometedores,-0.7002,-0.6524,-0.0922
+CLI-11078,México,Hogar y Decoración,Social Commerce,12,35,10,712.81,1.0,17.4,4.1,3,Clientes Leales Activos,0.6441,0.0957,0.1802
+CLI-10894,Argentina,Hogar y Decoración,Web Desktop,15,167,6,153.95,3.5,26.5,2.6,1,En Riesgo / Inactivos,-1.0376,1.023,0.6104
+CLI-10497,Colombia,Deportes,Social Commerce,17,11,11,1634.1,3.6,6.0,5.0,0,Campeones VIP,1.4753,-0.5401,-0.2943
+CLI-10138,México,Moda y Accesorios,App Móvil,8,40,4,341.91,3.5,11.8,4.6,3,Clientes Leales Activos,-0.6491,-0.1146,-0.2518
+CLI-10941,Colombia,Hogar y Decoración,App Móvil,9,117,4,311.92,2.1,23.5,2.5,1,En Riesgo / Inactivos,-0.9336,0.7521,-0.1544
+CLI-10141,Perú,Hogar y Decoración,Social Commerce,15,28,9,842.67,2.6,7.1,4.1,3,Clientes Leales Activos,0.6837,-0.0629,-0.0416
+CLI-10558,Colombia,Tecnología,Web Desktop,9,149,4,418.07,1.5,10.7,3.2,1,En Riesgo / Inactivos,-0.8271,1.0166,-0.3115
+CLI-10822,Argentina,Salud y Belleza,Web Desktop,11,38,9,505.94,1.2,4.9,4.1,3,Clientes Leales Activos,0.3209,0.0725,0.2815
+CLI-10420,Perú,Moda y Accesorios,Web Desktop,7,50,3,109.63,1.9,18.4,3.7,2,Nuevos / Prometedores,-1.515,-0.1759,0.1341
+CLI-10139,Colombia,Hogar y Decoración,Social Commerce,2,25,1,58.7,3.3,9.4,4.9,2,Nuevos / Prometedores,-2.3431,-0.9424,-0.2841
+CLI-10938,Colombia,Salud y Belleza,Web Desktop,17,3,15,2142.59,3.5,16.0,5.0,0,Campeones VIP,2.1781,-1.1554,-0.1773
+CLI-11112,Argentina,Moda y Accesorios,App Móvil,13,27,11,652.86,2.7,12.0,4.7,3,Clientes Leales Activos,0.741,-0.0954,0.3247
+CLI-10224,Colombia,Salud y Belleza,App Móvil,16,42,7,454.07,2.6,6.0,4.2,3,Clientes Leales Activos,-0.005,0.0788,0.0978
+CLI-10333,Chile,Hogar y Decoración,App Móvil,23,6,20,2238.49,4.3,16.7,4.5,0,Campeones VIP,2.4287,-0.7102,0.1412
+CLI-10274,Colombia,Salud y Belleza,Social Commerce,13,40,6,456.37,1.7,13.7,4.0,3,Clientes Leales Activos,-0.1351,0.0115,-0.0551
+CLI-10289,Perú,Tecnología,App Móvil,21,178,8,577.09,3.4,0.2,3.4,1,En Riesgo / Inactivos,-0.0617,1.3671,0.1498
+CLI-10424,Colombia,Tecnología,Social Commerce,38,8,20,3879.93,1.9,19.3,4.9,0,Campeones VIP,2.7625,-0.4179,-0.2414
+CLI-10644,Colombia,Deportes,App Móvil,25,19,16,3471.95,3.5,5.1,4.9,0,Campeones VIP,2.2838,0.0773,-0.3882
+CLI-10376,México,Moda y Accesorios,Web Desktop,3,26,2,68.89,2.5,10.2,3.2,2,Nuevos / Prometedores,-1.889,-0.8079,0.0425
+CLI-10583,Perú,Moda y Accesorios,Web Desktop,10,38,5,376.16,3.0,15.1,3.9,3,Clientes Leales Activos,-0.3963,-0.0973,-0.1129
+CLI-11072,Argentina,Salud y Belleza,Web Desktop,38,16,23,3452.9,4.8,5.4,4.6,0,Campeones VIP,2.7201,0.0426,0.0319
+CLI-11066,Chile,Hogar y Decoración,Social Commerce,13,5,7,514.95,3.2,8.4,4.9,3,Clientes Leales Activos,0.4482,-1.3361,-0.0505
+CLI-10767,México,Deportes,Social Commerce,6,53,3,178.68,1.9,22.4,4.8,2,Nuevos / Prometedores,-1.2816,-0.0512,-0.1171
+CLI-10717,Perú,Moda y Accesorios,App Móvil,7,12,4,134.06,1.9,8.0,5.0,2,Nuevos / Prometedores,-0.9124,-1.1378,0.2124
+CLI-10590,Colombia,Tecnología,App Móvil,18,18,11,1578.24,4.4,33.1,4.5,0,Campeones VIP,1.3645,-0.2141,-0.2539
+CLI-10467,Colombia,Moda y Accesorios,Web Desktop,6,24,3,92.44,2.6,8.8,3.8,2,Nuevos / Prometedores,-1.4494,-0.7619,0.1908
+CLI-10523,Argentina,Moda y Accesorios,Web Desktop,1,11,1,35.43,2.1,5.6,3.9,2,Nuevos / Prometedores,-2.416,-1.5823,-0.0825
+CLI-10605,México,Moda y Accesorios,Social Commerce,16,18,11,1004.78,3.9,10.8,4.1,3,Clientes Leales Activos,1.079,-0.3049,0.0407
+CLI-10996,Chile,Salud y Belleza,Social Commerce,3,1,2,88.3,3.0,3.5,3.2,2,Nuevos / Prometedores,-1.303,-2.5403,-0.1692
+CLI-10650,Chile,Salud y Belleza,App Móvil,21,4,17,3107.78,4.5,16.1,4.8,0,Campeones VIP,2.5298,-0.9013,-0.2892
+CLI-11188,Argentina,Tecnología,Web Desktop,20,58,10,701.3,2.0,1.7,4.4,3,Clientes Leales Activos,0.5292,0.4896,0.2106
+CLI-10486,Chile,Salud y Belleza,App Móvil,27,3,16,1876.72,3.8,15.4,4.6,0,Campeones VIP,2.1606,-1.1684,-0.0139
+CLI-10039,Chile,Tecnología,Social Commerce,19,27,10,1249.1,3.2,13.9,3.9,3,Clientes Leales Activos,1.0402,0.01,-0.1852
+CLI-10030,México,Moda y Accesorios,App Móvil,21,215,7,525.99,2.4,12.7,2.9,1,En Riesgo / Inactivos,-0.289,1.4956,0.0821
+CLI-10242,Perú,Tecnología,Social Commerce,3,13,2,118.35,2.3,9.9,3.9,2,Nuevos / Prometedores,-1.5004,-1.2128,-0.2503
+CLI-10671,México,Moda y Accesorios,Social Commerce,9,28,4,109.81,3.1,5.8,3.7,2,Nuevos / Prometedores,-1.169,-0.5737,0.345
+CLI-10136,Colombia,Deportes,Social Commerce,17,39,11,615.22,1.9,12.1,4.2,3,Clientes Leales Activos,0.6322,0.1717,0.3751
+CLI-11147,Chile,Hogar y Decoración,App Móvil,16,209,7,444.57,3.2,5.3,2.0,1,En Riesgo / Inactivos,-0.3785,1.4389,0.1802
+CLI-10731,Colombia,Salud y Belleza,Web Desktop,7,26,3,122.39,2.5,29.5,4.2,2,Nuevos / Prometedores,-1.3279,-0.6597,0.0524
+CLI-10003,Colombia,Tecnología,Web Desktop,18,159,9,721.04,1.8,21.1,2.1,1,En Riesgo / Inactivos,0.2124,1.3317,0.1284
+CLI-10617,Colombia,Salud y Belleza,Web Desktop,18,42,10,791.52,2.4,10.8,4.3,3,Clientes Leales Activos,0.6696,0.2564,0.1226
+CLI-10974,Argentina,Tecnología,Social Commerce,15,20,13,1474.17,4.0,12.3,4.8,0,Campeones VIP,1.4753,-0.1167,-0.0242
+CLI-10809,México,Hogar y Decoración,Social Commerce,34,4,16,1907.26,4.6,13.4,4.6,0,Campeones VIP,2.133,-1.0204,-0.0174
+CLI-11052,Colombia,Tecnología,Web Desktop,6,18,3,109.95,3.4,2.1,4.0,2,Nuevos / Prometedores,-1.3106,-0.9409,0.0933
+CLI-10757,Colombia,Moda y Accesorios,Social Commerce,16,215,6,443.52,2.6,11.0,2.5,1,En Riesgo / Inactivos,-0.5298,1.4342,0.035
+CLI-10479,México,Moda y Accesorios,App Móvil,11,162,4,479.62,1.0,4.1,4.2,1,En Riesgo / Inactivos,-0.7689,1.1162,-0.3883
+CLI-10946,Colombia,Salud y Belleza,Web Desktop,31,5,21,2945.19,3.8,3.8,4.8,0,Campeones VIP,2.6981,-0.7425,0.0007
+CLI-10694,Colombia,Tecnología,App Móvil,23,22,20,3022.06,3.9,9.3,4.8,0,Campeones VIP,2.408,0.2039,-0.0261
+CLI-10812,México,Moda y Accesorios,Web Desktop,48,20,23,4304.96,5.2,19.4,4.1,0,Campeones VIP,2.835,0.2487,-0.1213
+CLI-10005,Colombia,Hogar y Decoración,Web Desktop,38,6,18,2193.52,3.4,5.4,4.6,0,Campeones VIP,2.2967,-0.7396,0.0328
+CLI-10100,Chile,Moda y Accesorios,App Móvil,34,14,18,1853.93,3.6,3.5,4.9,0,Campeones VIP,2.0439,-0.2419,0.1753
+CLI-10849,Colombia,Moda y Accesorios,App Móvil,12,165,4,350.17,3.4,6.0,2.0,1,En Riesgo / Inactivos,-0.9504,1.0763,-0.2045
+CLI-10519,Perú,Tecnología,Web Desktop,16,7,11,1623.92,4.1,3.3,4.5,0,Campeones VIP,1.5461,-0.8239,-0.3046
+CLI-11058,México,Hogar y Decoración,App Móvil,19,42,9,577.39,3.6,7.5,4.3,3,Clientes Leales Activos,0.3769,0.1745,0.2065
+CLI-10857,México,Moda y Accesorios,Web Desktop,17,64,7,400.51,3.2,8.9,4.0,3,Clientes Leales Activos,-0.1651,0.3926,0.1883
+CLI-10745,Chile,Moda y Accesorios,Social Commerce,5,38,4,100.15,1.0,10.8,4.3,2,Nuevos / Prometedores,-1.2752,-0.3567,0.4032
+CLI-10394,México,Hogar y Decoración,Web Desktop,13,36,6,709.28,2.5,6.2,4.7,3,Clientes Leales Activos,0.1434,0.012,-0.3245
+CLI-10621,México,Tecnología,Web Desktop,21,25,10,984.64,1.2,7.8,4.2,3,Clientes Leales Activos,0.9067,-0.0939,-0.0349
+CLI-10227,Argentina,Hogar y Decoración,Web Desktop,11,41,7,648.12,3.5,22.1,4.0,3,Clientes Leales Activos,0.2063,0.1257,-0.1162
+CLI-10845,Argentina,Moda y Accesorios,App Móvil,17,31,8,541.0,2.6,28.5,3.7,3,Clientes Leales Activos,0.2851,-0.0948,0.1141
+CLI-11032,Colombia,Hogar y Decoración,Web Desktop,10,32,8,561.1,2.8,5.6,4.4,3,Clientes Leales Activos,0.2999,-0.0641,0.0934
+CLI-10654,México,Tecnología,Web Desktop,21,55,9,939.74,4.2,6.5,4.2,3,Clientes Leales Activos,0.6118,0.4807,-0.0834
+CLI-10398,Perú,Deportes,Web Desktop,9,152,3,268.73,2.7,11.9,3.7,1,En Riesgo / Inactivos,-1.3025,0.9087,-0.2936
+CLI-10066,México,Moda y Accesorios,Web Desktop,25,7,15,1380.16,4.7,12.8,4.7,0,Campeones VIP,1.7694,-0.7876,0.1426
+CLI-10067,Colombia,Deportes,App Móvil,6,20,4,33.26,1.2,21.9,3.5,2,Nuevos / Prometedores,-1.6511,-0.9926,0.897
+CLI-10377,Chile,Tecnología,Web Desktop,28,12,17,2019.32,6.6,15.6,4.7,0,Campeones VIP,2.0641,-0.3404,0.0462
+CLI-10211,Colombia,Moda y Accesorios,App Móvil,19,237,8,846.47,2.4,17.0,1.7,1,En Riesgo / Inactivos,0.0967,1.7026,-0.0721
+CLI-10012,México,Hogar y Decoración,App Móvil,2,1,2,63.39,2.1,23.6,4.2,2,Nuevos / Prometedores,-1.4585,-2.5898,-0.0087
+CLI-11070,México,Salud y Belleza,App Móvil,21,43,10,906.38,1.3,17.6,3.8,3,Clientes Leales Activos,0.747,0.3009,0.0387
+CLI-10830,Perú,Hogar y Decoración,App Móvil,8,41,6,524.64,2.0,30.2,3.7,3,Clientes Leales Activos,-0.0602,0.0561,-0.1366
+CLI-10299,Perú,Moda y Accesorios,App Móvil,13,45,10,1366.37,5.6,20.7,5.0,3,Clientes Leales Activos,0.9938,0.418,-0.224
+CLI-10522,Colombia,Moda y Accesorios,Web Desktop,3,39,2,126.89,1.4,8.5,3.5,2,Nuevos / Prometedores,-1.6762,-0.4082,-0.2452
+CLI-10862,Colombia,Tecnología,App Móvil,9,110,5,546.59,3.4,5.7,3.6,1,En Riesgo / Inactivos,-0.4139,0.8394,-0.2878
+CLI-11085,Colombia,Hogar y Decoración,App Móvil,19,25,9,792.26,2.3,3.9,3.9,3,Clientes Leales Activos,0.6686,-0.1584,-0.0074
+CLI-10826,Chile,Moda y Accesorios,Web Desktop,16,16,9,576.6,3.1,20.7,3.6,3,Clientes Leales Activos,0.5643,-0.5359,0.1709
+CLI-11179,Colombia,Salud y Belleza,Web Desktop,9,131,4,435.1,1.0,13.1,3.2,1,En Riesgo / Inactivos,-0.7743,0.9099,-0.3407
+CLI-11148,Argentina,Deportes,App Móvil,6,41,3,194.12,1.6,2.1,4.3,2,Nuevos / Prometedores,-1.1849,-0.2401,-0.1719
+CLI-10362,México,Deportes,App Móvil,11,29,5,585.77,1.0,5.4,4.9,3,Clientes Leales Activos,-0.0889,-0.222,-0.3846
+CLI-11083,Colombia,Deportes,Social Commerce,9,41,4,172.95,2.7,17.5,2.8,2,Nuevos / Prometedores,-1.0178,-0.2111,0.1245
+CLI-10471,Colombia,Tecnología,App Móvil,6,29,4,179.04,1.2,28.0,3.6,2,Nuevos / Prometedores,-0.93,-0.4694,0.0925
+CLI-10855,México,Moda y Accesorios,Web Desktop,6,58,4,145.81,1.8,8.0,4.2,2,Nuevos / Prometedores,-1.1777,0.0363,0.2284
+CLI-10581,Colombia,Moda y Accesorios,App Móvil,6,32,3,171.38,1.4,5.0,4.3,2,Nuevos / Prometedores,-1.199,-0.4507,-0.1151
+CLI-10661,Chile,Moda y Accesorios,Social Commerce,4,19,2,68.61,2.4,6.3,4.1,2,Nuevos / Prometedores,-1.8309,-1.0349,0.0328
+CLI-10273,México,Moda y Accesorios,App Móvil,4,38,2,82.06,2.6,27.3,3.9,2,Nuevos / Prometedores,-1.8827,-0.4956,-0.0276
+CLI-10526,Colombia,Moda y Accesorios,Web Desktop,19,28,9,792.62,1.6,3.5,4.0,3,Clientes Leales Activos,0.6467,-0.0746,-0.0034
+CLI-10237,Colombia,Hogar y Decoración,Web Desktop,31,7,20,2179.4,3.2,27.5,4.5,0,Campeones VIP,2.3868,-0.6251,0.1643
+CLI-10761,Colombia,Moda y Accesorios,Web Desktop,14,51,8,748.81,2.1,8.9,3.8,3,Clientes Leales Activos,0.3744,0.352,-0.0639
+CLI-10002,Argentina,Deportes,Web Desktop,15,254,6,487.49,2.9,10.5,3.4,1,En Riesgo / Inactivos,-0.5169,1.6064,-0.0127
+CLI-10006,Colombia,Moda y Accesorios,Web Desktop,40,10,21,3372.98,3.9,10.4,4.8,0,Campeones VIP,2.6822,-0.2975,-0.0752
+CLI-10311,Colombia,Moda y Accesorios,App Móvil,39,15,20,2544.71,2.3,5.4,4.4,0,Campeones VIP,2.3615,-0.1026,0.0817
+CLI-11039,Perú,Hogar y Decoración,App Móvil,15,39,9,845.15,3.5,14.7,3.7,3,Clientes Leales Activos,0.6189,0.189,-0.0305
+CLI-10363,México,Salud y Belleza,Web Desktop,12,187,3,260.17,2.6,10.0,3.8,1,En Riesgo / Inactivos,-1.3694,1.0899,-0.266
+CLI-11100,Colombia,Moda y Accesorios,Web Desktop,15,4,11,1917.54,3.1,20.2,4.8,0,Campeones VIP,1.7382,-1.1037,-0.433
+CLI-10215,Chile,Salud y Belleza,App Móvil,11,28,6,535.94,2.3,6.6,4.2,3,Clientes Leales Activos,0.029,-0.2301,-0.1643
+CLI-10898,México,Hogar y Decoración,App Móvil,19,26,10,1332.45,3.7,10.1,4.4,3,Clientes Leales Activos,1.0885,-0.0048,-0.2289
+CLI-10027,Chile,Tecnología,Web Desktop,15,24,9,460.69,3.5,8.2,3.9,3,Clientes Leales Activos,0.3586,-0.2893,0.3192
+CLI-11168,Argentina,Tecnología,App Móvil,19,44,15,1520.3,5.3,14.9,4.7,3,Clientes Leales Activos,1.4922,0.5123,0.1443
+CLI-10874,Colombia,Tecnología,Web Desktop,19,17,14,2574.21,3.5,9.6,4.7,0,Campeones VIP,1.9531,-0.0971,-0.3287
+CLI-10670,México,Tecnología,App Móvil,48,23,24,3114.8,3.1,16.8,4.6,0,Campeones VIP,2.6296,0.287,0.1702
+CLI-10931,Colombia,Deportes,Social Commerce,3,35,2,26.04,3.5,5.2,3.4,2,Nuevos / Prometedores,-2.3752,-0.7207,0.4947
+CLI-10482,México,Moda y Accesorios,App Móvil,27,44,12,716.83,3.5,10.0,4.5,3,Clientes Leales Activos,0.7881,0.3136,0.3799
+CLI-10927,Colombia,Tecnología,Web Desktop,17,196,6,307.67,1.8,4.4,3.8,1,En Riesgo / Inactivos,-0.711,1.2844,0.241
+CLI-10947,Perú,Salud y Belleza,Social Commerce,2,34,1,23.0,2.0,8.0,3.0,2,Nuevos / Prometedores,-2.8081,-0.8411,0.1448
+CLI-10548,México,Moda y Accesorios,App Móvil,12,172,4,443.91,2.2,17.7,3.3,1,En Riesgo / Inactivos,-0.8273,1.1561,-0.3399
+CLI-10354,Chile,Hogar y Decoración,App Móvil,40,4,19,2766.21,2.9,18.2,4.5,0,Campeones VIP,2.5736,-0.9005,-0.0782
+CLI-11060,México,Moda y Accesorios,Social Commerce,4,37,2,119.19,3.1,7.8,2.9,2,Nuevos / Prometedores,-1.6965,-0.4587,-0.2153
+CLI-10423,Colombia,Salud y Belleza,App Móvil,12,37,8,612.64,1.6,8.0,4.1,3,Clientes Leales Activos,0.322,0.0629,0.0461
+CLI-10256,Colombia,Salud y Belleza,App Móvil,5,35,2,66.1,2.8,0.4,3.0,2,Nuevos / Prometedores,-1.9673,-0.591,0.0737
+CLI-10291,México,Hogar y Decoración,App Móvil,40,6,25,3921.36,3.6,22.5,4.8,0,Campeones VIP,3.0722,-0.5328,0.0074
+CLI-10025,Chile,Tecnología,Social Commerce,2,1,1,47.16,1.5,8.7,3.6,2,Nuevos / Prometedores,-1.9804,-2.7146,-0.2717
+CLI-10336,Perú,Salud y Belleza,Web Desktop,5,68,2,93.43,1.7,16.0,3.3,2,Nuevos / Prometedores,-1.9436,-0.0123,-0.0678
+CLI-10411,México,Moda y Accesorios,App Móvil,4,17,3,133.24,2.8,25.7,4.5,2,Nuevos / Prometedores,-1.2049,-0.9506,-0.0069
+CLI-10047,Colombia,Deportes,Social Commerce,18,181,6,300.37,2.9,17.4,3.2,1,En Riesgo / Inactivos,-0.7049,1.2077,0.2508
+CLI-10318,México,Moda y Accesorios,App Móvil,32,20,19,1555.94,3.7,19.4,4.8,0,Campeones VIP,1.9246,-0.0178,0.3685
+CLI-10106,Chile,Hogar y Decoración,App Móvil,14,53,11,808.12,2.0,9.6,4.7,3,Clientes Leales Activos,0.7307,0.4648,0.2198
+CLI-10816,Perú,Tecnología,Web Desktop,10,213,2,115.8,1.7,13.6,2.6,1,En Riesgo / Inactivos,-2.1028,1.0162,-0.1246
+CLI-10055,Colombia,Moda y Accesorios,Social Commerce,7,35,3,116.89,3.2,15.9,4.2,2,Nuevos / Prometedores,-1.4097,-0.4439,0.0873
+CLI-10535,Chile,Moda y Accesorios,Social Commerce,6,25,3,123.35,3.4,21.9,4.4,2,Nuevos / Prometedores,-1.3164,-0.6872,0.0469
+CLI-10213,Colombia,Hogar y Decoración,Social Commerce,15,24,9,659.33,2.9,13.5,4.4,3,Clientes Leales Activos,0.5668,-0.2231,0.1043
+CLI-10120,Argentina,Deportes,Social Commerce,8,55,3,158.57,1.2,26.1,3.7,2,Nuevos / Prometedores,-1.3507,-0.041,-0.0524
+CLI-11080,Chile,Hogar y Decoración,Social Commerce,8,30,4,243.66,2.3,19.5,3.4,2,Nuevos / Prometedores,-0.7749,-0.3926,-0.0732
+CLI-10430,Colombia,Moda y Accesorios,Social Commerce,19,15,12,1135.05,2.9,6.5,4.6,3,Clientes Leales Activos,1.2785,-0.3879,0.0494
+CLI-10533,Argentina,Hogar y Decoración,Web Desktop,21,259,6,405.78,2.5,2.3,3.1,1,En Riesgo / Inactivos,-0.626,1.5915,0.0958
+CLI-10072,Colombia,Tecnología,App Móvil,25,8,18,2241.12,4.6,24.1,4.7,0,Campeones VIP,2.2656,-0.5633,0.0268
+CLI-10969,Colombia,Hogar y Decoración,App Móvil,10,33,8,439.81,3.4,12.6,4.2,3,Clientes Leales Activos,0.1538,-0.0853,0.2391
+CLI-11018,México,Moda y Accesorios,Web Desktop,7,23,3,63.37,1.0,16.0,3.4,2,Nuevos / Prometedores,-1.6188,-0.8493,0.3726
+CLI-10631,Colombia,Hogar y Decoración,Social Commerce,5,14,4,158.41,2.9,12.6,4.7,2,Nuevos / Prometedores,-0.8553,-1.008,0.1307
+CLI-10963,Perú,Moda y Accesorios,Web Desktop,12,53,7,590.63,3.1,16.0,4.4,3,Clientes Leales Activos,0.098,0.3109,-0.0494
+CLI-10912,Argentina,Deportes,Web Desktop,16,276,5,423.26,1.6,26.1,2.4,1,En Riesgo / Inactivos,-0.7808,1.6245,-0.094
+CLI-10802,México,Moda y Accesorios,Web Desktop,25,115,11,1652.3,3.0,10.5,2.4,3,Clientes Leales Activos,1.0078,1.2534,-0.2097
+CLI-10566,México,Moda y Accesorios,Web Desktop,16,38,10,687.38,3.1,6.5,4.9,3,Clientes Leales Activos,0.6057,0.1519,0.2058
+CLI-10728,Colombia,Salud y Belleza,Social Commerce,12,23,8,623.21,2.2,9.0,4.2,3,Clientes Leales Activos,0.4261,-0.2891,0.0175
+CLI-10746,Colombia,Tecnología,Web Desktop,13,36,6,629.95,1.1,16.1,4.3,3,Clientes Leales Activos,0.0731,-0.0104,-0.2519
+CLI-10514,Perú,Hogar y Decoración,App Móvil,25,12,15,1993.73,4.2,5.8,4.5,0,Campeones VIP,1.9186,-0.3721,-0.0869
+CLI-10325,Argentina,Salud y Belleza,Web Desktop,18,170,6,818.37,2.2,5.0,2.3,1,En Riesgo / Inactivos,-0.1139,1.3342,-0.3466
+CLI-10944,México,Moda y Accesorios,Social Commerce,19,58,8,815.66,1.6,16.9,4.4,3,Clientes Leales Activos,0.3986,0.4716,-0.1117
+CLI-10316,Colombia,Deportes,Web Desktop,15,46,9,942.58,1.1,15.5,4.3,3,Clientes Leales Activos,0.6513,0.3391,-0.0926
+CLI-10811,México,Moda y Accesorios,Social Commerce,3,31,2,77.96,2.3,8.0,5.0,2,Nuevos / Prometedores,-1.8658,-0.6585,-0.0106
+CLI-10846,México,Deportes,App Móvil,27,6,24,3445.77,3.3,11.5,4.1,0,Campeones VIP,2.9335,-0.5718,0.0524
+CLI-10541,Colombia,Salud y Belleza,Web Desktop,19,145,10,439.58,1.6,13.3,2.8,1,En Riesgo / Inactivos,0.0517,1.1803,0.5308
+CLI-10701,Chile,Tecnología,Web Desktop,18,24,13,1937.2,5.9,16.3,4.9,0,Campeones VIP,1.6185,0.0713,-0.2011
+CLI-11034,Perú,Hogar y Decoración,Web Desktop,48,15,24,3965.24,4.8,2.6,5.0,0,Campeones VIP,2.8788,0.0397,-0.0201
+CLI-10765,Colombia,Deportes,App Móvil,11,165,5,319.91,1.0,7.8,4.2,1,En Riesgo / Inactivos,-0.811,1.1006,0.0426
+CLI-10560,Colombia,Moda y Accesorios,Web Desktop,11,209,3,299.04,1.9,17.1,3.4,1,En Riesgo / Inactivos,-1.3211,1.2157,-0.3386
+CLI-10060,Chile,Hogar y Decoración,Social Commerce,15,28,12,1261.57,2.4,18.4,4.4,3,Clientes Leales Activos,1.2269,0.0788,0.0037
+CLI-10739,Perú,Deportes,App Móvil,23,63,10,546.88,1.0,19.1,4.1,3,Clientes Leales Activos,0.3652,0.5103,0.365
+CLI-10092,Chile,Hogar y Decoración,Web Desktop,18,240,6,520.49,2.5,14.8,1.9,1,En Riesgo / Inactivos,-0.4652,1.5654,-0.0543
+CLI-10876,Colombia,Moda y Accesorios,Web Desktop,15,266,5,432.24,1.9,16.6,1.7,1,En Riesgo / Inactivos,-0.7597,1.5935,-0.108
+CLI-10712,México,Moda y Accesorios,App Móvil,12,36,8,608.11,2.6,13.7,4.2,3,Clientes Leales Activos,0.3232,0.0404,0.0495
+CLI-10351,Perú,Salud y Belleza,Social Commerce,4,1,3,153.45,1.7,5.7,3.9,2,Nuevos / Prometedores,-0.7454,-2.3932,-0.1557
+CLI-10953,Colombia,Deportes,App Móvil,3,50,1,55.42,1.6,4.1,3.8,2,Nuevos / Prometedores,-2.5097,-0.4208,-0.2299
+CLI-10280,Colombia,Salud y Belleza,App Móvil,3,7,2,43.07,2.6,9.7,4.1,2,Nuevos / Prometedores,-1.8683,-1.7555,0.2166
+CLI-11088,Colombia,Moda y Accesorios,Social Commerce,5,48,3,112.35,4.1,7.4,3.8,2,Nuevos / Prometedores,-1.4944,-0.2044,0.12
+CLI-10422,México,Deportes,App Móvil,40,27,22,3392.72,2.5,21.3,4.6,0,Campeones VIP,2.5575,0.4021,0.0109
+CLI-10359,Colombia,Moda y Accesorios,Web Desktop,12,197,3,203.74,1.7,6.5,3.7,1,En Riesgo / Inactivos,-1.5117,1.0962,-0.1298
+CLI-10493,México,Moda y Accesorios,App Móvil,29,65,14,710.15,2.5,12.9,4.2,3,Clientes Leales Activos,0.863,0.659,0.5705
+CLI-10561,Perú,Salud y Belleza,Social Commerce,16,38,7,608.47,1.0,18.2,4.7,3,Clientes Leales Activos,0.1847,0.055,-0.0808
+CLI-10850,Colombia,Tecnología,Web Desktop,38,22,18,2544.85,3.6,23.5,4.7,0,Campeones VIP,2.1719,0.1413,-0.027
+CLI-10588,México,Hogar y Decoración,Web Desktop,46,3,25,4367.23,2.9,8.2,4.7,0,Campeones VIP,3.2466,-0.8766,-0.0908
+CLI-10668,Argentina,Tecnología,Social Commerce,16,33,9,712.37,2.3,9.7,3.7,3,Clientes Leales Activos,0.5499,0.0284,0.069
+CLI-11090,México,Moda y Accesorios,Social Commerce,5,41,2,92.6,2.9,21.3,3.8,2,Nuevos / Prometedores,-1.8406,-0.4184,-0.0842
+CLI-10182,México,Tecnología,App Móvil,8,35,4,189.64,1.4,10.1,4.3,2,Nuevos / Prometedores,-0.9378,-0.3179,0.069
+CLI-11084,Colombia,Salud y Belleza,App Móvil,7,27,4,218.65,1.4,7.1,4.1,2,Nuevos / Prometedores,-0.8116,-0.4893,-0.0179
+CLI-10458,México,Hogar y Decoración,Web Desktop,15,7,13,2423.15,3.7,11.6,4.9,0,Campeones VIP,1.9857,-0.7026,-0.3977
+CLI-10110,Perú,Tecnología,Web Desktop,21,41,10,710.27,2.8,8.7,4.5,3,Clientes Leales Activos,0.6096,0.2169,0.1887
+CLI-10370,Colombia,Tecnología,App Móvil,18,24,13,1324.22,5.0,6.9,4.6,3,Clientes Leales Activos,1.372,-0.0071,0.0533
+CLI-10239,Argentina,Hogar y Decoración,App Móvil,25,16,19,2892.19,5.0,34.4,4.7,0,Campeones VIP,2.3794,-0.0427,-0.0662
+CLI-11105,México,Hogar y Decoración,Web Desktop,34,9,18,2770.43,3.6,9.3,4.8,0,Campeones VIP,2.3899,-0.4445,-0.1178
+CLI-11138,México,Tecnología,Web Desktop,13,22,8,289.57,1.6,9.7,4.4,3,Clientes Leales Activos,0.0012,-0.4591,0.4632
+CLI-10930,Colombia,Tecnología,App Móvil,37,11,17,2449.96,3.9,17.3,4.8,0,Campeones VIP,2.2088,-0.3562,-0.0905
+CLI-10204,Colombia,Deportes,App Móvil,15,305,3,145.87,2.7,18.6,3.3,1,En Riesgo / Inactivos,-1.7918,1.45,0.0686
+CLI-10823,México,Tecnología,Web Desktop,15,56,7,625.53,2.6,22.6,3.7,3,Clientes Leales Activos,0.12,0.3658,-0.0819
+CLI-10261,Colombia,Salud y Belleza,Social Commerce,3,1,2,63.39,1.3,9.7,3.4,2,Nuevos / Prometedores,-1.4585,-2.5898,-0.0087
+CLI-10594,México,Tecnología,Social Commerce,6,28,3,184.82,2.2,7.2,3.6,2,Nuevos / Prometedores,-1.1335,-0.5384,-0.1605
+CLI-10665,Chile,Salud y Belleza,App Móvil,25,37,17,2797.44,4.0,2.8,4.7,0,Campeones VIP,2.0703,0.5357,-0.1394
+CLI-10339,Perú,Tecnología,Web Desktop,25,28,17,2779.45,3.3,10.4,4.8,0,Campeones VIP,2.1218,0.3236,-0.1456
+CLI-10844,México,Salud y Belleza,Web Desktop,21,10,17,2330.55,5.0,8.6,4.6,0,Campeones VIP,2.1913,-0.4284,-0.0588
+CLI-10485,México,Salud y Belleza,Web Desktop,3,44,1,13.44,1.5,7.0,4.7,2,Nuevos / Prometedores,-3.0704,-0.7086,0.3713
+CLI-10183,México,Salud y Belleza,Social Commerce,2,9,1,35.99,2.7,14.6,3.4,2,Nuevos / Prometedores,-2.3753,-1.7085,-0.096
+CLI-10137,Chile,Moda y Accesorios,App Móvil,18,217,8,812.56,3.9,5.5,3.9,1,En Riesgo / Inactivos,0.0936,1.613,-0.0507
+CLI-11171,México,Tecnología,App Móvil,8,58,4,134.7,1.9,15.2,4.5,2,Nuevos / Prometedores,-1.2176,0.0237,0.2696
+CLI-10723,Argentina,Moda y Accesorios,Social Commerce,16,241,4,284.52,2.9,13.6,2.9,1,En Riesgo / Inactivos,-1.1562,1.3871,-0.0692
+CLI-11068,Colombia,Deportes,Web Desktop,18,53,9,731.79,2.4,18.1,3.7,3,Clientes Leales Activos,0.4681,0.4028,0.0714
+CLI-10080,México,Moda y Accesorios,App Móvil,5,24,3,142.72,3.6,6.6,3.5,2,Nuevos / Prometedores,-1.2356,-0.6939,-0.0299
+CLI-10513,Argentina,Salud y Belleza,App Móvil,4,23,2,149.24,2.1,17.8,3.7,2,Nuevos / Prometedores,-1.4899,-0.7781,-0.3496
+CLI-11097,Colombia,Tecnología,App Móvil,11,28,5,243.47,2.4,19.2,3.9,3,Clientes Leales Activos,-0.5725,-0.4041,0.1203
+CLI-10778,Colombia,Hogar y Decoración,App Móvil,12,117,5,392.37,1.2,7.1,4.2,1,En Riesgo / Inactivos,-0.6172,0.8327,-0.0899
+CLI-10029,México,Hogar y Decoración,App Móvil,26,5,13,1148.27,4.6,7.9,4.7,0,Campeones VIP,1.5512,-1.0512,0.094
+CLI-11093,Chile,Tecnología,App Móvil,16,38,11,813.9,1.7,9.0,4.1,3,Clientes Leales Activos,0.8043,0.2047,0.2019
+CLI-10165,México,Moda y Accesorios,App Móvil,5,45,3,115.81,1.0,7.6,3.3,2,Nuevos / Prometedores,-1.4659,-0.2506,0.102
+CLI-10248,México,Moda y Accesorios,Social Commerce,5,1,3,150.23,2.6,15.2,3.9,2,Nuevos / Prometedores,-0.7562,-2.3966,-0.1445
+CLI-10307,México,Deportes,Web Desktop,17,36,9,828.36,2.1,6.9,3.9,3,Clientes Leales Activos,0.623,0.1235,-0.0211
+CLI-10780,Perú,Hogar y Decoración,Web Desktop,8,166,2,212.08,2.1,16.3,3.6,1,En Riesgo / Inactivos,-1.7346,0.8872,-0.4543
+CLI-10738,Colombia,Tecnología,App Móvil,10,36,6,514.28,1.3,8.1,5.0,3,Clientes Leales Activos,-0.0451,-0.0479,-0.1299
+CLI-10346,México,Deportes,Social Commerce,12,155,5,395.23,2.8,14.5,2.5,1,En Riesgo / Inactivos,-0.6788,1.0819,-0.0814
+CLI-10334,Perú,Tecnología,App Móvil,13,1,10,1609.91,3.5,17.3,4.8,0,Campeones VIP,1.6789,-1.7358,-0.4451
+CLI-10285,Colombia,Salud y Belleza,App Móvil,28,4,19,3051.76,3.3,11.6,4.7,0,Campeones VIP,2.6412,-0.879,-0.148
+CLI-10971,Chile,Moda y Accesorios,Social Commerce,7,38,4,163.97,1.3,15.5,4.9,2,Nuevos / Prometedores,-1.0295,-0.2786,0.1497
+CLI-10097,Colombia,Salud y Belleza,Web Desktop,11,33,6,448.73,1.0,12.0,4.2,3,Clientes Leales Activos,-0.1056,-0.1391,-0.0527
+CLI-10626,Colombia,Salud y Belleza,Social Commerce,10,41,7,136.41,1.5,25.6,4.5,3,Clientes Leales Activos,-0.6434,-0.1445,0.7608
+CLI-11047,Argentina,Hogar y Decoración,Web Desktop,37,21,25,3581.55,3.2,17.6,4.6,0,Campeones VIP,2.792,0.2625,0.1154
+CLI-10933,Colombia,Moda y Accesorios,Web Desktop,14,160,5,559.79,2.0,7.3,3.5,1,En Riesgo / Inactivos,-0.4875,1.1735,-0.2852
+CLI-10710,Argentina,Moda y Accesorios,Web Desktop,12,141,6,403.98,2.9,16.4,4.4,1,En Riesgo / Inactivos,-0.4815,1.0361,0.0699
+CLI-10839,México,Moda y Accesorios,Social Commerce,20,213,7,462.61,3.1,20.3,3.5,1,En Riesgo / Inactivos,-0.3605,1.4635,0.1577
+CLI-10628,Perú,Tecnología,Web Desktop,14,7,13,1901.42,3.7,11.2,4.8,0,Campeones VIP,1.8238,-0.7541,-0.2306
+CLI-10819,México,Hogar y Decoración,App Móvil,16,30,9,342.88,3.6,15.0,4.2,3,Clientes Leales Activos,0.149,-0.1771,0.4989
+CLI-10774,México,Hogar y Decoración,App Móvil,2,24,1,66.32,3.0,16.7,4.2,2,Nuevos / Prometedores,-2.2791,-0.9544,-0.3435
+CLI-10970,Perú,Salud y Belleza,Social Commerce,16,206,5,451.28,2.0,8.0,4.1,1,En Riesgo / Inactivos,-0.6722,1.3635,-0.1455
+CLI-10065,Argentina,Tecnología,Social Commerce,15,160,6,628.7,2.6,11.1,2.5,1,En Riesgo / Inactivos,-0.2568,1.2296,-0.187
+CLI-11007,México,Moda y Accesorios,Social Commerce,4,27,2,112.48,2.6,19.5,3.8,2,Nuevos / Prometedores,-1.662,-0.7055,-0.198
+CLI-10760,Perú,Tecnología,App Móvil,36,10,18,2615.0,2.5,3.2,4.2,0,Campeones VIP,2.3328,-0.3902,-0.0737
+CLI-10582,Perú,Hogar y Decoración,Web Desktop,18,59,9,665.02,2.0,3.9,3.8,3,Clientes Leales Activos,0.3883,0.471,0.1346
+CLI-11094,Colombia,Tecnología,App Móvil,10,53,7,384.89,3.9,6.8,4.0,3,Clientes Leales Activos,-0.147,0.233,0.2035
+CLI-11109,Colombia,Hogar y Decoración,App Móvil,26,37,22,3397.83,3.7,11.0,4.4,0,Campeones VIP,2.4955,0.6401,0.0221
+CLI-10302,Perú,Moda y Accesorios,Social Commerce,9,190,2,124.8,3.5,30.3,2.9,1,En Riesgo / Inactivos,-2.038,0.9233,-0.1682
+CLI-10254,Colombia,Deportes,App Móvil,19,34,12,1609.5,4.7,7.6,4.4,3,Clientes Leales Activos,1.3441,0.2744,-0.1497
+CLI-10980,Perú,Hogar y Decoración,App Móvil,15,46,9,907.43,3.2,14.7,4.5,3,Clientes Leales Activos,0.628,0.3317,-0.0686
+CLI-10952,Chile,Tecnología,App Móvil,33,2,19,3411.18,4.0,15.8,4.9,0,Campeones VIP,2.8053,-1.181,-0.2447
+CLI-10312,Perú,Tecnología,Web Desktop,23,2,12,1185.34,4.3,17.8,4.4,0,Campeones VIP,1.6053,-1.5097,-0.0367
+CLI-10542,Colombia,Salud y Belleza,Web Desktop,26,30,14,939.6,1.6,22.3,3.8,3,Clientes Leales Activos,1.193,0.1065,0.3646
+CLI-10221,Chile,Moda y Accesorios,Web Desktop,16,185,5,353.89,2.6,10.7,3.9,1,En Riesgo / Inactivos,-0.7827,1.2218,-0.0096
+CLI-10477,México,Deportes,Web Desktop,19,189,7,569.39,3.6,10.0,4.2,1,En Riesgo / Inactivos,-0.2117,1.392,0.0285
+CLI-10388,México,Moda y Accesorios,Social Commerce,10,207,2,140.47,2.0,16.1,2.1,1,En Riesgo / Inactivos,-1.9997,1.0205,-0.2252
+CLI-10235,Colombia,Tecnología,Web Desktop,10,223,3,274.0,3.2,28.3,4.0,1,En Riesgo / Inactivos,-1.3844,1.2604,-0.2865
+CLI-10859,México,Tecnología,App Móvil,43,8,20,1649.93,5.0,13.3,4.7,0,Campeones VIP,2.1819,-0.6025,0.3579
+CLI-10983,Chile,Tecnología,App Móvil,41,23,22,3733.81,2.7,5.1,4.7,0,Campeones VIP,2.6559,0.306,-0.0646
+CLI-11054,México,Moda y Accesorios,Web Desktop,5,16,3,92.18,2.7,16.0,3.2,2,Nuevos / Prometedores,-1.3745,-1.0501,0.1774
+CLI-10305,Chile,Salud y Belleza,App Móvil,5,30,3,105.93,1.2,10.5,3.9,2,Nuevos / Prometedores,-1.4271,-0.5759,0.1311
+CLI-11121,México,Moda y Accesorios,Social Commerce,6,13,3,83.33,2.3,10.3,3.8,2,Nuevos / Prometedores,-1.3853,-1.2065,0.2199
+CLI-10807,Colombia,Moda y Accesorios,Social Commerce,3,18,2,135.7,3.5,7.5,3.2,2,Nuevos / Prometedores,-1.4914,-0.9682,-0.3091
+CLI-10788,México,Tecnología,App Móvil,25,34,11,1147.0,3.7,7.0,4.0,3,Clientes Leales Activos,1.038,0.1866,-0.0203
+CLI-10937,Chile,Deportes,Social Commerce,5,36,3,63.85,1.4,14.6,3.4,2,Nuevos / Prometedores,-1.7039,-0.5141,0.3861
+CLI-11149,Colombia,Salud y Belleza,Social Commerce,8,21,4,209.3,2.2,16.0,5.0,2,Nuevos / Prometedores,-0.7861,-0.6797,-0.0036
+CLI-10249,Chile,Tecnología,Web Desktop,5,28,2,97.74,3.6,12.8,4.4,2,Nuevos / Prometedores,-1.7376,-0.7003,-0.126
+CLI-11166,Argentina,Tecnología,App Móvil,4,24,2,37.76,3.1,30.5,3.1,2,Nuevos / Prometedores,-2.1434,-0.9524,0.3181
+CLI-10609,Colombia,Hogar y Decoración,Web Desktop,19,268,7,572.84,1.1,1.7,3.4,1,En Riesgo / Inactivos,-0.294,1.7168,0.0415
+CLI-10071,Chile,Moda y Accesorios,Social Commerce,19,18,12,898.49,2.7,22.6,4.2,3,Clientes Leales Activos,1.1006,-0.3076,0.205
+CLI-10094,Colombia,Tecnología,App Móvil,5,35,3,76.12,3.0,25.9,3.0,2,Nuevos / Prometedores,-1.6164,-0.5096,0.3005
+CLI-10787,México,Deportes,App Móvil,17,38,8,528.51,2.1,16.6,3.9,3,Clientes Leales Activos,0.2304,0.056,0.136
+CLI-10033,Colombia,Salud y Belleza,Social Commerce,3,17,2,85.07,2.8,33.5,3.9,2,Nuevos / Prometedores,-1.7091,-1.0807,-0.0756
+CLI-11077,México,Salud y Belleza,Social Commerce,18,138,7,755.54,2.0,11.7,3.2,1,En Riesgo / Inactivos,0.0304,1.163,-0.1586
+CLI-10785,México,Moda y Accesorios,App Móvil,9,35,4,122.44,1.7,14.4,3.5,2,Nuevos / Prometedores,-1.1599,-0.3885,0.2982
+CLI-10593,Chile,Salud y Belleza,Web Desktop,15,25,10,783.94,3.4,8.6,4.4,3,Clientes Leales Activos,0.7678,-0.138,0.1084
+CLI-10448,Chile,Moda y Accesorios,Social Commerce,13,38,9,550.7,1.5,10.0,4.4,3,Clientes Leales Activos,0.3699,0.0881,0.2309
+CLI-10445,Argentina,Tecnología,App Móvil,4,44,2,148.68,2.6,5.6,2.5,2,Nuevos / Prometedores,-1.6215,-0.289,-0.3225
+CLI-10841,Chile,Moda y Accesorios,Web Desktop,15,251,6,283.2,3.3,4.9,3.0,1,En Riesgo / Inactivos,-0.8168,1.4989,0.2993
+CLI-11197,Perú,Hogar y Decoración,App Móvil,3,20,2,67.24,3.8,5.7,4.5,2,Nuevos / Prometedores,-1.8499,-1.0015,0.0443
+CLI-11061,Colombia,Hogar y Decoración,Social Commerce,6,1,3,116.35,1.4,16.6,4.1,2,Nuevos / Prometedores,-0.8839,-2.4373,-0.0127
+CLI-10077,México,Tecnología,App Móvil,17,18,10,1299.71,3.6,8.6,5.0,3,Clientes Leales Activos,1.1428,-0.2743,-0.2262
+CLI-10084,Argentina,Tecnología,Web Desktop,6,26,4,286.99,3.2,13.9,4.5,2,Nuevos / Prometedores,-0.6587,-0.4709,-0.1696
+CLI-10552,Colombia,Tecnología,Web Desktop,10,110,6,430.89,2.6,5.5,4.1,1,En Riesgo / Inactivos,-0.3875,0.8305,0.0212
+CLI-10082,Colombia,Salud y Belleza,App Móvil,15,52,7,453.36,3.3,13.1,3.9,3,Clientes Leales Activos,-0.0506,0.2472,0.1073
+CLI-10457,Chile,Deportes,Web Desktop,15,33,11,789.52,2.8,3.1,3.4,3,Clientes Leales Activos,0.8146,0.091,0.2153
+CLI-10753,Chile,Deportes,App Móvil,16,5,8,676.06,2.3,12.1,3.9,3,Clientes Leales Activos,0.7352,-1.2584,-0.0827
+CLI-10436,Argentina,Tecnología,Social Commerce,23,45,12,2171.83,4.3,12.1,4.6,3,Clientes Leales Activos,1.4839,0.554,-0.3422
+CLI-11108,Chile,Deportes,Web Desktop,14,139,5,517.24,2.6,12.5,1.8,1,En Riesgo / Inactivos,-0.5001,1.0337,-0.2444
+CLI-10910,Argentina,Moda y Accesorios,Web Desktop,16,225,8,519.48,2.3,20.3,3.4,1,En Riesgo / Inactivos,-0.1796,1.5624,0.2238
+CLI-10404,Argentina,Tecnología,Web Desktop,17,38,8,764.35,3.0,16.5,4.2,3,Clientes Leales Activos,0.4479,0.1252,-0.0885
+CLI-11055,México,Moda y Accesorios,Social Commerce,10,27,5,605.39,3.5,16.3,4.5,3,Clientes Leales Activos,-0.0556,-0.269,-0.4072
+CLI-10622,Colombia,Hogar y Decoración,App Móvil,9,15,8,619.98,4.0,16.2,4.8,3,Clientes Leales Activos,0.5029,-0.5912,0.0052
+CLI-11173,Perú,Hogar y Decoración,Web Desktop,23,36,11,840.8,3.5,13.5,3.8,3,Clientes Leales Activos,0.835,0.1694,0.1795
+CLI-10104,Colombia,Moda y Accesorios,Social Commerce,4,24,2,89.97,3.5,8.0,4.3,2,Nuevos / Prometedores,-1.7474,-0.8264,-0.0906
+CLI-10759,México,Deportes,App Móvil,5,14,4,248.04,4.6,9.4,2.9,2,Nuevos / Prometedores,-0.6213,-0.9335,-0.1109
+CLI-10620,Perú,Moda y Accesorios,App Móvil,7,28,5,298.91,2.6,7.4,4.9,3,Clientes Leales Activos,-0.4618,-0.3689,0.0061
+CLI-10062,Chile,Moda y Accesorios,App Móvil,4,1,3,136.0,3.4,10.1,4.1,2,Nuevos / Prometedores,-0.8063,-2.4126,-0.0928
+CLI-10281,Colombia,Tecnología,App Móvil,15,26,8,818.46,2.0,11.3,4.1,3,Clientes Leales Activos,0.565,-0.1478,-0.1457
+CLI-10678,México,Deportes,Web Desktop,4,35,2,73.21,2.9,12.7,3.9,2,Nuevos / Prometedores,-1.9197,-0.5758,0.0246
+CLI-10238,Argentina,Tecnología,Web Desktop,17,204,6,237.15,2.7,3.6,3.2,1,En Riesgo / Inactivos,-0.8612,1.2764,0.3878
+CLI-10223,México,Tecnología,Social Commerce,7,15,4,281.94,2.1,7.5,4.1,2,Nuevos / Prometedores,-0.5648,-0.8647,-0.1797
+CLI-10145,Colombia,Hogar y Decoración,App Móvil,21,11,13,1876.74,3.8,21.1,4.4,0,Campeones VIP,1.7404,-0.4743,-0.2072
+CLI-11153,Colombia,Moda y Accesorios,Social Commerce,10,247,2,92.74,3.8,7.3,4.2,1,En Riesgo / Inactivos,-2.2473,1.1194,-0.006
+CLI-10373,Perú,Hogar y Decoración,Web Desktop,9,156,3,245.57,1.5,13.2,3.3,1,En Riesgo / Inactivos,-1.357,0.9166,-0.2425
+CLI-10118,Colombia,Deportes,App Móvil,5,56,2,128.54,2.2,10.5,4.1,2,Nuevos / Prometedores,-1.7454,-0.1206,-0.2372
+CLI-10820,Colombia,Hogar y Decoración,App Móvil,3,18,2,107.65,1.5,12.6,2.8,2,Nuevos / Prometedores,-1.6061,-1.0046,-0.1908
+CLI-10250,Colombia,Hogar y Decoración,Web Desktop,17,27,11,634.62,2.1,12.2,4.9,3,Clientes Leales Activos,0.7243,-0.1008,0.3419
+CLI-11167,Argentina,Moda y Accesorios,Social Commerce,20,51,10,497.15,2.1,8.3,3.9,3,Clientes Leales Activos,0.3553,0.3224,0.413
+CLI-10009,Colombia,Moda y Accesorios,Social Commerce,16,200,8,1098.27,1.0,4.8,2.8,1,En Riesgo / Inactivos,0.2984,1.5967,-0.2455
+CLI-10449,Perú,Hogar y Decoración,App Móvil,30,45,16,1454.98,2.2,11.6,4.6,3,Clientes Leales Activos,1.5296,0.5358,0.2471
+CLI-10893,México,Deportes,App Móvil,15,55,7,474.25,2.4,13.1,4.1,3,Clientes Leales Activos,-0.0368,0.3003,0.0831
+CLI-10389,México,Moda y Accesorios,Web Desktop,5,1,3,131.85,1.0,8.1,4.6,2,Nuevos / Prometedores,-0.8219,-2.4175,-0.0768
+CLI-11075,Perú,Moda y Accesorios,App Móvil,17,35,10,599.76,2.8,29.4,3.9,3,Clientes Leales Activos,0.542,0.0632,0.2856
+CLI-10921,México,Moda y Accesorios,App Móvil,20,33,12,920.44,1.1,25.2,4.3,3,Clientes Leales Activos,0.9981,0.1398,0.2125
+CLI-10460,Colombia,Hogar y Decoración,Web Desktop,21,20,17,3035.85,4.9,23.4,4.6,0,Campeones VIP,2.2474,0.0981,-0.2209
+CLI-11115,Argentina,Deportes,Social Commerce,10,182,4,362.44,2.8,23.1,3.3,1,En Riesgo / Inactivos,-0.9548,1.171,-0.2197
+CLI-10144,Colombia,Tecnología,App Móvil,24,19,12,633.49,2.7,15.6,4.0,3,Clientes Leales Activos,0.8809,-0.3362,0.4233
+CLI-10501,México,Tecnología,Social Commerce,13,110,6,570.66,3.7,4.8,3.6,1,En Riesgo / Inactivos,-0.2261,0.8818,-0.1454
+CLI-11118,México,Hogar y Decoración,App Móvil,19,13,11,938.44,1.0,7.5,4.2,3,Clientes Leales Activos,1.096,-0.5413,0.0727
+CLI-10539,México,Hogar y Decoración,App Móvil,20,16,10,2013.83,4.1,11.5,4.9,0,Campeones VIP,1.4485,-0.2659,-0.5236
+CLI-10177,México,Salud y Belleza,Web Desktop,7,45,4,290.86,3.7,18.8,4.4,3,Clientes Leales Activos,-0.7621,-0.0508,-0.1556
+CLI-11169,Perú,Tecnología,Social Commerce,11,27,8,255.71,1.8,3.8,4.6,3,Clientes Leales Activos,-0.1055,-0.3309,0.5402
+CLI-10715,Colombia,Deportes,Social Commerce,3,33,2,49.94,2.9,8.4,5.0,2,Nuevos / Prometedores,-2.0831,-0.6763,0.2032
+CLI-10598,Perú,Hogar y Decoración,App Móvil,17,9,10,845.9,2.4,0.9,3.9,3,Clientes Leales Activos,0.9986,-0.8205,0.0252
+CLI-10007,Colombia,Salud y Belleza,App Móvil,2,12,1,36.01,1.5,8.5,3.6,2,Nuevos / Prometedores,-2.4241,-1.5231,-0.0867
+CLI-10570,Perú,Deportes,Web Desktop,20,24,10,736.85,3.7,0.7,4.1,3,Clientes Leales Activos,0.7386,-0.1797,0.1453
+CLI-10861,Argentina,Hogar y Decoración,App Móvil,12,5,8,590.77,2.0,20.9,4.7,3,Clientes Leales Activos,0.6557,-1.2837,-0.0007
+CLI-10357,Chile,Tecnología,Social Commerce,9,167,2,109.21,1.0,12.3,3.5,1,En Riesgo / Inactivos,-2.0728,0.7854,-0.1063
+CLI-10329,México,Deportes,Web Desktop,12,44,8,405.37,1.2,10.1,3.4,3,Clientes Leales Activos,0.0489,0.1219,0.298
+CLI-10721,México,Hogar y Decoración,Web Desktop,8,42,4,260.77,3.0,7.7,4.7,2,Nuevos / Prometedores,-0.8068,-0.1236,-0.0975
+CLI-10848,Argentina,Hogar y Decoración,Web Desktop,10,45,5,378.33,2.8,3.7,3.8,3,Clientes Leales Activos,-0.428,0.0353,-0.1095
+CLI-10258,Colombia,Salud y Belleza,Social Commerce,27,279,10,555.81,1.2,14.7,2.9,1,En Riesgo / Inactivos,0.0274,1.8232,0.4225
+CLI-10887,Colombia,Hogar y Decoración,Web Desktop,21,63,11,807.8,1.0,12.6,3.4,3,Clientes Leales Activos,0.6935,0.6044,0.2272
+CLI-10911,Colombia,Moda y Accesorios,App Móvil,18,27,8,451.71,1.4,21.2,4.2,3,Clientes Leales Activos,0.2088,-0.2309,0.2157
+CLI-10889,México,Hogar y Decoración,App Móvil,22,30,10,758.62,3.1,10.5,4.4,3,Clientes Leales Activos,0.7123,-0.0091,0.1358
+CLI-10615,Argentina,Deportes,Web Desktop,3,37,1,34.33,2.1,13.5,4.4,2,Nuevos / Prometedores,-2.6583,-0.7234,-0.0242
+CLI-10847,México,Moda y Accesorios,Web Desktop,4,24,2,125.24,3.6,6.1,4.4,2,Nuevos / Prometedores,-1.586,-0.7751,-0.2573
+CLI-10525,Colombia,Deportes,Web Desktop,17,40,10,536.42,3.8,32.1,3.9,3,Clientes Leales Activos,0.4498,0.1453,0.358
+CLI-11177,Perú,Moda y Accesorios,App Móvil,34,4,18,2306.18,4.4,3.1,4.6,0,Campeones VIP,2.3896,-0.9526,-0.0134
+CLI-10735,Colombia,Moda y Accesorios,App Móvil,7,1,4,137.66,3.0,25.3,3.5,2,Nuevos / Prometedores,-0.5734,-2.3626,0.1356
+CLI-10768,Colombia,Moda y Accesorios,Web Desktop,16,36,10,471.98,3.3,12.1,4.1,3,Clientes Leales Activos,0.3976,0.0407,0.4298
+CLI-11151,México,Moda y Accesorios,Social Commerce,7,4,4,143.28,1.8,15.8,4.0,2,Nuevos / Prometedores,-0.7056,-1.781,0.1443
+CLI-10440,Chile,Moda y Accesorios,App Móvil,26,24,13,2001.42,3.7,7.6,4.5,0,Campeones VIP,1.64,0.0781,-0.2234
+CLI-10531,Colombia,Moda y Accesorios,App Móvil,3,53,1,38.41,2.5,9.1,4.4,2,Nuevos / Prometedores,-2.6847,-0.426,-0.0596
+CLI-11043,Perú,Hogar y Decoración,Web Desktop,17,176,6,447.35,2.3,5.7,3.6,1,En Riesgo / Inactivos,-0.4764,1.2529,0.0206
+CLI-10228,Colombia,Hogar y Decoración,App Móvil,6,5,3,117.58,3.8,20.1,3.7,2,Nuevos / Prometedores,-1.0631,-1.7401,0.0177
+CLI-11074,Argentina,Moda y Accesorios,App Móvil,7,10,4,161.75,3.4,9.0,4.3,2,Nuevos / Prometedores,-0.786,-1.2261,0.1083
+CLI-10212,Colombia,Salud y Belleza,Social Commerce,14,194,6,666.1,2.3,15.1,2.6,1,En Riesgo / Inactivos,-0.2689,1.4149,-0.2133
+CLI-10079,Colombia,Hogar y Decoración,Web Desktop,25,40,19,2794.86,3.4,5.5,4.8,0,Campeones VIP,2.1777,0.622,-0.0074
+CLI-10148,México,Hogar y Decoración,App Móvil,24,6,14,2059.4,3.2,6.1,4.4,0,Campeones VIP,1.9797,-0.8112,-0.2081
+CLI-10720,Colombia,Salud y Belleza,Web Desktop,5,25,2,63.68,1.8,3.7,3.2,2,Nuevos / Prometedores,-1.9178,-0.8483,0.0786
+CLI-10724,México,Moda y Accesorios,Social Commerce,12,110,5,333.17,3.0,14.9,3.2,1,En Riesgo / Inactivos,-0.694,0.7503,0.0012
+CLI-10714,Colombia,Hogar y Decoración,App Móvil,21,30,10,714.4,2.2,7.3,4.1,3,Clientes Leales Activos,0.6763,-0.0206,0.1728
+CLI-10133,Colombia,Salud y Belleza,Web Desktop,12,48,8,423.19,3.8,16.6,3.8,3,Clientes Leales Activos,0.055,0.1982,0.2765
+CLI-10843,México,Salud y Belleza,Web Desktop,3,36,2,131.27,4.0,24.8,4.1,2,Nuevos / Prometedores,-1.6429,-0.4644,-0.2659
+CLI-10408,Perú,Salud y Belleza,App Móvil,4,25,2,107.26,3.0,11.9,3.9,2,Nuevos / Prometedores,-1.6703,-0.7695,-0.1769
+CLI-10772,Argentina,Salud y Belleza,Web Desktop,26,19,14,2349.92,3.6,6.6,4.6,0,Campeones VIP,1.8708,-0.0387,-0.261
+CLI-10507,Colombia,Tecnología,Web Desktop,7,39,3,82.11,3.5,18.8,2.8,2,Nuevos / Prometedores,-1.6026,-0.4151,0.2679
+CLI-11010,Colombia,Moda y Accesorios,App Móvil,22,24,11,645.88,2.4,8.6,4.3,3,Clientes Leales Activos,0.7576,-0.184,0.3268
+CLI-10504,Chile,Hogar y Decoración,App Móvil,22,140,9,634.42,2.5,27.2,4.1,1,En Riesgo / Inactivos,0.1665,1.1943,0.2009
+CLI-10732,México,Hogar y Decoración,App Móvil,18,183,7,651.62,3.2,4.9,2.7,1,En Riesgo / Inactivos,-0.1248,1.3879,-0.0547
+CLI-10347,Chile,Hogar y Decoración,App Móvil,27,8,19,2717.49,4.2,16.9,4.0,0,Campeones VIP,2.4566,-0.509,-0.0453
+CLI-10386,Chile,Moda y Accesorios,App Móvil,9,44,6,276.76,3.4,5.1,3.5,3,Clientes Leales Activos,-0.4324,-0.0025,0.2353
+CLI-10000,Chile,Moda y Accesorios,App Móvil,5,33,4,387.78,1.1,1.0,4.6,3,Clientes Leales Activos,-0.54,-0.2399,-0.3317
+CLI-10360,Colombia,Hogar y Decoración,Social Commerce,11,45,7,525.67,3.5,9.3,3.9,3,Clientes Leales Activos,0.0647,0.1596,0.0138
+CLI-11144,Perú,Tecnología,Web Desktop,14,41,10,761.23,2.9,11.0,3.6,3,Clientes Leales Activos,0.6511,0.2301,0.1459
+CLI-10475,Chile,Hogar y Decoración,Social Commerce,4,29,3,138.25,2.2,6.5,3.8,2,Nuevos / Prometedores,-1.2886,-0.5593,-0.0062
+CLI-11096,Argentina,Hogar y Decoración,App Móvil,17,16,10,777.87,1.7,3.6,4.8,3,Clientes Leales Activos,0.8473,-0.4571,0.097
+CLI-10770,Colombia,Moda y Accesorios,App Móvil,22,2,18,2751.66,3.7,5.8,4.4,0,Campeones VIP,2.596,-1.2411,-0.1538
+CLI-10172,Perú,Salud y Belleza,Web Desktop,13,33,8,334.94,1.5,14.4,4.1,3,Clientes Leales Activos,0.0014,-0.1338,0.3964
+CLI-10450,Argentina,Moda y Accesorios,App Móvil,3,41,1,49.02,2.0,17.0,4.2,2,Nuevos / Prometedores,-2.5236,-0.5945,-0.1809
+CLI-10125,Colombia,Tecnología,App Móvil,17,61,7,347.77,2.8,13.4,5.0,3,Clientes Leales Activos,-0.2335,0.3284,0.2676
+CLI-10852,México,Tecnología,Social Commerce,6,34,4,322.43,1.8,16.4,4.4,3,Clientes Leales Activos,-0.6483,-0.2498,-0.2249
+CLI-10530,México,Tecnología,Social Commerce,2,43,1,23.11,3.2,5.3,3.2,2,Nuevos / Prometedores,-2.8542,-0.6593,0.1521
+CLI-10090,Chile,Hogar y Decoración,App Móvil,38,1,19,2613.29,3.6,9.0,4.3,0,Campeones VIP,2.6872,-1.488,-0.0676
+CLI-11172,Colombia,Deportes,Web Desktop,16,250,5,570.42,3.3,7.1,2.7,1,En Riesgo / Inactivos,-0.5849,1.5859,-0.2755
+CLI-10181,Colombia,Hogar y Decoración,App Móvil,35,27,24,4729.44,3.1,8.2,4.8,0,Campeones VIP,2.8942,0.4985,-0.129
+CLI-10700,México,Hogar y Decoración,App Móvil,21,197,8,940.13,1.7,10.2,3.0,1,En Riesgo / Inactivos,0.2059,1.5523,-0.1469
+CLI-11023,Colombia,Salud y Belleza,App Móvil,7,7,4,168.99,4.0,4.6,3.5,2,Nuevos / Prometedores,-0.705,-1.4399,0.0738
+CLI-10251,México,Moda y Accesorios,Web Desktop,16,36,7,724.07,2.2,13.1,4.6,3,Clientes Leales Activos,0.2987,0.0462,-0.1893
+CLI-10069,México,Moda y Accesorios,Web Desktop,7,24,3,185.15,1.0,11.1,4.1,2,Nuevos / Prometedores,-1.1025,-0.6516,-0.1673
+CLI-10131,México,Deportes,Social Commerce,26,39,12,1205.99,2.8,8.7,4.4,3,Clientes Leales Activos,1.1319,0.3211,0.0459
+CLI-10300,Colombia,Tecnología,Web Desktop,24,25,19,2251.64,3.3,3.4,5.0,0,Campeones VIP,2.1251,0.2208,0.1257
+CLI-11045,Argentina,Hogar y Decoración,Web Desktop,10,217,3,272.02,2.8,2.8,2.9,1,En Riesgo / Inactivos,-1.3816,1.234,-0.2838
+CLI-10326,Perú,Tecnología,App Móvil,21,259,6,775.91,3.3,7.3,4.5,1,En Riesgo / Inactivos,-0.2487,1.7115,-0.2936
+CLI-11185,Colombia,Salud y Belleza,Social Commerce,3,10,2,92.78,3.6,25.4,3.2,2,Nuevos / Prometedores,-1.5735,-1.4222,-0.1367
+CLI-10499,Colombia,Moda y Accesorios,Social Commerce,4,22,2,76.73,1.7,7.8,3.2,2,Nuevos / Prometedores,-1.8063,-0.9136,-0.0158
+CLI-10829,Chile,Deportes,App Móvil,12,49,8,570.77,2.0,6.0,4.2,3,Clientes Leales Activos,0.2224,0.2691,0.1001
+CLI-10939,Perú,Deportes,App Móvil,12,213,4,205.18,1.0,17.8,3.0,1,En Riesgo / Inactivos,-1.3001,1.2172,0.1048
+CLI-10495,México,Moda y Accesorios,Web Desktop,18,34,8,485.94,3.0,14.8,4.1,3,Clientes Leales Activos,0.2047,-0.0446,0.1815
+CLI-10338,Colombia,Salud y Belleza,Web Desktop,23,39,14,639.9,3.8,7.0,4.7,3,Clientes Leales Activos,0.9089,0.2328,0.6134
+CLI-10985,Argentina,Hogar y Decoración,App Móvil,9,24,7,872.12,1.2,20.6,4.0,3,Clientes Leales Activos,0.4913,-0.2213,-0.3206
+CLI-10164,México,Hogar y Decoración,Web Desktop,26,3,18,2436.32,3.2,15.3,4.7,0,Campeones VIP,2.465,-1.0854,-0.059
+CLI-10028,México,Tecnología,Social Commerce,20,225,6,420.62,3.3,7.8,3.6,1,En Riesgo / Inactivos,-0.5709,1.4667,0.0682
+CLI-10516,Colombia,Hogar y Decoración,Web Desktop,14,61,8,280.03,1.9,9.6,4.5,3,Clientes Leales Activos,-0.2244,0.3178,0.5222
+CLI-10193,Argentina,Deportes,App Móvil,19,138,7,911.83,2.0,5.3,4.5,1,En Riesgo / Inactivos,0.1442,1.1993,-0.2762
+CLI-10649,Colombia,Moda y Accesorios,Web Desktop,11,28,7,412.02,2.0,10.3,3.8,3,Clientes Leales Activos,0.0218,-0.2475,0.1387
+CLI-10796,Chile,Tecnología,Web Desktop,3,12,2,97.42,1.0,8.5,3.2,2,Nuevos / Prometedores,-1.5814,-1.2962,-0.1549
+CLI-10169,Perú,Salud y Belleza,App Móvil,18,184,7,481.05,3.6,26.7,3.7,1,En Riesgo / Inactivos,-0.3026,1.3367,0.1278
+CLI-10842,Colombia,Tecnología,App Móvil,18,10,13,1907.6,3.0,34.4,4.9,0,Campeones VIP,1.7674,-0.5324,-0.2215
+CLI-10173,Perú,Hogar y Decoración,Social Commerce,11,5,7,652.58,1.9,0.3,3.4,3,Clientes Leales Activos,0.5865,-1.2921,-0.1932
+CLI-10518,Argentina,Moda y Accesorios,Social Commerce,7,15,4,252.4,2.7,19.0,3.9,2,Nuevos / Prometedores,-0.6244,-0.8837,-0.1181
+CLI-10940,México,Deportes,App Móvil,5,41,4,362.72,1.4,10.0,3.4,3,Clientes Leales Activos,-0.6214,-0.085,-0.2846
+CLI-10718,Colombia,Tecnología,App Móvil,20,1,16,2365.94,4.4,17.2,3.9,0,Campeones VIP,2.4291,-1.5499,-0.1953
+CLI-10491,México,Salud y Belleza,Web Desktop,19,283,5,403.75,2.5,11.7,3.7,1,En Riesgo / Inactivos,-0.8137,1.6397,-0.0653
+CLI-10073,Colombia,Moda y Accesorios,Social Commerce,6,56,4,156.34,3.8,23.3,4.4,2,Nuevos / Prometedores,-1.1349,0.0193,0.1905
+CLI-11003,México,Deportes,App Móvil,20,163,7,565.28,2.6,18.3,3.7,1,En Riesgo / Inactivos,-0.1804,1.2568,0.026
+CLI-10587,Colombia,Tecnología,App Móvil,28,20,21,2612.97,3.6,9.8,4.8,0,Campeones VIP,2.3818,0.1156,0.1307
+CLI-10234,Colombia,Moda y Accesorios,App Móvil,18,42,11,654.43,2.9,8.9,4.1,3,Clientes Leales Activos,0.6534,0.2409,0.3405
+CLI-10214,Chile,Salud y Belleza,App Móvil,15,142,6,718.06,3.5,3.2,2.7,1,En Riesgo / Inactivos,-0.1498,1.1483,-0.2738
+CLI-10968,México,Tecnología,Web Desktop,15,203,5,511.16,3.1,11.7,3.8,1,En Riesgo / Inactivos,-0.5973,1.3727,-0.2198
+CLI-10132,Chile,Moda y Accesorios,Web Desktop,29,29,20,3275.67,2.9,19.8,5.0,0,Campeones VIP,2.4102,0.4244,-0.0734
+CLI-10793,México,Moda y Accesorios,App Móvil,16,181,5,325.41,1.9,4.5,2.7,1,En Riesgo / Inactivos,-0.8238,1.1872,0.0373
+CLI-11048,México,Moda y Accesorios,Social Commerce,1,13,1,49.21,2.2,10.5,3.5,2,Nuevos / Prometedores,-2.3012,-1.4263,-0.2254
+CLI-10961,Colombia,Deportes,Web Desktop,21,246,9,888.06,2.3,15.5,4.1,1,En Riesgo / Inactivos,0.2322,1.7712,0.0191
+CLI-10185,Colombia,Moda y Accesorios,Social Commerce,12,180,5,441.5,3.3,28.2,2.7,1,En Riesgo / Inactivos,-0.652,1.2364,-0.139
+CLI-10041,Argentina,Deportes,Web Desktop,9,47,6,599.23,2.6,11.5,4.1,3,Clientes Leales Activos,-0.0112,0.1878,-0.211
+CLI-10108,México,Moda y Accesorios,Web Desktop,24,51,11,1057.95,3.2,13.2,4.2,3,Clientes Leales Activos,0.9039,0.4865,0.0479
+CLI-10867,Argentina,Moda y Accesorios,Social Commerce,15,33,11,1205.92,2.9,13.1,4.3,3,Clientes Leales Activos,1.0755,0.174,-0.054
+CLI-10568,México,Salud y Belleza,Social Commerce,7,24,4,162.26,2.5,22.2,3.7,2,Nuevos / Prometedores,-0.9435,-0.6251,0.1375
+CLI-10666,México,Salud y Belleza,App Móvil,9,22,6,469.12,3.2,5.7,4.2,3,Clientes Leales Activos,-0.0008,-0.431,-0.0943
+CLI-11024,Colombia,Moda y Accesorios,Social Commerce,3,1,2,50.23,2.8,10.4,4.3,2,Nuevos / Prometedores,-1.5642,-2.6234,0.1005
+CLI-11165,Colombia,Moda y Accesorios,App Móvil,2,17,1,41.95,3.4,18.3,3.5,2,Nuevos / Prometedores,-2.4204,-1.2658,-0.1431
+CLI-10483,Perú,Moda y Accesorios,Web Desktop,14,121,7,492.02,2.4,10.2,4.1,1,En Riesgo / Inactivos,-0.1908,0.9676,0.0953
+CLI-10468,Colombia,Moda y Accesorios,App Móvil,10,26,6,411.17,4.2,17.0,4.1,3,Clientes Leales Activos,-0.1079,-0.3331,-0.0108
+CLI-10024,México,Salud y Belleza,App Móvil,11,59,8,957.53,3.9,13.7,3.9,3,Clientes Leales Activos,0.4927,0.5165,-0.2119
+CLI-10676,México,Salud y Belleza,Web Desktop,23,2,19,3465.43,2.6,11.5,4.7,0,Campeones VIP,2.8163,-1.1775,-0.2561
+CLI-10695,Perú,Hogar y Decoración,Web Desktop,10,173,4,274.8,1.9,5.0,1.9,1,En Riesgo / Inactivos,-1.0944,1.0768,-0.0654
+CLI-11199,Perú,Hogar y Decoración,App Móvil,21,2,15,1689.13,3.3,0.7,4.6,0,Campeones VIP,2.0696,-1.3873,-0.0248
+CLI-11119,México,Hogar y Decoración,Web Desktop,42,5,20,3006.89,2.8,12.5,4.7,0,Campeones VIP,2.657,-0.7497,-0.0714
+CLI-10366,Perú,Tecnología,App Móvil,2,1,1,53.89,3.3,8.2,3.8,2,Nuevos / Prometedores,-1.9206,-2.6955,-0.3334
+CLI-10858,Chile,Salud y Belleza,Social Commerce,15,266,4,352.66,4.2,20.1,2.6,1,En Riesgo / Inactivos,-1.063,1.5171,-0.186
+CLI-11063,México,Hogar y Decoración,App Móvil,22,39,10,386.08,3.3,5.3,5.0,3,Clientes Leales Activos,0.2677,0.0661,0.5502
+CLI-10383,Chile,Tecnología,Web Desktop,4,10,2,83.78,1.0,15.2,4.8,2,Nuevos / Prometedores,-1.6223,-1.4377,-0.0863
+CLI-10454,Perú,Salud y Belleza,App Móvil,28,6,14,1899.59,5.4,8.2,4.4,0,Campeones VIP,1.9263,-0.8282,-0.1529
+CLI-10264,Colombia,Moda y Accesorios,App Móvil,2,21,1,56.42,1.7,11.1,4.1,2,Nuevos / Prometedores,-2.3276,-1.0745,-0.272
+CLI-10777,Perú,Moda y Accesorios,Web Desktop,11,204,3,176.37,1.9,4.2,4.1,1,En Riesgo / Inactivos,-1.5951,1.1044,-0.0508
+CLI-11002,Colombia,Tecnología,Web Desktop,3,1,2,102.51,2.1,7.6,3.1,2,Nuevos / Prometedores,-1.231,-2.5174,-0.2435
+CLI-10444,Perú,Tecnología,Social Commerce,5,23,3,56.76,3.0,2.0,4.5,2,Nuevos / Prometedores,-1.6693,-0.8654,0.4246
+CLI-10395,Argentina,Deportes,App Móvil,2,23,2,76.56,1.3,11.5,4.1,2,Nuevos / Prometedores,-1.8159,-0.8818,-0.0131
+CLI-10864,México,Salud y Belleza,Web Desktop,8,52,4,274.94,2.9,10.9,4.2,1,En Riesgo / Inactivos,-0.823,0.054,-0.1182
+CLI-10176,Chile,Salud y Belleza,App Móvil,13,175,5,405.42,3.4,7.1,3.5,1,En Riesgo / Inactivos,-0.6934,1.1955,-0.0905
+CLI-10018,México,Hogar y Decoración,App Móvil,20,21,12,516.42,3.9,32.4,4.1,3,Clientes Leales Activos,0.7429,-0.3029,0.55
+CLI-10722,Colombia,Hogar y Decoración,App Móvil,17,17,13,1813.57,2.7,4.1,4.1,0,Campeones VIP,1.6402,-0.1883,-0.1689
+CLI-10832,México,Tecnología,App Móvil,31,33,19,3944.75,3.5,6.2,4.9,0,Campeones VIP,2.4573,0.5509,-0.2632
+CLI-10595,Colombia,Moda y Accesorios,Social Commerce,20,55,10,888.82,3.0,7.5,3.8,3,Clientes Leales Activos,0.6833,0.4922,0.061
+CLI-10061,Colombia,Moda y Accesorios,Web Desktop,21,28,10,660.01,1.5,5.1,4.1,3,Clientes Leales Activos,0.6429,-0.087,0.2188
+CLI-10272,Chile,Deportes,Social Commerce,3,33,2,103.52,3.2,21.7,3.8,2,Nuevos / Prometedores,-1.7425,-0.568,-0.1484
+CLI-11136,México,Salud y Belleza,App Móvil,2,32,1,51.75,1.0,6.7,3.0,2,Nuevos / Prometedores,-2.4489,-0.7768,-0.2157
+CLI-10278,Chile,Hogar y Decoración,Web Desktop,17,247,7,610.86,2.3,4.2,3.2,1,En Riesgo / Inactivos,-0.2361,1.6522,-0.0012
+CLI-11183,México,Deportes,App Móvil,4,22,2,89.85,1.6,1.7,5.0,2,Nuevos / Prometedores,-1.7314,-0.8897,-0.0932
+CLI-10368,Chile,Moda y Accesorios,Web Desktop,9,34,5,397.95,1.7,13.6,4.4,3,Clientes Leales Activos,-0.3422,-0.1725,-0.1498
+CLI-10906,Colombia,Moda y Accesorios,Social Commerce,3,17,2,97.84,2.1,6.2,3.9,2,Nuevos / Prometedores,-1.6419,-1.0594,-0.1449
+CLI-10837,México,Moda y Accesorios,Web Desktop,10,18,6,351.94,2.2,22.8,4.1,3,Clientes Leales Activos,-0.1247,-0.6252,0.0653
+CLI-11030,Perú,Tecnología,Web Desktop,43,17,28,4565.9,4.8,2.4,4.9,0,Campeones VIP,3.1378,0.1965,0.0673
+CLI-10737,Chile,Hogar y Decoración,Social Commerce,1,10,1,22.3,2.9,4.9,4.0,2,Nuevos / Prometedores,-2.5926,-1.7052,0.1135
+CLI-10798,Perú,Salud y Belleza,App Móvil,16,235,6,649.54,2.6,2.2,2.8,1,En Riesgo / Inactivos,-0.3306,1.5869,-0.1889
+CLI-10547,Colombia,Salud y Belleza,Social Commerce,11,179,4,348.51,3.5,11.0,4.0,1,En Riesgo / Inactivos,-0.9725,1.149,-0.198
+CLI-10899,México,Tecnología,App Móvil,22,14,19,2606.72,5.0,9.4,4.8,0,Campeones VIP,2.3324,-0.1565,0.0025
+CLI-10688,Perú,Tecnología,App Móvil,16,132,6,413.96,2.8,26.8,3.7,1,En Riesgo / Inactivos,-0.4523,0.9822,0.0527
+CLI-10920,Perú,Moda y Accesorios,Web Desktop,3,25,2,90.7,2.2,20.7,3.7,2,Nuevos / Prometedores,-1.7515,-0.7954,-0.0931
+CLI-10456,Colombia,Tecnología,App Móvil,23,14,14,1923.3,3.6,10.3,4.4,0,Campeones VIP,1.7931,-0.2925,-0.134
+CLI-10393,México,Salud y Belleza,App Móvil,3,37,1,39.9,1.8,16.2,3.5,2,Nuevos / Prometedores,-2.5934,-0.7027,-0.0912
+CLI-10675,Colombia,Salud y Belleza,Social Commerce,9,65,4,102.09,1.7,9.3,5.0,2,Nuevos / Prometedores,-1.3789,0.0728,0.4155
+CLI-10932,Argentina,Moda y Accesorios,Web Desktop,2,31,1,40.14,3.3,6.7,3.7,2,Nuevos / Prometedores,-2.5551,-0.8365,-0.1008
+CLI-10986,México,Moda y Accesorios,Web Desktop,14,193,4,344.74,1.7,29.2,3.0,1,En Riesgo / Inactivos,-0.9967,1.2156,-0.1883
+CLI-10375,Perú,Salud y Belleza,App Móvil,17,7,9,739.32,2.8,12.7,4.1,3,Clientes Leales Activos,0.8526,-1.0229,-0.0082
+CLI-10412,Chile,Hogar y Decoración,App Móvil,6,24,3,47.5,1.9,5.0,3.0,2,Nuevos / Prometedores,-1.7576,-0.8599,0.5089
+CLI-10074,Perú,Tecnología,Web Desktop,11,171,4,271.55,3.5,3.9,2.1,1,En Riesgo / Inactivos,-1.098,1.0643,-0.0593
+CLI-11132,Perú,Deportes,App Móvil,27,18,13,1127.3,4.3,8.7,4.8,3,Clientes Leales Activos,1.325,-0.2452,0.1475
+CLI-10881,Colombia,Moda y Accesorios,Web Desktop,14,199,5,358.52,2.0,15.5,4.1,1,En Riesgo / Inactivos,-0.7932,1.2906,-0.0136
+CLI-10500,Chile,Hogar y Decoración,Web Desktop,9,142,4,304.63,3.7,6.0,2.6,1,En Riesgo / Inactivos,-0.9916,0.918,-0.1323
+CLI-10818,México,Hogar y Decoración,Social Commerce,43,26,20,2636.61,4.0,5.8,4.6,0,Campeones VIP,2.2821,0.2958,0.0768
+CLI-10616,Colombia,Moda y Accesorios,App Móvil,33,35,20,2404.68,3.4,26.7,5.0,0,Campeones VIP,2.1605,0.499,0.1528
+CLI-10114,Chile,Hogar y Decoración,App Móvil,16,161,9,513.89,1.6,5.5,1.9,1,En Riesgo / Inactivos,0.0106,1.2797,0.3341
+CLI-10417,México,Hogar y Decoración,Web Desktop,10,22,8,289.5,2.1,13.1,3.8,3,Clientes Leales Activos,0.0011,-0.4592,0.4634
+CLI-10601,México,Tecnología,Web Desktop,8,5,7,439.36,4.6,8.8,4.4,3,Clientes Leales Activos,0.3574,-1.365,0.0432
+CLI-10604,Perú,Hogar y Decoración,Web Desktop,20,24,15,2795.3,2.2,28.3,4.5,0,Campeones VIP,2.0187,0.1823,-0.2972
+CLI-10089,Colombia,Hogar y Decoración,Web Desktop,16,32,8,914.83,1.7,11.7,4.4,3,Clientes Leales Activos,0.5916,0.0286,-0.2076
+CLI-11159,Colombia,Tecnología,App Móvil,37,28,21,3451.41,4.5,17.8,4.6,0,Campeones VIP,2.5091,0.4216,-0.0551
+CLI-10498,Chile,Moda y Accesorios,Social Commerce,2,23,1,43.34,1.4,6.1,4.6,2,Nuevos / Prometedores,-2.463,-1.0464,-0.1468
+CLI-10966,Argentina,Moda y Accesorios,App Móvil,12,117,6,633.12,3.3,17.7,2.2,1,En Riesgo / Inactivos,-0.1794,0.9546,-0.2055
+CLI-10902,Argentina,Moda y Accesorios,App Móvil,11,34,5,409.89,3.2,13.7,4.1,3,Clientes Leales Activos,-0.3256,-0.1672,-0.167
+CLI-10900,Chile,Moda y Accesorios,Social Commerce,8,28,4,318.17,3.0,14.7,4.1,2,Nuevos / Prometedores,-0.6169,-0.3982,-0.2248
+CLI-10011,Colombia,Salud y Belleza,App Móvil,6,1,3,78.35,1.0,9.8,4.6,2,Nuevos / Prometedores,-1.0747,-2.4979,0.1842
+CLI-10396,Colombia,Tecnología,App Móvil,6,60,3,153.75,3.1,4.7,4.2,2,Nuevos / Prometedores,-1.385,0.0243,-0.0326
+CLI-10771,Colombia,Moda y Accesorios,Social Commerce,5,30,3,71.85,1.8,7.0,3.5,2,Nuevos / Prometedores,-1.6125,-0.6349,0.3225
+CLI-10555,México,Tecnología,App Móvil,19,27,14,1201.76,1.0,10.8,4.1,3,Clientes Leales Activos,1.3667,0.0767,0.2028
+CLI-10042,México,Hogar y Decoración,App Móvil,31,23,19,3865.99,2.2,10.6,4.9,0,Campeones VIP,2.514,0.2786,-0.2622
+CLI-10167,Chile,Moda y Accesorios,Web Desktop,28,45,13,1127.51,2.6,19.3,4.1,3,Clientes Leales Activos,1.1444,0.4371,0.1824
+CLI-10416,Chile,Salud y Belleza,Web Desktop,17,22,10,811.08,2.9,23.2,4.0,3,Clientes Leales Activos,0.813,-0.2244,0.0825
+CLI-10576,México,Moda y Accesorios,App Móvil,42,12,20,4039.6,3.6,16.7,4.8,0,Campeones VIP,2.7226,-0.1503,-0.2577
+CLI-10267,Colombia,Hogar y Decoración,Web Desktop,12,138,6,801.38,1.0,19.7,3.7,1,En Riesgo / Inactivos,-0.0772,1.144,-0.3431
+CLI-10825,Chile,Salud y Belleza,Web Desktop,4,43,2,79.75,2.6,5.9,2.7,2,Nuevos / Prometedores,-1.9216,-0.4039,-0.0088
+CLI-10426,Argentina,Salud y Belleza,App Móvil,11,66,5,354.3,4.3,6.6,4.4,1,En Riesgo / Inactivos,-0.546,0.3312,-0.056
+CLI-10690,Chile,Moda y Accesorios,Social Commerce,14,15,9,626.21,1.0,0.2,4.5,3,Clientes Leales Activos,0.6244,-0.5649,0.1187
+CLI-10544,Colombia,Tecnología,Social Commerce,19,324,4,378.79,2.2,2.3,2.2,1,En Riesgo / Inactivos,-1.0729,1.7173,-0.2174
+CLI-11133,México,Hogar y Decoración,App Móvil,29,61,13,550.9,2.0,9.0,3.6,3,Clientes Leales Activos,0.6483,0.543,0.6404
+CLI-10674,Colombia,Tecnología,Web Desktop,11,49,5,382.34,1.9,15.2,4.5,3,Clientes Leales Activos,-0.4399,0.1045,-0.1121
+CLI-10689,Colombia,Tecnología,Web Desktop,18,57,8,716.31,2.0,28.7,3.6,3,Clientes Leales Activos,0.3243,0.4327,-0.0319
+CLI-11065,México,Hogar y Decoración,Web Desktop,19,170,8,486.12,2.0,17.6,4.2,1,En Riesgo / Inactivos,-0.1499,1.294,0.25
+CLI-11187,México,Tecnología,App Móvil,34,20,25,5015.56,4.8,8.9,4.7,0,Campeones VIP,3.0421,0.3043,-0.135
+CLI-11004,Argentina,Moda y Accesorios,Social Commerce,5,1,4,294.25,1.8,24.4,4.0,2,Nuevos / Prometedores,-0.1761,-2.2362,-0.2744
+CLI-10903,Colombia,Hogar y Decoración,Web Desktop,12,110,6,576.58,3.1,8.1,2.6,1,En Riesgo / Inactivos,-0.2201,0.8837,-0.1516
+CLI-10257,Argentina,Salud y Belleza,App Móvil,21,178,7,243.42,2.9,17.8,3.1,1,En Riesgo / Inactivos,-0.6713,1.1868,0.515
+CLI-10335,Perú,Deportes,Web Desktop,15,8,10,1129.06,3.5,5.9,4.1,0,Campeones VIP,1.1958,-0.8371,-0.1622
+CLI-10015,Colombia,Salud y Belleza,Web Desktop,21,25,11,991.26,2.3,8.7,5.0,3,Clientes Leales Activos,1.0082,-0.0719,0.0615
+CLI-10922,Colombia,Salud y Belleza,Social Commerce,2,22,1,26.7,1.9,6.9,4.6,2,Nuevos / Prometedores,-2.6614,-1.1444,0.0651
+CLI-10324,Perú,Moda y Accesorios,Web Desktop,4,1,3,122.22,2.3,14.7,4.3,2,Nuevos / Prometedores,-0.8596,-2.4295,-0.0378
+CLI-10607,México,Salud y Belleza,Web Desktop,17,10,8,563.83,3.1,10.9,4.3,3,Clientes Leales Activos,0.5185,-0.8773,0.0487
+CLI-11131,México,Moda y Accesorios,App Móvil,17,46,8,750.4,2.4,9.4,3.8,3,Clientes Leales Activos,0.3974,0.2706,-0.0694
+CLI-10808,Colombia,Salud y Belleza,App Móvil,8,23,6,455.39,1.5,13.7,4.4,3,Clientes Leales Activos,-0.0262,-0.4043,-0.0751
+CLI-10222,Colombia,Deportes,App Móvil,17,15,11,1199.78,3.1,6.4,4.5,3,Clientes Leales Activos,1.223,-0.396,-0.0799
+CLI-10179,Chile,Tecnología,App Móvil,31,4,15,2585.7,4.8,18.4,4.9,0,Campeones VIP,2.2665,-0.9705,-0.3006
+CLI-10099,México,Salud y Belleza,Social Commerce,28,45,20,2794.86,4.3,6.4,4.7,0,Campeones VIP,2.2112,0.7263,0.0572
+CLI-10521,Colombia,Moda y Accesorios,App Móvil,16,36,8,725.57,1.5,15.5,4.4,3,Clientes Leales Activos,0.4277,0.0737,-0.0584
+CLI-10022,México,Hogar y Decoración,App Móvil,13,35,9,727.9,4.0,7.7,3.6,3,Clientes Leales Activos,0.551,0.0773,0.0581
+CLI-10356,Colombia,Deportes,Web Desktop,19,18,17,1512.24,3.9,9.3,4.7,0,Campeones VIP,1.8019,-0.1244,0.2554
+CLI-10733,Argentina,Salud y Belleza,App Móvil,9,114,4,520.7,2.5,11.1,3.5,1,En Riesgo / Inactivos,-0.6394,0.8212,-0.4529
+CLI-10982,Colombia,Tecnología,Web Desktop,35,7,20,3433.73,4.3,12.5,4.7,0,Campeones VIP,2.6978,-0.5262,-0.1567
+CLI-11122,México,Moda y Accesorios,App Móvil,5,16,3,143.6,1.4,18.9,3.1,2,Nuevos / Prometedores,-1.1562,-0.9807,-0.0479
+CLI-10611,Colombia,Salud y Belleza,Social Commerce,3,20,2,63.58,3.7,2.5,3.7,2,Nuevos / Prometedores,-1.8758,-1.0097,0.071
+CLI-11029,México,Salud y Belleza,App Móvil,3,15,2,51.07,3.0,23.5,4.0,2,Nuevos / Prometedores,-1.9223,-1.2421,0.1636
+CLI-10340,México,Deportes,Social Commerce,5,17,4,258.1,3.5,22.3,3.9,2,Nuevos / Prometedores,-0.6353,-0.7935,-0.1261
+CLI-10431,Colombia,Moda y Accesorios,Web Desktop,17,212,7,248.7,2.0,19.7,3.0,1,En Riesgo / Inactivos,-0.7021,1.3501,0.5114
+CLI-10962,México,Moda y Accesorios,App Móvil,13,35,7,424.9,1.7,5.9,4.1,3,Clientes Leales Activos,-0.0054,-0.0739,0.1294
+CLI-10217,Perú,Hogar y Decoración,App Móvil,24,217,8,1024.0,2.7,6.4,3.0,1,En Riesgo / Inactivos,0.235,1.658,-0.1967
+CLI-10203,México,Deportes,Web Desktop,5,1,3,178.2,1.3,0.7,3.6,2,Nuevos / Prometedores,-0.6688,-2.3689,-0.2347
+CLI-10926,Colombia,Deportes,Social Commerce,26,27,13,696.65,1.4,19.1,4.4,3,Clientes Leales Activos,0.954,-0.0462,0.4655
+CLI-10943,Colombia,Moda y Accesorios,Social Commerce,7,34,4,130.94,3.6,15.0,4.3,2,Nuevos / Prometedores,-1.1207,-0.4,0.2626
+CLI-10093,México,Deportes,Web Desktop,13,189,5,451.25,2.5,19.0,3.5,1,En Riesgo / Inactivos,-0.6514,1.2846,-0.1495
+CLI-10924,Perú,Hogar y Decoración,Web Desktop,16,40,8,767.8,3.3,5.6,3.8,3,Clientes Leales Activos,0.4401,0.1657,-0.0892
+CLI-10068,Colombia,Deportes,App Móvil,23,9,16,2128.12,3.9,7.5,4.1,0,Campeones VIP,2.0814,-0.5288,-0.0684
+CLI-10958,Colombia,Hogar y Decoración,App Móvil,30,8,22,3775.55,6.9,20.7,5.0,0,Campeones VIP,2.8518,-0.401,-0.1091
+CLI-10284,Colombia,Hogar y Decoración,Web Desktop,15,255,3,270.64,1.6,14.4,2.9,1,En Riesgo / Inactivos,-1.4241,1.3833,-0.2732
+CLI-10696,México,Hogar y Decoración,Web Desktop,22,58,11,575.84,1.9,5.3,4.6,3,Clientes Leales Activos,0.5103,0.4733,0.4312
+CLI-10434,Colombia,Hogar y Decoración,App Móvil,19,2,16,2695.12,2.9,17.2,4.8,0,Campeones VIP,2.4516,-1.2732,-0.2738
+CLI-10814,Colombia,Moda y Accesorios,Social Commerce,5,47,3,135.37,2.3,8.3,4.5,2,Nuevos / Prometedores,-1.3975,-0.1917,0.0237
+CLI-10153,México,Deportes,App Móvil,17,28,12,812.2,3.1,12.2,4.3,3,Clientes Leales Activos,0.9546,-0.0078,0.2847
+CLI-10075,Colombia,Moda y Accesorios,App Móvil,13,188,6,388.98,2.3,15.1,3.4,1,En Riesgo / Inactivos,-0.5712,1.2876,0.1051
+CLI-11053,Colombia,Hogar y Decoración,Social Commerce,3,38,1,60.65,1.5,6.0,5.0,2,Nuevos / Prometedores,-2.4116,-0.6227,-0.2834
+CLI-10580,Argentina,Salud y Belleza,Web Desktop,12,14,8,747.26,4.7,8.3,4.8,3,Clientes Leales Activos,0.6262,-0.6029,-0.1116
+CLI-10446,Chile,Tecnología,App Móvil,3,29,2,57.29,2.1,8.2,3.5,2,Nuevos / Prometedores,-1.9953,-0.7539,0.1342
+CLI-10703,Argentina,Tecnología,App Móvil,25,17,21,2864.44,3.9,19.4,4.1,0,Campeones VIP,2.4749,0.0212,0.06
+CLI-10188,México,Moda y Accesorios,Web Desktop,8,120,4,482.0,1.6,17.9,3.5,1,En Riesgo / Inactivos,-0.6957,0.8517,-0.4048
+CLI-10271,México,Deportes,App Móvil,2,34,1,58.8,3.5,9.3,3.1,2,Nuevos / Prometedores,-2.4032,-0.7124,-0.2731
+CLI-10236,Perú,Deportes,Web Desktop,17,47,8,523.41,1.0,19.6,4.0,3,Clientes Leales Activos,0.1809,0.2201,0.1503
+CLI-10487,Colombia,Hogar y Decoración,Social Commerce,6,45,4,266.03,1.9,30.6,3.9,2,Nuevos / Prometedores,-0.8104,-0.0662,-0.1058
+CLI-11170,Colombia,Deportes,Social Commerce,15,170,8,574.03,2.7,23.8,4.2,1,En Riesgo / Inactivos,-0.0537,1.3246,0.1508
+CLI-10559,Chile,Hogar y Decoración,Web Desktop,21,271,6,406.14,2.3,13.4,3.5,1,En Riesgo / Inactivos,-0.6368,1.6343,0.0975
+CLI-10117,México,Moda y Accesorios,Social Commerce,16,42,8,693.36,2.3,8.3,3.9,3,Clientes Leales Activos,0.3691,0.1843,-0.0243
+CLI-10637,México,Hogar y Decoración,App Móvil,22,65,12,870.68,3.0,7.4,3.7,3,Clientes Leales Activos,0.8225,0.6635,0.275
+CLI-11087,Colombia,Tecnología,Web Desktop,48,8,30,3889.75,5.5,1.5,5.0,0,Campeones VIP,3.2365,-0.3172,0.2451
+CLI-10750,Colombia,Tecnología,App Móvil,27,25,13,1583.83,2.9,14.9,4.3,0,Campeones VIP,1.4789,0.0592,-0.0637
+CLI-10512,México,Moda y Accesorios,Web Desktop,3,46,1,50.23,1.3,14.4,3.7,2,Nuevos / Prometedores,-2.5365,-0.5009,-0.1875
+CLI-10633,Chile,Hogar y Decoración,Social Commerce,17,156,9,804.75,2.5,17.2,4.0,1,En Riesgo / Inactivos,0.2828,1.3357,0.0595
+CLI-10803,Perú,Tecnología,Web Desktop,15,180,8,600.17,2.3,18.7,3.3,1,En Riesgo / Inactivos,-0.0414,1.3845,0.1266
+CLI-11026,Colombia,Salud y Belleza,Social Commerce,3,16,2,66.11,2.9,22.9,4.1,2,Nuevos / Prometedores,-1.8163,-1.1604,0.0444
+CLI-10884,Colombia,Moda y Accesorios,Social Commerce,4,26,2,37.32,2.6,20.2,4.5,2,Nuevos / Prometedores,-2.164,-0.8953,0.3263
+CLI-10126,México,Deportes,App Móvil,3,1,3,199.07,2.4,8.1,2.3,2,Nuevos / Prometedores,-0.6113,-2.3506,-0.294
+CLI-10790,Chile,Deportes,App Móvil,19,1,15,2787.82,3.1,24.8,4.6,0,Campeones VIP,2.4703,-1.5293,-0.3832
+CLI-10116,Argentina,Hogar y Decoración,Social Commerce,2,8,1,51.72,1.6,31.7,4.1,2,Nuevos / Prometedores,-2.1963,-1.7309,-0.2645
+CLI-10473,México,Moda y Accesorios,Social Commerce,2,38,1,39.91,2.1,12.9,4.2,2,Nuevos / Prometedores,-2.5987,-0.6822,-0.0902
+CLI-10740,Argentina,Deportes,Social Commerce,14,25,8,845.73,1.4,3.2,5.0,3,Clientes Leales Activos,0.5925,-0.1703,-0.1677
+CLI-11143,Colombia,Salud y Belleza,Web Desktop,20,286,8,490.78,1.5,27.9,3.0,1,En Riesgo / Inactivos,-0.2719,1.7769,0.2691
+CLI-10057,Colombia,Hogar y Decoración,Social Commerce,14,36,8,535.41,2.8,6.6,3.8,3,Clientes Leales Activos,0.249,0.0168,0.1261
+CLI-10603,Colombia,Tecnología,App Móvil,19,1,16,2949.57,3.4,11.0,5.0,0,Campeones VIP,2.5794,-1.502,-0.3505
+CLI-10786,Chile,Hogar y Decoración,Web Desktop,11,182,4,224.74,1.1,11.1,4.0,1,En Riesgo / Inactivos,-1.214,1.0886,0.0479
+CLI-10993,Colombia,Moda y Accesorios,Web Desktop,21,216,7,323.87,4.3,13.1,4.5,1,En Riesgo / Inactivos,-0.5635,1.4129,0.3645
+CLI-10656,Colombia,Hogar y Decoración,Web Desktop,15,62,11,755.76,1.5,17.0,4.1,3,Clientes Leales Activos,0.6568,0.5786,0.2679
+CLI-10923,Chile,Moda y Accesorios,Social Commerce,7,30,3,154.93,1.0,15.4,3.2,2,Nuevos / Prometedores,-1.2377,-0.5157,-0.0644
+CLI-10942,México,Tecnología,Social Commerce,14,276,3,208.42,1.5,9.0,4.5,1,En Riesgo / Inactivos,-1.5829,1.4136,-0.1259
+CLI-10105,Colombia,Tecnología,Web Desktop,9,41,7,563.43,2.4,10.9,3.9,3,Clientes Leales Activos,0.1242,0.0996,-0.0314
+CLI-10635,México,Salud y Belleza,App Móvil,10,41,6,435.59,2.9,10.6,4.1,3,Clientes Leales Activos,-0.1667,0.0223,-0.0268
+CLI-10369,México,Deportes,App Móvil,40,18,21,2822.0,4.5,1.3,4.9,0,Campeones VIP,2.4541,0.0579,0.0726
+CLI-10268,México,Hogar y Decoración,Web Desktop,13,20,7,248.75,1.9,11.6,4.2,3,Clientes Leales Activos,-0.1904,-0.5805,0.4121
+CLI-10655,Colombia,Moda y Accesorios,App Móvil,32,2,16,2899.16,4.7,28.1,4.7,0,Campeones VIP,2.5017,-1.2573,-0.3254
+CLI-10046,Perú,Tecnología,App Móvil,12,46,7,445.95,3.3,22.9,4.1,3,Clientes Leales Activos,-0.0342,0.1469,0.112
+CLI-10349,Colombia,Moda y Accesorios,Web Desktop,10,140,5,524.48,1.9,20.4,3.6,1,En Riesgo / Inactivos,-0.4937,1.0426,-0.2523
+CLI-10773,Chile,Moda y Accesorios,App Móvil,12,20,6,399.48,2.3,5.5,4.0,3,Clientes Leales Activos,-0.0737,-0.5283,-0.0038
+CLI-10195,Chile,Moda y Accesorios,Social Commerce,13,47,7,500.66,1.9,9.6,3.7,3,Clientes Leales Activos,0.0275,0.1849,0.0446
+CLI-10102,México,Hogar y Decoración,App Móvil,20,50,12,572.92,2.4,7.2,3.6,3,Clientes Leales Activos,0.6292,0.3725,0.5215
+CLI-10004,Chile,Tecnología,Social Commerce,17,24,10,1076.97,6.0,12.6,4.7,3,Clientes Leales Activos,0.9701,-0.1061,-0.0937
+CLI-10619,Argentina,Moda y Accesorios,Web Desktop,10,166,4,185.55,3.0,6.5,2.6,1,En Riesgo / Inactivos,-1.2923,0.9735,0.1472
+CLI-11013,Colombia,Moda y Accesorios,App Móvil,38,11,23,3303.23,1.1,8.4,4.8,0,Campeones VIP,2.7557,-0.2185,0.051
+CLI-10052,México,Hogar y Decoración,Social Commerce,5,40,3,89.29,2.4,7.7,4.2,2,Nuevos / Prometedores,-1.5679,-0.3827,0.2277
+CLI-10263,Colombia,Moda y Accesorios,App Móvil,25,52,11,683.64,1.7,25.2,4.3,3,Clientes Leales Activos,0.6346,0.4177,0.3224
+CLI-11103,Argentina,Hogar y Decoración,App Móvil,4,42,2,121.27,3.1,11.9,3.9,2,Nuevos / Prometedores,-1.7139,-0.3578,-0.2191
+CLI-10443,México,Deportes,Web Desktop,8,36,4,199.05,2.1,1.2,3.7,2,Nuevos / Prometedores,-0.9183,-0.2883,0.0441
+CLI-10994,México,Hogar y Decoración,Web Desktop,18,36,11,742.81,2.7,13.3,3.7,3,Clientes Leales Activos,0.7603,0.1457,0.2565
+CLI-10782,Argentina,Deportes,Social Commerce,13,28,10,571.26,2.2,10.9,4.4,3,Clientes Leales Activos,0.5581,-0.114,0.3063
+CLI-10865,Colombia,Salud y Belleza,Web Desktop,20,228,7,841.93,1.9,16.1,3.4,1,En Riesgo / Inactivos,-0.0248,1.6385,-0.2027
+CLI-10691,Argentina,Salud y Belleza,Social Commerce,10,47,6,455.56,1.4,11.1,4.4,3,Clientes Leales Activos,-0.1696,0.1374,-0.0476
+CLI-10304,México,Moda y Accesorios,Web Desktop,12,223,4,234.11,1.6,23.8,3.6,1,En Riesgo / Inactivos,-1.2418,1.2817,0.0351
+CLI-10341,Perú,Moda y Accesorios,App Móvil,12,14,10,1053.93,3.4,10.0,5.0,3,Clientes Leales Activos,1.0571,-0.4893,-0.0993
+CLI-10886,Colombia,Moda y Accesorios,Social Commerce,18,154,7,604.85,3.0,6.2,3.0,1,En Riesgo / Inactivos,-0.1274,1.2185,-0.0174
+CLI-10313,México,Moda y Accesorios,Social Commerce,4,39,2,94.91,3.6,16.9,4.7,2,Nuevos / Prometedores,-1.8184,-0.4534,-0.0984
+CLI-10149,Colombia,Moda y Accesorios,Social Commerce,11,53,7,460.26,2.9,5.0,4.1,3,Clientes Leales Activos,-0.046,0.2651,0.0992
+CLI-10124,Chile,Moda y Accesorios,App Móvil,11,37,9,633.17,2.9,5.9,4.8,3,Clientes Leales Activos,0.4569,0.0935,0.1456
+CLI-11073,Perú,Hogar y Decoración,App Móvil,14,22,10,1661.09,2.3,9.9,4.8,3,Clientes Leales Activos,1.2625,-0.0815,-0.3815
+CLI-10574,Colombia,Salud y Belleza,App Móvil,2,12,2,97.74,2.6,18.6,3.3,2,Nuevos / Prometedores,-1.5798,-1.2957,-0.1565
+CLI-10697,Colombia,Hogar y Decoración,Web Desktop,11,212,4,313.73,2.9,21.1,2.7,1,En Riesgo / Inactivos,-1.0714,1.2852,-0.1303
+CLI-10664,México,Deportes,Social Commerce,32,2,16,1979.57,4.7,14.0,4.5,0,Campeones VIP,2.2441,-1.3392,-0.0596
+CLI-10050,Colombia,Tecnología,App Móvil,8,7,4,199.92,1.7,9.6,3.4,2,Nuevos / Prometedores,-0.618,-1.4122,-0.016
+CLI-10726,Colombia,Deportes,Web Desktop,24,26,21,2850.73,5.3,8.7,4.4,0,Campeones VIP,2.391,0.3246,0.079
+CLI-10799,Chile,Moda y Accesorios,App Móvil,3,18,2,102.23,2.1,1.0,4.4,2,Nuevos / Prometedores,-1.6312,-1.0127,-0.1648
+CLI-10833,México,Hogar y Decoración,App Móvil,38,2,18,1888.29,5.2,17.7,4.7,0,Campeones VIP,2.3431,-1.3216,0.1072
+CLI-10353,Colombia,Hogar y Decoración,Social Commerce,11,6,10,1585.75,3.6,14.6,4.3,0,Campeones VIP,1.4574,-0.9401,-0.394
+CLI-11163,Colombia,Moda y Accesorios,App Móvil,11,195,3,195.28,4.3,7.7,2.7,1,En Riesgo / Inactivos,-1.5314,1.0799,-0.1074
+CLI-10142,Perú,Tecnología,Social Commerce,12,47,8,576.66,2.7,13.7,4.3,3,Clientes Leales Activos,0.2371,0.238,0.0922
+CLI-10470,Chile,Tecnología,App Móvil,38,2,20,3022.71,5.3,17.7,4.6,0,Campeones VIP,2.779,-1.1955,-0.0981
+CLI-10653,Chile,Hogar y Decoración,Web Desktop,8,131,3,299.61,2.8,17.5,2.8,1,En Riesgo / Inactivos,-1.2087,0.7958,-0.3612
+CLI-10399,Argentina,Tecnología,App Móvil,13,175,6,664.02,1.8,1.6,4.1,1,En Riesgo / Inactivos,-0.2459,1.3206,-0.2162
+CLI-10918,Perú,Hogar y Decoración,Web Desktop,13,212,3,304.11,2.5,8.2,3.8,1,En Riesgo / Inactivos,-1.3154,1.2317,-0.3474
+CLI-10936,Chile,Hogar y Decoración,Social Commerce,32,15,19,3474.53,4.4,3.4,5.0,0,Campeones VIP,2.5186,-0.0465,-0.2
+CLI-10320,Colombia,Deportes,Social Commerce,18,213,7,355.17,2.3,11.1,2.6,1,En Riesgo / Inactivos,-0.5092,1.4162,0.3112
+CLI-10019,México,Moda y Accesorios,Web Desktop,11,24,5,241.12,2.9,8.8,4.8,3,Clientes Leales Activos,-0.5476,-0.5192,0.1198
+CLI-10684,México,Salud y Belleza,Social Commerce,6,46,3,53.62,1.0,3.0,3.5,2,Nuevos / Prometedores,-1.8341,-0.3489,0.4782
+CLI-10035,México,Moda y Accesorios,Social Commerce,5,35,2,50.35,1.2,2.6,3.9,2,Nuevos / Prometedores,-2.0913,-0.6304,0.2017
+CLI-10824,Perú,Moda y Accesorios,Web Desktop,16,180,7,844.27,2.1,7.9,3.9,1,En Riesgo / Inactivos,0.0343,1.4222,-0.2156
+CLI-10505,Colombia,Moda y Accesorios,Web Desktop,38,45,20,3374.49,3.1,13.5,4.6,0,Campeones VIP,2.3417,0.7677,-0.0775
+CLI-10827,Perú,Moda y Accesorios,App Móvil,11,51,5,423.54,4.1,14.8,4.1,3,Clientes Leales Activos,-0.3908,0.1546,-0.1698
+CLI-11081,Colombia,Hogar y Decoración,Web Desktop,26,33,16,2414.31,5.4,11.6,4.8,0,Campeones VIP,1.9265,0.4024,-0.1094
+CLI-10407,Chile,Tecnología,App Móvil,18,13,12,2122.69,5.4,10.9,4.7,0,Campeones VIP,1.7085,-0.3561,-0.3729
+CLI-10817,Colombia,Hogar y Decoración,Web Desktop,10,18,9,609.58,1.8,13.5,3.4,3,Clientes Leales Activos,0.5751,-0.4436,0.1415
+CLI-10537,México,Tecnología,Web Desktop,26,36,15,1262.69,1.7,16.0,4.2,3,Clientes Leales Activos,1.4149,0.319,0.2586
+CLI-10758,Perú,Salud y Belleza,App Móvil,6,15,3,89.64,1.6,4.8,4.8,2,Nuevos / Prometedores,-1.3761,-1.0987,0.1889
+CLI-11079,México,Hogar y Decoración,App Móvil,3,17,2,65.21,2.0,3.0,4.3,2,Nuevos / Prometedores,-1.8338,-1.1204,0.0531
+CLI-10038,Chile,Deportes,Web Desktop,14,169,5,416.21,3.3,11.8,2.6,1,En Riesgo / Inactivos,-0.6703,1.1687,-0.1074
+CLI-10175,Chile,Hogar y Decoración,App Móvil,24,4,16,1902.34,4.3,24.8,4.5,0,Campeones VIP,2.1313,-1.021,-0.0157
+CLI-10245,México,Salud y Belleza,Web Desktop,2,8,1,44.04,2.6,10.0,4.1,2,Nuevos / Prometedores,-2.2679,-1.7537,-0.1905
+CLI-10810,Chile,Moda y Accesorios,App Móvil,8,24,4,210.62,1.0,15.1,4.4,2,Nuevos / Prometedores,-0.8084,-0.5821,-0.002
+CLI-10984,Colombia,Salud y Belleza,Social Commerce,23,284,7,757.87,1.9,6.9,3.2,1,En Riesgo / Inactivos,-0.1429,1.8243,-0.1266
+CLI-10784,Chile,Salud y Belleza,App Móvil,22,18,10,905.26,2.0,1.6,4.0,3,Clientes Leales Activos,0.9176,-0.3459,0.0062
+CLI-11196,México,Salud y Belleza,Social Commerce,1,8,1,68.25,3.3,5.1,4.2,2,Nuevos / Prometedores,-2.0695,-1.6906,-0.3953
+CLI-10489,México,Tecnología,Web Desktop,3,11,2,52.77,3.4,8.2,4.1,2,Nuevos / Prometedores,-1.8527,-1.4443,0.1378
+CLI-10154,Colombia,Salud y Belleza,App Móvil,3,48,1,44.25,1.3,24.6,4.1,2,Nuevos / Prometedores,-2.6018,-0.4852,-0.1276
+CLI-10638,Colombia,Salud y Belleza,App Móvil,8,28,5,304.5,3.1,19.4,4.3,3,Clientes Leales Activos,-0.4517,-0.3657,-0.0043
+CLI-10662,México,Moda y Accesorios,App Móvil,17,236,7,623.03,1.2,12.3,4.2,1,En Riesgo / Inactivos,-0.2132,1.6133,-0.0154
+CLI-10853,Colombia,Salud y Belleza,Social Commerce,2,1,2,52.8,2.1,15.1,4.1,2,Nuevos / Prometedores,-1.5418,-2.6162,0.0773
+CLI-10287,Chile,Tecnología,Web Desktop,19,155,7,839.52,2.4,8.3,2.1,1,En Riesgo / Inactivos,0.0666,1.2865,-0.2189
+CLI-10625,Colombia,Tecnología,App Móvil,16,5,13,1101.98,2.3,16.4,3.8,0,Campeones VIP,1.5255,-1.0594,0.1205
+CLI-11137,México,Moda y Accesorios,Web Desktop,10,32,6,540.2,1.1,1.9,4.4,3,Clientes Leales Activos,0.0071,-0.1285,-0.1639
+CLI-10685,Colombia,Moda y Accesorios,Social Commerce,14,215,5,196.35,2.9,9.2,3.8,1,En Riesgo / Inactivos,-1.1362,1.2586,0.3246
+CLI-11027,Perú,Moda y Accesorios,Social Commerce,3,1,3,45.99,3.6,8.7,4.1,2,Nuevos / Prometedores,-1.3185,-2.5755,0.4359
+CLI-10892,México,Moda y Accesorios,App Móvil,7,20,4,129.3,1.5,16.3,3.8,2,Nuevos / Prometedores,-1.0233,-0.7929,0.2491
+CLI-10569,Chile,Hogar y Decoración,App Móvil,6,35,4,425.85,2.0,11.5,4.0,3,Clientes Leales Activos,-0.4991,-0.1784,-0.3838
+CLI-11176,Colombia,Salud y Belleza,Web Desktop,5,16,3,81.23,3.0,18.5,3.3,2,Nuevos / Prometedores,-1.4348,-1.0693,0.2397
+CLI-10734,Colombia,Moda y Accesorios,App Móvil,13,63,8,590.14,1.5,10.5,4.2,3,Clientes Leales Activos,0.1883,0.4775,0.0904
+CLI-10792,Argentina,Salud y Belleza,App Móvil,23,5,13,1155.01,2.6,2.9,4.3,0,Campeones VIP,1.5548,-1.0501,0.0902
+CLI-10017,México,Deportes,Web Desktop,20,254,8,462.1,3.6,17.9,2.9,1,En Riesgo / Inactivos,-0.2767,1.654,0.2989
+CLI-10127,Colombia,Moda y Accesorios,Social Commerce,2,32,1,30.22,1.1,15.0,3.9,2,Nuevos / Prometedores,-2.6831,-0.8512,0.026
+CLI-10322,Colombia,Deportes,Web Desktop,14,114,8,746.8,2.9,10.1,3.6,1,En Riesgo / Inactivos,0.1955,1.0207,-0.0279
+CLI-10255,Colombia,Moda y Accesorios,Web Desktop,19,207,6,757.06,2.1,35.8,1.4,1,En Riesgo / Inactivos,-0.2083,1.4986,-0.289
+CLI-10964,Perú,Hogar y Decoración,App Móvil,17,35,9,595.79,3.7,6.2,3.5,3,Clientes Leales Activos,0.4325,0.0396,0.1803
+CLI-11190,Perú,Tecnología,App Móvil,32,2,17,2796.79,3.5,7.7,4.3,0,Campeones VIP,2.5437,-1.251,-0.231
+CLI-10190,Colombia,Tecnología,Web Desktop,36,13,17,1844.83,5.2,6.4,4.2,0,Campeones VIP,1.9904,-0.3062,0.1105
+CLI-10115,Argentina,Deportes,App Móvil,5,32,2,118.17,3.5,25.2,4.1,2,Nuevos / Prometedores,-1.6714,-0.5707,-0.2166
+CLI-11193,Argentina,Deportes,Social Commerce,22,249,7,557.19,1.4,8.5,4.5,1,En Riesgo / Inactivos,-0.2918,1.6426,0.0546
+CLI-10909,Colombia,Moda y Accesorios,Social Commerce,15,35,10,833.61,2.8,5.2,4.4,3,Clientes Leales Activos,0.7382,0.1256,0.0831
+CLI-10606,Colombia,Deportes,Web Desktop,13,40,10,1022.28,3.0,9.0,4.8,3,Clientes Leales Activos,0.8359,0.2681,-0.0406
+CLI-10180,Colombia,Tecnología,App Móvil,19,53,8,587.96,2.2,4.0,4.2,3,Clientes Leales Activos,0.2231,0.3372,0.0855
+CLI-10301,Perú,Deportes,Web Desktop,14,145,6,306.32,3.6,9.7,2.9,1,En Riesgo / Inactivos,-0.6415,1.0121,0.2295
+CLI-10496,Colombia,Deportes,Web Desktop,15,135,9,694.51,1.8,26.9,3.0,1,En Riesgo / Inactivos,0.2286,1.1792,0.144
+CLI-10348,México,Moda y Accesorios,App Móvil,11,48,7,484.65,2.1,22.7,4.1,3,Clientes Leales Activos,0.0044,0.1956,0.0647
+CLI-11046,Colombia,Hogar y Decoración,App Móvil,15,25,8,820.93,3.8,17.0,3.8,3,Clientes Leales Activos,0.5744,-0.1761,-0.1491
+CLI-11005,México,Deportes,Web Desktop,13,193,4,417.43,4.8,3.9,3.2,1,En Riesgo / Inactivos,-0.8898,1.2496,-0.2986
+CLI-10744,Chile,Salud y Belleza,App Móvil,10,52,5,450.9,2.0,3.3,4.9,3,Clientes Leales Activos,-0.3594,0.1814,-0.2057
+CLI-11092,México,Hogar y Decoración,Social Commerce,12,115,6,701.13,1.5,17.4,3.8,1,En Riesgo / Inactivos,-0.115,0.9589,-0.2686
+CLI-10977,Colombia,Hogar y Decoración,Social Commerce,38,1,18,2240.42,4.4,12.9,4.7,0,Campeones VIP,2.5226,-1.5339,-0.0229
+CLI-10517,Chile,Moda y Accesorios,Web Desktop,3,17,2,48.7,1.7,9.9,4.1,2,Nuevos / Prometedores,-1.9664,-1.1625,0.19
+CLI-10372,Colombia,Moda y Accesorios,Social Commerce,40,21,26,3185.9,2.9,11.9,4.7,0,Campeones VIP,2.7561,0.2462,0.2474
+CLI-10045,Chile,Tecnología,Web Desktop,22,231,8,516.19,2.1,13.6,4.5,1,En Riesgo / Inactivos,-0.1897,1.5857,0.2288
+CLI-10476,Colombia,Moda y Accesorios,App Móvil,18,20,12,1969.37,4.5,9.4,5.0,0,Campeones VIP,1.5799,-0.0745,-0.3062
+CLI-10157,Argentina,Tecnología,App Móvil,17,224,7,704.59,1.4,19.5,3.5,1,En Riesgo / Inactivos,-0.1275,1.588,-0.093
+CLI-11057,Chile,Hogar y Decoración,Social Commerce,16,61,11,730.41,3.6,10.5,4.3,3,Clientes Leales Activos,0.6399,0.5588,0.2883
+CLI-10171,Perú,Deportes,Social Commerce,19,45,16,1885.22,3.7,1.2,4.5,0,Campeones VIP,1.698,0.5894,0.0733
+CLI-10016,Colombia,Moda y Accesorios,Social Commerce,27,18,13,722.66,2.3,12.7,4.3,3,Clientes Leales Activos,1.0534,-0.3316,0.4279
+CLI-10511,Colombia,Tecnología,App Móvil,11,50,6,352.64,1.9,16.3,4.4,3,Clientes Leales Activos,-0.3265,0.1407,0.1035
+CLI-10048,México,Hogar y Decoración,App Móvil,23,274,9,592.68,1.9,15.6,2.3,1,En Riesgo / Inactivos,-0.0362,1.7956,0.2737
+CLI-10191,Chile,Moda y Accesorios,Web Desktop,4,28,2,147.51,2.1,8.4,4.1,2,Nuevos / Prometedores,-1.534,-0.6355,-0.3361
+CLI-10546,Perú,Moda y Accesorios,Web Desktop,19,1,15,2865.3,3.6,17.4,4.9,0,Campeones VIP,2.4891,-1.5233,-0.4026
+CLI-10515,Chile,Hogar y Decoración,App Móvil,30,10,17,2606.55,4.5,13.4,4.2,0,Campeones VIP,2.2671,-0.4043,-0.137
+CLI-11000,Argentina,Salud y Belleza,Web Desktop,19,34,9,656.69,2.0,17.3,3.2,3,Clientes Leales Activos,0.4956,0.0357,0.1201
+CLI-10959,Chile,Deportes,Web Desktop,15,240,6,540.88,3.0,18.4,3.6,1,En Riesgo / Inactivos,-0.4429,1.5724,-0.0773
+CLI-10828,Perú,Tecnología,Web Desktop,9,209,2,181.15,2.4,14.2,2.3,1,En Riesgo / Inactivos,-1.8723,1.0706,-0.3587
+CLI-11006,Chile,Hogar y Decoración,Web Desktop,25,176,10,933.4,1.0,12.7,3.3,1,En Riesgo / Inactivos,0.4499,1.4953,0.0811
+CLI-10480,Perú,Hogar y Decoración,Social Commerce,18,176,6,272.59,2.3,27.4,3.1,1,En Riesgo / Inactivos,-0.7509,1.1656,0.3038
+CLI-11139,México,Tecnología,App Móvil,15,125,7,409.49,3.4,31.9,3.6,1,En Riesgo / Inactivos,-0.3027,0.9628,0.2045
+CLI-10283,Argentina,Hogar y Decoración,App Móvil,24,6,13,2512.94,4.3,11.9,4.8,0,Campeones VIP,2.0344,-0.7855,-0.4277
+CLI-11040,Colombia,Tecnología,Web Desktop,10,151,5,437.51,1.9,11.5,3.4,1,En Riesgo / Inactivos,-0.6153,1.0768,-0.1418
+CLI-10797,Colombia,Moda y Accesorios,Web Desktop,24,205,9,978.55,2.3,12.1,1.0,1,En Riesgo / Inactivos,0.3365,1.6211,-0.0509
+CLI-11157,Chile,Hogar y Decoración,Web Desktop,1,16,1,22.91,2.1,10.9,4.3,2,Nuevos / Prometedores,-2.6646,-1.389,0.1183
+CLI-10225,Perú,Hogar y Decoración,App Móvil,14,36,8,636.16,1.0,19.8,3.6,3,Clientes Leales Activos,0.3497,0.0489,0.0221
+CLI-10026,Colombia,Hogar y Decoración,App Móvil,13,50,9,775.37,3.9,14.3,4.1,3,Clientes Leales Activos,0.5151,0.3674,0.0332
+CLI-10282,Colombia,Salud y Belleza,Web Desktop,17,41,8,538.81,1.6,3.9,4.4,3,Clientes Leales Activos,0.226,0.1184,0.1275
+CLI-11160,México,Deportes,Social Commerce,5,15,4,139.44,3.1,2.7,3.8,2,Nuevos / Prometedores,-0.9323,-0.9816,0.1997
+CLI-10437,Colombia,Moda y Accesorios,Social Commerce,3,50,1,44.12,1.0,4.4,3.5,2,Nuevos / Prometedores,-2.6117,-0.4532,-0.1246
+CLI-11178,Colombia,Salud y Belleza,Web Desktop,15,165,6,556.42,2.3,1.1,2.6,1,En Riesgo / Inactivos,-0.3356,1.2345,-0.1119
+CLI-10364,Colombia,Hogar y Decoración,Web Desktop,4,37,2,49.24,1.8,11.9,3.9,2,Nuevos / Prometedores,-2.1126,-0.591,0.2142
+CLI-10229,Colombia,Tecnología,Web Desktop,18,214,8,468.64,2.3,13.8,2.8,1,En Riesgo / Inactivos,-0.2264,1.4973,0.2825
+CLI-10037,Colombia,Tecnología,App Móvil,48,17,26,3544.09,4.0,4.2,4.6,0,Campeones VIP,2.8701,0.1206,0.1629
+CLI-10669,México,Hogar y Decoración,Web Desktop,17,33,9,360.07,2.5,18.1,4.6,3,Clientes Leales Activos,0.1571,-0.0966,0.4746
+CLI-10749,México,Tecnología,Web Desktop,22,166,8,582.69,4.1,3.6,3.6,1,En Riesgo / Inactivos,-0.0393,1.3059,0.1407
+CLI-11191,Chile,Tecnología,Social Commerce,14,192,5,553.37,1.7,38.1,3.6,1,En Riesgo / Inactivos,-0.5379,1.3363,-0.2698
+CLI-10374,Colombia,Tecnología,App Móvil,26,5,17,2687.84,3.3,29.7,4.7,0,Campeones VIP,2.398,-0.8127,-0.1799
+CLI-10469,Colombia,Hogar y Decoración,Social Commerce,5,9,3,85.74,1.7,26.6,4.3,2,Nuevos / Prometedores,-1.3085,-1.4406,0.1937
+CLI-10882,Colombia,Tecnología,Web Desktop,35,13,19,2559.41,4.6,10.8,5.0,0,Campeones VIP,2.3332,-0.2103,0.0128
+CLI-11192,Chile,Moda y Accesorios,Web Desktop,22,55,12,917.38,3.5,25.2,3.7,3,Clientes Leales Activos,0.8903,0.5382,0.2351
+CLI-10687,Argentina,Tecnología,App Móvil,9,41,5,364.1,2.0,20.8,4.3,3,Clientes Leales Activos,-0.4301,-0.0442,-0.0911
+CLI-10032,México,Tecnología,Web Desktop,26,7,18,2845.98,3.6,25.0,4.5,0,Campeones VIP,2.4492,-0.5927,-0.1448
+CLI-10639,Colombia,Deportes,Web Desktop,15,36,7,470.03,2.8,4.1,4.6,3,Clientes Leales Activos,0.0463,-0.0341,0.0713
+CLI-11049,Colombia,Tecnología,Web Desktop,24,11,20,2291.99,3.6,19.4,5.0,0,Campeones VIP,2.3457,-0.332,0.144
+CLI-10194,Argentina,Moda y Accesorios,Web Desktop,10,43,6,477.33,2.2,28.3,4.0,3,Clientes Leales Activos,-0.1244,0.076,-0.0786
+CLI-11116,Chile,Moda y Accesorios,App Móvil,18,5,11,2106.63,2.3,17.1,4.4,0,Campeones VIP,1.7687,-0.9635,-0.4912
+CLI-11124,Colombia,Tecnología,Social Commerce,17,279,4,198.0,1.0,8.4,2.2,1,En Riesgo / Inactivos,-1.3855,1.4633,0.1369
+CLI-10973,Colombia,Deportes,Web Desktop,21,65,10,663.52,3.3,22.6,4.4,3,Clientes Leales Activos,0.4717,0.5718,0.2493
+CLI-10503,Chile,Deportes,App Móvil,3,6,2,134.19,1.3,27.9,3.1,2,Nuevos / Prometedores,-1.3098,-1.6763,-0.3396
+CLI-10915,Colombia,Moda y Accesorios,Social Commerce,16,25,8,525.22,1.7,2.7,4.0,3,Clientes Leales Activos,0.3103,-0.2601,0.1236
+CLI-10999,Colombia,Moda y Accesorios,Web Desktop,8,27,7,244.45,1.9,6.9,4.5,3,Clientes Leales Activos,-0.2574,-0.3656,0.4329
+CLI-11194,México,Moda y Accesorios,App Móvil,39,10,21,2831.62,3.7,12.4,5.0,0,Campeones VIP,2.561,-0.336,0.0499
+CLI-11098,Chile,Hogar y Decoración,App Móvil,5,28,4,146.01,2.0,1.2,3.1,2,Nuevos / Prometedores,-1.0272,-0.5286,0.1987
+CLI-10800,México,Tecnología,App Móvil,15,160,5,554.43,3.1,13.8,3.1,1,En Riesgo / Inactivos,-0.4931,1.1718,-0.2794
+CLI-10579,Argentina,Salud y Belleza,App Móvil,17,32,8,660.26,4.0,25.6,4.2,3,Clientes Leales Activos,0.3954,-0.0338,-0.0051
+CLI-10160,Colombia,Tecnología,Social Commerce,12,33,9,463.84,2.5,7.3,5.0,3,Clientes Leales Activos,0.2997,-0.0512,0.3274
+CLI-10680,Colombia,Hogar y Decoración,Social Commerce,2,3,2,32.94,1.6,28.7,4.5,2,Nuevos / Prometedores,-1.8627,-2.2515,0.3128
+CLI-10956,Chile,Tecnología,App Móvil,17,26,10,869.37,3.7,16.6,4.3,3,Clientes Leales Activos,0.8228,-0.0893,0.0453
+CLI-11141,Colombia,Hogar y Decoración,Web Desktop,11,36,7,534.57,3.4,6.6,4.3,3,Clientes Leales Activos,0.1203,-0.0105,-0.0051
+CLI-10162,México,Hogar y Decoración,Web Desktop,14,238,5,438.57,1.4,14.3,4.0,1,En Riesgo / Inactivos,-0.7239,1.4919,-0.1219
+CLI-10821,Chile,Hogar y Decoración,App Móvil,19,23,15,1561.75,3.9,14.8,4.6,0,Campeones VIP,1.6393,0.0281,0.1012
+CLI-10705,Perú,Salud y Belleza,Social Commerce,4,6,2,54.14,3.6,23.1,3.3,2,Nuevos / Prometedores,-1.7422,-1.8138,0.1067
+CLI-10877,Argentina,Tecnología,Web Desktop,16,126,6,682.9,2.8,6.7,3.1,1,En Riesgo / Inactivos,-0.1518,1.0335,-0.2484
+CLI-10895,Chile,Hogar y Decoración,App Móvil,11,26,9,955.34,2.8,20.1,4.1,3,Clientes Leales Activos,0.7749,-0.0933,-0.1235
+CLI-10913,Chile,Deportes,Web Desktop,7,31,4,392.14,2.2,28.9,3.8,3,Clientes Leales Activos,-0.5212,-0.2851,-0.3406
+CLI-10152,México,Hogar y Decoración,Web Desktop,23,1,18,2123.25,3.5,7.2,4.2,0,Campeones VIP,2.4867,-1.5453,0.0142
+CLI-11001,Colombia,Hogar y Decoración,Web Desktop,13,173,5,471.48,2.5,4.2,2.3,1,En Riesgo / Inactivos,-0.6051,1.2124,-0.1794
+CLI-11156,Argentina,Hogar y Decoración,App Móvil,21,26,17,2288.66,4.3,5.1,4.5,0,Campeones VIP,2.0044,0.2268,-0.0124
+CLI-10509,Colombia,Deportes,Web Desktop,16,126,6,300.31,1.7,10.7,3.1,1,En Riesgo / Inactivos,-0.6195,0.8848,0.2343
+CLI-10111,Colombia,Moda y Accesorios,Web Desktop,29,5,20,2703.03,2.6,15.3,4.9,0,Campeones VIP,2.5838,-0.7729,0.0041
+CLI-10226,Perú,Moda y Accesorios,App Móvil,2,39,1,54.67,1.0,9.5,3.1,2,Nuevos / Prometedores,-2.4642,-0.6176,-0.2335
+CLI-11008,México,Salud y Belleza,Web Desktop,9,38,7,775.2,1.6,13.1,4.6,3,Clientes Leales Activos,0.3286,0.1008,-0.2293
+CLI-10851,México,Moda y Accesorios,Social Commerce,12,196,5,521.23,1.0,20.2,3.8,1,En Riesgo / Inactivos,-0.5775,1.3441,-0.2331
+CLI-10103,México,Salud y Belleza,Social Commerce,13,59,9,570.96,3.7,15.9,3.7,3,Clientes Leales Activos,0.2987,0.4425,0.2271
+CLI-10421,Colombia,Deportes,App Móvil,6,27,3,163.01,3.5,22.7,3.8,2,Nuevos / Prometedores,-1.191,-0.5859,-0.0951
+CLI-10419,Chile,Salud y Belleza,Web Desktop,11,169,3,243.72,3.3,22.1,3.7,1,En Riesgo / Inactivos,-1.3801,0.9871,-0.2346
+CLI-10967,Colombia,Moda y Accesorios,Social Commerce,7,32,4,267.51,2.2,14.2,4.0,2,Nuevos / Prometedores,-0.7377,-0.3281,-0.1224
+CLI-10624,Colombia,Moda y Accesorios,Social Commerce,13,195,4,245.43,1.6,9.0,2.4,1,En Riesgo / Inactivos,-1.1839,1.1663,0.0028
+CLI-10586,Colombia,Hogar y Decoración,App Móvil,30,1,19,3207.2,2.2,22.6,4.6,0,Campeones VIP,2.8281,-1.4432,-0.2131
+CLI-11111,Chile,Salud y Belleza,Web Desktop,20,49,10,542.82,2.4,3.3,4.5,3,Clientes Leales Activos,0.4144,0.3067,0.359
+CLI-10919,Colombia,Hogar y Decoración,Social Commerce,15,3,10,1110.4,2.9,6.1,4.7,0,Campeones VIP,1.3285,-1.3804,-0.1792
+CLI-10672,Colombia,Tecnología,App Móvil,34,10,25,4633.05,3.4,19.3,4.6,0,Campeones VIP,3.109,-0.1831,-0.0998
+CLI-10119,Chile,Deportes,Social Commerce,19,262,7,672.28,2.8,4.3,3.4,1,En Riesgo / Inactivos,-0.1942,1.7254,-0.0567
+CLI-10053,Perú,Salud y Belleza,Social Commerce,3,43,1,79.97,2.1,15.1,4.0,2,Nuevos / Prometedores,-2.3083,-0.4857,-0.4113
+CLI-10151,México,Salud y Belleza,Web Desktop,21,5,13,604.54,2.1,25.6,4.7,0,Campeones VIP,1.1623,-1.1749,0.4953
+CLI-10403,Colombia,Tecnología,Social Commerce,1,1,1,64.85,3.8,12.6,4.0,2,Nuevos / Prometedores,-1.836,-2.6686,-0.4207
+CLI-10207,Argentina,Hogar y Decoración,App Móvil,10,207,3,279.57,1.4,1.6,2.5,1,En Riesgo / Inactivos,-1.3553,1.1952,-0.3013
+CLI-11145,Argentina,Salud y Belleza,Social Commerce,4,19,2,100.4,1.9,16.9,4.6,2,Nuevos / Prometedores,-1.6501,-0.9774,-0.1538
+CLI-10658,Argentina,Deportes,Social Commerce,21,213,8,648.86,2.5,10.0,2.4,1,En Riesgo / Inactivos,-0.0363,1.553,0.0872
+CLI-11107,México,Hogar y Decoración,Web Desktop,14,171,7,766.29,1.1,8.1,4.0,1,En Riesgo / Inactivos,-0.0119,1.3572,-0.1575
+CLI-10232,México,Salud y Belleza,Web Desktop,11,225,2,156.77,2.9,20.9,3.6,1,En Riesgo / Inactivos,-1.9645,1.1152,-0.2786
+CLI-10008,Colombia,Deportes,App Móvil,16,286,3,310.83,2.3,5.0,3.9,1,En Riesgo / Inactivos,-1.3776,1.5154,-0.3453
+CLI-10159,Colombia,Salud y Belleza,Web Desktop,15,186,6,389.66,3.5,9.1,3.7,1,En Riesgo / Inactivos,-0.5676,1.2782,0.1036
+CLI-10036,Colombia,Hogar y Decoración,Social Commerce,12,38,7,779.14,1.9,10.6,5.0,3,Clientes Leales Activos,0.3317,0.1018,-0.2325
+CLI-10452,Colombia,Deportes,Web Desktop,15,18,8,704.62,2.2,9.0,3.7,3,Clientes Leales Activos,0.5452,-0.4409,-0.0665
+CLI-10651,Chile,Salud y Belleza,App Móvil,17,189,8,324.61,3.9,7.7,2.5,1,En Riesgo / Inactivos,-0.4021,1.3179,0.489
+CLI-10253,México,Moda y Accesorios,Social Commerce,6,31,4,285.23,1.9,22.5,3.8,2,Nuevos / Prometedores,-0.6967,-0.341,-0.1594
+CLI-10303,Colombia,Tecnología,Web Desktop,16,178,5,394.83,2.4,22.5,3.3,1,En Riesgo / Inactivos,-0.7124,1.2062,-0.0744
+CLI-10896,Colombia,Moda y Accesorios,Web Desktop,21,25,10,503.33,1.2,14.9,3.9,3,Clientes Leales Activos,0.507,-0.221,0.3777
+CLI-11186,México,Hogar y Decoración,App Móvil,10,205,3,259.26,2.1,14.1,3.4,1,En Riesgo / Inactivos,-1.3936,1.1734,-0.2598
+CLI-10880,México,Deportes,Web Desktop,19,19,12,916.07,1.2,10.1,4.4,3,Clientes Leales Activos,1.1024,-0.2658,0.1947
+CLI-10571,Perú,Tecnología,Social Commerce,5,5,3,114.63,2.2,36.5,4.0,2,Nuevos / Prometedores,-1.0756,-1.7441,0.0306
+CLI-11011,México,Hogar y Decoración,App Móvil,6,23,3,154.76,1.0,1.7,4.0,2,Nuevos / Prometedores,-1.1863,-0.7118,-0.0738
+CLI-10623,México,Hogar y Decoración,App Móvil,12,45,8,707.12,4.2,11.2,3.8,3,Clientes Leales Activos,0.3665,0.242,-0.0336
+CLI-10345,Argentina,Salud y Belleza,Web Desktop,19,214,6,369.44,1.8,9.2,2.0,1,En Riesgo / Inactivos,-0.6314,1.3972,0.1409
+CLI-11041,México,Hogar y Decoración,Web Desktop,4,11,2,57.43,2.4,8.4,2.9,2,Nuevos / Prometedores,-1.8143,-1.4321,0.0982
+CLI-11036,México,Salud y Belleza,Web Desktop,21,35,11,662.62,3.3,11.9,4.2,3,Clientes Leales Activos,0.698,0.1025,0.3256
+CLI-10262,Colombia,Tecnología,App Móvil,24,17,11,1146.62,3.3,10.0,4.4,3,Clientes Leales Activos,1.1717,-0.3187,-0.0461
+CLI-10610,México,Moda y Accesorios,App Móvil,24,34,20,3446.2,3.9,1.2,4.5,0,Campeones VIP,2.4139,0.5556,-0.1038
+CLI-10297,Colombia,Moda y Accesorios,Social Commerce,23,70,11,873.88,1.0,24.5,4.2,3,Clientes Leales Activos,0.7183,0.7059,0.1824
+CLI-10989,Colombia,Deportes,App Móvil,2,1,2,89.68,2.7,3.4,3.0,2,Nuevos / Prometedores,-1.2955,-2.5379,-0.1769
+CLI-10414,Colombia,Deportes,Web Desktop,15,253,6,439.7,2.9,12.6,1.1,1,En Riesgo / Inactivos,-0.5748,1.584,0.0478
+CLI-10150,Colombia,Tecnología,Web Desktop,5,19,4,55.43,1.8,18.2,3.5,2,Nuevos / Prometedores,-1.4169,-0.9575,0.6633
+CLI-10472,México,Moda y Accesorios,App Móvil,18,6,16,2573.8,3.2,26.1,4.3,0,Campeones VIP,2.2744,-0.7329,-0.2131
+CLI-10640,México,Salud y Belleza,App Móvil,30,15,19,3423.68,4.6,15.8,4.6,0,Campeones VIP,2.5082,-0.0498,-0.1893
+CLI-11140,México,Moda y Accesorios,Web Desktop,5,44,2,116.61,2.3,11.6,4.5,2,Nuevos / Prometedores,-1.7429,-0.3276,-0.1972
+CLI-10550,Colombia,Salud y Belleza,Web Desktop,15,234,4,331.13,3.0,14.2,4.5,1,En Riesgo / Inactivos,-1.066,1.3861,-0.1562
+CLI-10928,Colombia,Hogar y Decoración,App Móvil,14,213,4,316.28,4.3,19.1,3.6,1,En Riesgo / Inactivos,-1.0681,1.291,-0.1347
+CLI-10488,Colombia,Salud y Belleza,Social Commerce,5,20,4,255.4,1.9,3.3,3.5,2,Nuevos / Prometedores,-0.6712,-0.6809,-0.1144
+CLI-11091,México,Salud y Belleza,Web Desktop,15,219,5,539.59,1.6,5.4,3.4,1,En Riesgo / Inactivos,-0.5845,1.4525,-0.2485
+CLI-10146,Chile,Hogar y Decoración,App Móvil,23,272,7,725.57,1.3,8.8,3.4,1,En Riesgo / Inactivos,-0.1581,1.7751,-0.1018
+CLI-10402,Colombia,Hogar y Decoración,App Móvil,16,45,10,915.38,2.9,11.3,4.1,3,Clientes Leales Activos,0.7436,0.3385,0.0343
+CLI-10954,Colombia,Deportes,Web Desktop,17,69,7,608.82,4.2,19.9,4.1,3,Clientes Leales Activos,0.059,0.5308,-0.0568
+CLI-11135,México,Tecnología,App Móvil,32,12,17,2412.19,4.1,25.0,4.1,0,Campeones VIP,2.1831,-0.3025,-0.0767
+CLI-10659,Perú,Tecnología,Web Desktop,20,164,7,642.68,3.0,16.8,4.2,1,En Riesgo / Inactivos,-0.1067,1.2862,-0.0514
+CLI-10463,Colombia,Moda y Accesorios,Web Desktop,19,203,9,667.1,1.9,11.3,3.4,1,En Riesgo / Inactivos,0.1074,1.5385,0.1875
+CLI-10186,Chile,Deportes,Social Commerce,5,28,4,113.15,1.0,8.1,3.6,2,Nuevos / Prometedores,-1.1543,-0.5691,0.3298
+CLI-10608,Chile,Moda y Accesorios,App Móvil,8,38,4,196.55,2.3,25.7,4.7,2,Nuevos / Prometedores,-0.9359,-0.2488,0.053
+CLI-10143,México,Salud y Belleza,Web Desktop,10,27,8,615.79,1.0,14.0,4.1,3,Clientes Leales Activos,0.388,-0.1739,0.0308
+CLI-10751,Colombia,Salud y Belleza,App Móvil,7,25,4,157.3,1.7,2.8,4.1,2,Nuevos / Prometedores,-0.9673,-0.6003,0.1554
+CLI-10981,Argentina,Moda y Accesorios,Web Desktop,1,4,1,65.71,1.7,17.4,3.4,2,Nuevos / Prometedores,-1.9823,-2.0916,-0.3975
+CLI-10197,Chile,Hogar y Decoración,App Móvil,2,34,1,24.41,2.3,21.1,3.8,2,Nuevos / Prometedores,-2.7838,-0.8334,0.1198
+CLI-10883,Chile,Tecnología,App Móvil,13,4,10,1542.38,3.3,9.1,5.0,0,Campeones VIP,1.4988,-1.1695,-0.387
+CLI-10279,México,Deportes,App Móvil,7,32,3,103.63,1.6,4.5,4.2,2,Nuevos / Prometedores,-1.4507,-0.5307,0.1447
+CLI-10293,Chile,Tecnología,Social Commerce,20,27,10,282.77,3.3,20.9,3.7,3,Clientes Leales Activos,0.1699,-0.2667,0.713
+CLI-11099,Perú,Hogar y Decoración,Social Commerce,24,37,12,836.64,3.0,12.0,4.3,3,Clientes Leales Activos,0.9167,0.2086,0.277
+CLI-10400,Colombia,Moda y Accesorios,Web Desktop,20,11,14,2363.57,3.5,12.6,4.9,0,Campeones VIP,1.9731,-0.4087,-0.2841
+CLI-10122,Colombia,Deportes,Web Desktop,15,27,10,780.35,1.8,21.8,4.1,3,Clientes Leales Activos,0.75,-0.0822,0.1142
+CLI-10202,México,Tecnología,Web Desktop,26,45,20,2751.46,2.2,13.0,5.0,0,Campeones VIP,2.2005,0.7228,0.0682
+CLI-10835,Chile,Salud y Belleza,Web Desktop,10,49,6,474.56,1.1,17.7,4.7,3,Clientes Leales Activos,-0.155,0.1778,-0.0699
+CLI-10246,México,Tecnología,App Móvil,19,39,11,822.4,2.6,18.6,4.5,3,Clientes Leales Activos,0.8053,0.2268,0.1965
+CLI-11150,Colombia,Hogar y Decoración,App Móvil,19,203,7,659.04,1.8,12.3,1.8,1,En Riesgo / Inactivos,-0.1432,1.4847,-0.0567
+CLI-10384,Colombia,Tecnología,Social Commerce,23,243,9,503.68,2.7,3.8,1.9,1,En Riesgo / Inactivos,-0.1008,1.6528,0.3654
+CLI-10854,México,Hogar y Decoración,App Móvil,15,35,8,947.37,2.2,19.0,4.0,3,Clientes Leales Activos,0.595,0.1035,-0.2263
+CLI-10219,Colombia,Salud y Belleza,Web Desktop,8,56,3,54.45,3.1,18.2,3.7,2,Nuevos / Prometedores,-1.8687,-0.19,0.479
+CLI-10641,México,Salud y Belleza,App Móvil,12,55,9,810.14,2.9,11.9,4.5,3,Clientes Leales Activos,0.5214,0.452,0.0099
+CLI-10001,Chile,Moda y Accesorios,Social Commerce,4,42,2,100.11,3.2,16.5,3.8,2,Nuevos / Prometedores,-1.8079,-0.3877,-0.1221
+CLI-10112,México,Salud y Belleza,App Móvil,5,46,2,57.68,1.8,13.1,5.0,2,Nuevos / Prometedores,-2.0861,-0.3988,0.1492
+CLI-10698,Colombia,Moda y Accesorios,Social Commerce,39,13,18,2501.25,3.5,21.3,4.8,0,Campeones VIP,2.2571,-0.2281,-0.0336
+CLI-10951,México,Tecnología,App Móvil,9,110,5,342.08,2.3,26.8,3.5,1,En Riesgo / Inactivos,-0.6794,0.7549,-0.0138
+CLI-11089,Chile,Moda y Accesorios,App Móvil,9,54,7,502.97,4.1,9.0,4.2,3,Clientes Leales Activos,0.0008,0.2963,0.0475
+CLI-10441,México,Salud y Belleza,Social Commerce,6,21,3,186.6,2.6,28.2,4.1,2,Nuevos / Prometedores,-1.0729,-0.7468,-0.1764
+CLI-10663,Colombia,Hogar y Decoración,Web Desktop,10,27,8,505.65,2.5,5.7,3.9,3,Clientes Leales Activos,0.2734,-0.2103,0.1491
+CLI-11106,Argentina,Moda y Accesorios,App Móvil,19,9,9,533.07,3.2,5.5,3.8,3,Clientes Leales Activos,0.6192,-0.93,0.1984
+CLI-10317,Argentina,Moda y Accesorios,App Móvil,22,5,15,2062.83,5.1,5.2,4.1,0,Campeones VIP,2.0826,-0.8985,-0.1376
+CLI-10648,Perú,Salud y Belleza,Social Commerce,4,34,3,138.86,2.9,29.8,4.6,2,Nuevos / Prometedores,-1.3181,-0.4387,-0.0024
+CLI-10709,México,Deportes,Web Desktop,14,176,5,355.08,3.2,14.3,3.6,1,En Riesgo / Inactivos,-0.7689,1.1771,-0.0138
+CLI-10972,Argentina,Tecnología,Web Desktop,12,157,5,572.07,2.1,15.0,3.5,1,En Riesgo / Inactivos,-0.4703,1.1606,-0.2991
+CLI-10627,Colombia,Moda y Accesorios,App Móvil,13,215,5,504.64,2.6,5.8,3.0,1,En Riesgo / Inactivos,-0.6187,1.4232,-0.2095
+CLI-10632,México,Hogar y Decoración,Web Desktop,17,31,11,886.48,1.5,18.9,4.7,3,Clientes Leales Activos,0.8973,0.0661,0.1404
+CLI-11182,Colombia,Moda y Accesorios,Web Desktop,14,145,5,553.42,2.5,10.5,2.9,1,En Riesgo / Inactivos,-0.4708,1.0836,-0.2829
+CLI-11117,Perú,Salud y Belleza,Social Commerce,5,25,3,65.57,3.6,21.9,2.6,2,Nuevos / Prometedores,-1.6192,-0.7835,0.3594
+CLI-10795,Colombia,Moda y Accesorios,App Móvil,2,31,1,53.19,1.2,2.8,3.2,2,Nuevos / Prometedores,-2.4302,-0.7968,-0.2297
+CLI-10645,Perú,Tecnología,Web Desktop,4,47,2,65.01,2.7,5.1,3.8,2,Nuevos / Prometedores,-2.0357,-0.3644,0.0934
+CLI-11012,México,Hogar y Decoración,Web Desktop,5,40,3,118.87,2.6,3.6,3.9,2,Nuevos / Prometedores,-1.4287,-0.3385,0.084
+CLI-10556,Colombia,Moda y Accesorios,Web Desktop,17,18,13,2620.44,2.4,2.4,4.4,0,Campeones VIP,1.8757,-0.0701,-0.4209
+CLI-10681,Colombia,Deportes,Web Desktop,11,39,8,401.43,2.2,25.4,4.0,3,Clientes Leales Activos,0.0683,0.0262,0.2989
+CLI-10577,Colombia,Moda y Accesorios,App Móvil,7,51,4,89.35,1.5,8.6,4.1,2,Nuevos / Prometedores,-1.3913,-0.1435,0.4718
+CLI-10524,Colombia,Moda y Accesorios,Social Commerce,2,51,1,33.49,2.9,10.2,3.5,2,Nuevos / Prometedores,-2.7355,-0.4755,-0.0004
+CLI-11059,Colombia,Deportes,Web Desktop,23,180,10,907.41,1.7,18.1,3.2,1,En Riesgo / Inactivos,0.4273,1.5101,0.1
+CLI-10540,Chile,Tecnología,Web Desktop,5,16,4,199.24,1.4,21.1,4.0,2,Nuevos / Prometedores,-0.7612,-0.8791,0.0132
+CLI-10748,Chile,Moda y Accesorios,Social Commerce,3,47,1,14.53,2.5,1.0,3.9,2,Nuevos / Prometedores,-3.0548,-0.6473,0.3437
+CLI-10484,México,Hogar y Decoración,Web Desktop,20,145,11,844.77,2.3,3.1,2.9,1,En Riesgo / Inactivos,0.5324,1.3229,0.2357
+CLI-10095,Colombia,Moda y Accesorios,App Móvil,23,22,13,869.21,2.4,5.8,4.4,3,Clientes Leales Activos,1.1269,-0.1535,0.3203
+CLI-11020,Perú,Tecnología,Web Desktop,11,238,2,141.06,2.9,22.6,2.5,1,En Riesgo / Inactivos,-2.0318,1.1503,-0.2208
+CLI-10563,Colombia,Salud y Belleza,Web Desktop,30,9,14,1898.34,4.6,5.4,5.0,0,Campeones VIP,1.8609,-0.5835,-0.1399
+CLI-10742,México,Deportes,App Móvil,16,183,7,487.73,2.3,5.5,2.1,1,En Riesgo / Inactivos,-0.2934,1.3342,0.1194
+CLI-10863,Colombia,Salud y Belleza,Social Commerce,15,60,11,833.77,2.0,21.4,4.6,3,Clientes Leales Activos,0.7231,0.5708,0.2054
+CLI-10891,Chile,Salud y Belleza,Web Desktop,8,34,4,152.47,3.0,11.5,4.3,2,Nuevos / Prometedores,-1.044,-0.3756,0.1835
+CLI-11038,Colombia,Hogar y Decoración,App Móvil,34,14,16,2046.37,3.1,13.1,5.0,0,Campeones VIP,1.979,-0.2487,-0.0267
+CLI-10206,México,Hogar y Decoración,App Móvil,30,2,16,2945.72,4.0,13.7,5.0,0,Campeones VIP,2.5127,-1.2538,-0.3368
+CLI-10392,México,Moda y Accesorios,Web Desktop,19,22,12,1135.81,2.4,2.2,4.9,3,Clientes Leales Activos,1.2077,-0.1188,0.0628
+CLI-10794,México,Salud y Belleza,Web Desktop,32,7,19,3901.57,4.4,8.9,4.8,0,Campeones VIP,2.73,-0.5099,-0.3095
+CLI-10870,Perú,Deportes,App Móvil,11,44,6,434.44,2.9,3.0,4.5,3,Clientes Leales Activos,-0.1828,0.0769,-0.0224
+CLI-10397,Chile,Hogar y Decoración,App Móvil,10,42,6,356.18,1.1,5.4,3.9,3,Clientes Leales Activos,-0.2845,0.0051,0.0907
+CLI-10766,México,Moda y Accesorios,Web Desktop,12,110,5,465.43,3.5,22.1,3.9,1,En Riesgo / Inactivos,-0.5064,0.8099,-0.1924
+CLI-11110,Chile,Hogar y Decoración,Web Desktop,6,46,3,157.06,2.3,13.4,4.4,2,Nuevos / Prometedores,-1.3179,-0.1848,-0.0547
+CLI-11028,Perú,Tecnología,App Móvil,5,40,4,318.15,2.4,33.2,4.5,3,Clientes Leales Activos,-0.6888,-0.1272,-0.2109
+CLI-10642,Perú,Deportes,App Móvil,10,12,7,451.0,1.5,13.6,4.6,3,Clientes Leales Activos,0.2308,-0.8267,0.0553
+CLI-10612,Chile,Moda y Accesorios,Web Desktop,12,180,5,409.04,2.9,12.2,3.7,1,En Riesgo / Inactivos,-0.6952,1.2226,-0.0944
+CLI-10960,México,Hogar y Decoración,Web Desktop,14,9,11,1099.91,3.3,17.5,5.0,0,Campeones VIP,1.2574,-0.7485,-0.0409
+CLI-10725,Perú,Deportes,Social Commerce,5,1,3,162.53,1.9,9.4,3.1,2,Nuevos / Prometedores,-0.7161,-2.3839,-0.1859
+CLI-10683,México,Hogar y Decoración,App Móvil,18,255,5,436.13,1.6,18.9,2.9,1,En Riesgo / Inactivos,-0.7441,1.5554,-0.1153
+CLI-10098,México,Tecnología,App Móvil,20,1,17,1741.83,4.1,2.5,4.8,0,Campeones VIP,2.2925,-1.6004,0.0835
+CLI-10804,México,Deportes,Web Desktop,11,33,8,773.25,1.0,13.3,4.2,3,Clientes Leales Activos,0.4835,0.0195,-0.1012
+CLI-10406,Colombia,Moda y Accesorios,App Móvil,11,24,7,617.36,3.2,10.5,3.9,3,Clientes Leales Activos,0.2846,-0.287,-0.1073
+CLI-10502,México,Deportes,Web Desktop,14,38,9,702.26,2.0,9.5,3.5,3,Clientes Leales Activos,0.5128,0.1336,0.0834
+CLI-11071,Colombia,Deportes,Web Desktop,17,35,10,476.16,2.2,10.7,4.9,3,Clientes Leales Activos,0.4084,0.0207,0.4235
+CLI-11056,Argentina,Tecnología,Web Desktop,16,148,6,406.8,2.1,8.6,2.5,1,En Riesgo / Inactivos,-0.489,1.0803,0.0681
+CLI-10929,México,Hogar y Decoración,App Móvil,15,58,7,423.65,2.6,9.2,4.5,3,Clientes Leales Activos,-0.1123,0.3227,0.1515
+CLI-10779,Colombia,Moda y Accesorios,Web Desktop,9,178,3,264.74,2.6,6.0,2.6,1,En Riesgo / Inactivos,-1.3482,1.0481,-0.278
+CLI-10200,Colombia,Tecnología,Social Commerce,14,269,3,208.37,3.0,4.9,4.2,1,En Riesgo / Inactivos,-1.5766,1.3893,-0.1271
+CLI-10134,Argentina,Deportes,App Móvil,2,1,2,118.67,3.0,13.0,3.0,2,Nuevos / Prometedores,-1.1593,-2.4946,-0.3176
+CLI-11051,Colombia,Deportes,Web Desktop,19,155,8,678.56,1.8,30.4,3.3,1,En Riesgo / Inactivos,0.0667,1.2729,0.045
+CLI-10040,Colombia,Hogar y Decoración,Web Desktop,26,5,13,1204.65,3.6,2.8,4.6,0,Campeones VIP,1.5813,-1.0416,0.0629
+CLI-11017,Colombia,Hogar y Decoración,App Móvil,15,130,7,689.34,3.0,11.2,3.4,1,En Riesgo / Inactivos,-0.0105,1.093,-0.1048
+CLI-10230,Colombia,Salud y Belleza,App Móvil,6,5,3,133.63,3.9,12.3,4.1,2,Nuevos / Prometedores,-0.9995,-1.7199,-0.048
+CLI-10378,Colombia,Deportes,App Móvil,5,28,2,20.17,2.9,6.9,3.8,2,Nuevos / Prometedores,-2.4342,-0.9218,0.593
+CLI-10288,México,Moda y Accesorios,App Móvil,29,30,13,1207.97,2.8,4.1,4.1,3,Clientes Leales Activos,1.2701,0.1394,0.1217
+CLI-10418,México,Tecnología,Social Commerce,22,281,6,450.86,2.3,5.5,3.3,1,En Riesgo / Inactivos,-0.5868,1.6874,0.0382
+CLI-10391,Colombia,Deportes,Social Commerce,17,19,10,746.5,2.8,20.6,4.7,3,Clientes Leales Activos,0.7908,-0.345,0.1286
+CLI-10592,Perú,Hogar y Decoración,Web Desktop,16,26,11,1225.53,4.6,4.5,3.9,3,Clientes Leales Activos,1.1328,-0.001,-0.0736
+CLI-11086,Argentina,Tecnología,Web Desktop,9,144,4,336.83,3.4,3.8,2.1,1,En Riesgo / Inactivos,-0.9397,0.9479,-0.1886
+CLI-10647,México,Hogar y Decoración,App Móvil,15,121,9,594.27,1.0,5.8,2.3,1,En Riesgo / Inactivos,0.162,1.054,0.234
+CLI-10520,Perú,Deportes,Web Desktop,12,211,3,257.12,1.1,6.4,2.6,1,En Riesgo / Inactivos,-1.4051,1.1985,-0.2538
+CLI-10064,Chile,Moda y Accesorios,App Móvil,16,21,9,354.81,3.3,19.7,4.1,3,Clientes Leales Activos,0.2372,-0.4326,0.4659
+CLI-10014,Colombia,Moda y Accesorios,Web Desktop,21,37,10,750.18,3.4,4.9,4.6,3,Clientes Leales Activos,0.6634,0.148,0.1509
+CLI-11064,Argentina,Hogar y Decoración,Web Desktop,16,36,9,576.25,1.3,14.4,4.9,3,Clientes Leales Activos,0.4073,0.0549,0.2016
+CLI-10492,México,Moda y Accesorios,Web Desktop,9,60,5,523.14,2.0,23.0,3.7,3,Clientes Leales Activos,-0.3048,0.3237,-0.2877
+CLI-10379,México,Tecnología,Social Commerce,8,24,6,294.86,2.1,1.1,4.2,3,Clientes Leales Activos,-0.2765,-0.4503,0.1762
+CLI-10187,México,Moda y Accesorios,App Móvil,27,240,10,923.81,4.2,8.6,2.5,1,En Riesgo / Inactivos,0.3681,1.7782,0.1023
+CLI-10763,Perú,Hogar y Decoración,Web Desktop,14,192,7,936.75,1.6,12.3,3.2,1,En Riesgo / Inactivos,0.0822,1.5011,-0.278
+CLI-10216,Colombia,Deportes,Social Commerce,21,36,13,806.12,3.5,17.3,5.0,3,Clientes Leales Activos,0.9841,0.1983,0.3863
+CLI-10791,México,Tecnología,Social Commerce,12,193,4,322.9,1.5,17.7,4.2,1,En Riesgo / Inactivos,-1.0328,1.2041,-0.151
+CLI-11076,México,Deportes,App Móvil,18,50,8,458.11,3.5,11.0,3.9,3,Clientes Leales Activos,0.0914,0.2449,0.2317
+CLI-10878,México,Tecnología,App Móvil,27,17,15,2218.96,4.1,21.0,5.0,0,Campeones VIP,1.9273,-0.1132,-0.1483
+CLI-10337,México,Moda y Accesorios,Web Desktop,11,167,4,348.96,2.6,12.0,4.0,1,En Riesgo / Inactivos,-0.9552,1.0866,-0.202
+CLI-10719,México,Deportes,Social Commerce,9,177,2,128.78,2.0,9.4,2.2,1,En Riesgo / Inactivos,-2.0053,0.8638,-0.1876
+CLI-10295,Perú,Tecnología,App Móvil,18,186,6,690.56,2.0,17.7,3.5,1,En Riesgo / Inactivos,-0.2373,1.3833,-0.2374
+CLI-11016,Colombia,Deportes,App Móvil,12,54,7,619.49,3.0,19.6,4.2,3,Clientes Leales Activos,0.122,0.3348,-0.0775
+CLI-10455,Colombia,Moda y Accesorios,Social Commerce,21,39,10,802.22,1.0,16.4,4.6,3,Clientes Leales Activos,0.6929,0.2014,0.1113
+CLI-10815,Chile,Tecnología,Social Commerce,8,13,7,674.18,1.4,3.3,3.7,3,Clientes Leales Activos,0.4502,-0.6993,-0.183
+CLI-10269,Perú,Moda y Accesorios,Web Desktop,25,45,13,1103.97,2.1,3.2,4.2,3,Clientes Leales Activos,1.1312,0.4329,0.196
+CLI-10995,Chile,Tecnología,Web Desktop,41,7,21,3669.95,5.0,13.7,5.0,0,Campeones VIP,2.8,-0.4996,-0.1476
+CLI-10201,Chile,Tecnología,App Móvil,32,10,21,3311.66,3.2,17.0,5.0,0,Campeones VIP,2.6694,-0.3016,-0.0619
+CLI-10161,Colombia,Salud y Belleza,Social Commerce,8,180,2,193.04,2.8,4.8,3.1,1,En Riesgo / Inactivos,-1.8031,0.9447,-0.3997
+CLI-10729,Argentina,Tecnología,Social Commerce,33,15,16,2843.14,2.6,5.7,4.8,0,Campeones VIP,2.1887,-0.1312,-0.2535
+CLI-10401,Chile,Salud y Belleza,Web Desktop,6,52,3,140.83,3.8,14.9,4.8,2,Nuevos / Prometedores,-1.3989,-0.1051,0.0073
+CLI-10702,Chile,Tecnología,Web Desktop,22,31,11,896.73,1.0,32.6,4.6,3,Clientes Leales Activos,0.9043,0.0683,0.1332
+CLI-11129,Chile,Hogar y Decoración,Web Desktop,9,39,5,355.0,2.5,19.3,4.0,3,Clientes Leales Activos,-0.4339,-0.0875,-0.0786
+CLI-10565,Chile,Deportes,Web Desktop,17,152,6,371.73,3.2,14.1,3.5,1,En Riesgo / Inactivos,-0.5458,1.088,0.1214
+CLI-11021,Perú,Moda y Accesorios,App Móvil,13,26,8,639.82,2.1,9.9,4.0,3,Clientes Leales Activos,0.4179,-0.1946,0.0061
+CLI-11025,México,Tecnología,Social Commerce,9,50,7,436.56,1.7,27.1,5.0,3,Clientes Leales Activos,-0.0637,0.2091,0.1279
+CLI-11104,Colombia,Hogar y Decoración,Social Commerce,4,18,3,111.68,2.2,13.8,3.5,2,Nuevos / Prometedores,-1.303,-0.9385,0.0854
+CLI-10205,México,Hogar y Decoración,App Móvil,32,9,25,3335.51,2.1,11.4,4.5,0,Campeones VIP,2.8934,-0.3241,0.1376
+CLI-10034,Perú,Tecnología,App Móvil,5,20,3,107.09,2.5,5.2,2.3,2,Nuevos / Prometedores,-1.3433,-0.8706,0.1104
+CLI-10775,Chile,Tecnología,Web Desktop,42,45,20,2124.55,4.6,15.9,4.4,0,Campeones VIP,2.0258,0.6673,0.2486
+CLI-10508,Colombia,Tecnología,Web Desktop,1,11,1,64.4,2.4,25.8,3.6,2,Nuevos / Prometedores,-2.1498,-1.4977,-0.3572
+CLI-11195,Colombia,Salud y Belleza,Social Commerce,7,29,3,110.05,2.2,10.1,3.3,2,Nuevos / Prometedores,-1.4018,-0.5953,0.1106
+CLI-10091,Perú,Hogar y Decoración,Web Desktop,11,217,3,340.11,1.7,12.6,3.0,1,En Riesgo / Inactivos,-1.2596,1.2728,-0.4097
+CLI-10897,Chile,Deportes,Web Desktop,3,30,2,63.8,1.3,4.1,3.4,2,Nuevos / Prometedores,-1.9527,-0.7128,0.0846
+CLI-10564,Colombia,Moda y Accesorios,App Móvil,19,32,9,982.15,2.9,15.3,3.8,3,Clientes Leales Activos,0.7508,0.067,-0.1331
+CLI-10776,Perú,Salud y Belleza,Social Commerce,11,14,9,796.51,2.9,14.3,4.2,3,Clientes Leales Activos,0.7801,-0.5662,-0.0317
+CLI-10241,Colombia,Moda y Accesorios,App Móvil,3,39,2,142.3,4.6,31.7,4.1,2,Nuevos / Prometedores,-1.6188,-0.3899,-0.3045
+CLI-10013,Colombia,Moda y Accesorios,Social Commerce,19,54,8,572.78,2.3,8.0,4.5,3,Clientes Leales Activos,0.2039,0.3473,0.102
+CLI-10315,Colombia,Moda y Accesorios,Web Desktop,19,207,6,506.37,2.5,12.0,2.7,1,En Riesgo / Inactivos,-0.4447,1.4234,-0.045
+CLI-10600,Colombia,Tecnología,App Móvil,41,21,23,2161.22,3.5,26.0,4.6,0,Campeones VIP,2.3489,0.1319,0.3726
+CLI-10387,Colombia,Tecnología,App Móvil,13,28,10,1287.75,2.6,29.6,4.5,3,Clientes Leales Activos,1.0523,0.0431,-0.2037
+CLI-10166,Perú,Moda y Accesorios,Web Desktop,11,33,7,364.8,2.7,9.4,4.3,3,Clientes Leales Activos,-0.0791,-0.1458,0.2154
+CLI-10840,Chile,Tecnología,App Móvil,23,1,11,1235.23,2.2,3.4,5.0,0,Campeones VIP,1.6068,-1.7691,-0.1696
+CLI-10020,México,Hogar y Decoración,Social Commerce,11,188,4,254.92,3.2,4.1,2.4,1,En Riesgo / Inactivos,-1.1548,1.1394,-0.0198
+CLI-10646,México,Moda y Accesorios,Social Commerce,14,178,5,170.58,3.0,9.0,3.0,1,En Riesgo / Inactivos,-1.1632,1.0628,0.3909
+CLI-11154,Chile,Deportes,Web Desktop,17,199,5,555.27,3.4,14.2,2.1,1,En Riesgo / Inactivos,-0.5446,1.3697,-0.2702
+CLI-10831,México,Hogar y Decoración,Web Desktop,18,72,9,524.62,1.0,6.0,4.7,3,Clientes Leales Activos,0.2064,0.5899,0.2862
+CLI-10562,Colombia,Deportes,App Móvil,25,31,14,2963.94,2.2,4.7,4.6,0,Campeones VIP,1.9343,0.369,-0.406
+CLI-11181,Colombia,Moda y Accesorios,App Móvil,13,47,6,325.27,3.1,12.5,4.3,3,Clientes Leales Activos,-0.3581,0.0775,0.147
+CLI-10686,Colombia,Moda y Accesorios,App Móvil,12,256,3,283.85,2.3,3.6,3.4,1,En Riesgo / Inactivos,-1.3993,1.3951,-0.2997
+CLI-10957,Perú,Moda y Accesorios,Social Commerce,37,10,21,3279.2,2.4,14.3,4.7,0,Campeones VIP,2.6626,-0.3038,-0.0549
+CLI-10189,Chile,Deportes,Web Desktop,20,19,12,679.49,2.6,7.5,4.9,3,Clientes Leales Activos,0.9223,-0.323,0.3806
+CLI-10975,Perú,Deportes,Web Desktop,14,19,11,730.1,1.0,20.5,4.3,3,Clientes Leales Activos,0.8748,-0.3286,0.243
+CLI-10699,México,Moda y Accesorios,App Móvil,12,26,9,758.37,1.3,17.2,4.6,3,Clientes Leales Activos,0.6346,-0.1379,0.0213
+CLI-10510,México,Salud y Belleza,Web Desktop,6,112,2,241.82,2.0,12.8,3.6,1,En Riesgo / Inactivos,-1.573,0.562,-0.5438
+CLI-11082,Colombia,Salud y Belleza,App Móvil,22,35,10,881.11,1.7,9.3,4.2,3,Clientes Leales Activos,0.7719,0.1363,0.0483
+CLI-10474,Argentina,Tecnología,App Móvil,11,168,5,366.64,4.1,18.3,4.5,1,En Riesgo / Inactivos,-0.74,1.1408,-0.0343
+CLI-10856,México,Moda y Accesorios,Social Commerce,30,11,18,2559.71,4.3,5.2,4.5,0,Campeones VIP,2.3019,-0.3333,-0.0555
+CLI-10747,México,Moda y Accesorios,App Móvil,8,172,2,182.83,3.3,17.0,2.3,1,En Riesgo / Inactivos,-1.8204,0.8946,-0.3727
+CLI-10252,México,Moda y Accesorios,Web Desktop,8,26,4,185.04,1.7,8.3,4.1,2,Nuevos / Prometedores,-0.8915,-0.5449,0.0707
+CLI-10021,Chile,Tecnología,App Móvil,23,3,11,2097.06,3.8,18.6,4.8,0,Campeones VIP,1.8358,-1.2294,-0.5017
+CLI-10459,Colombia,Tecnología,Web Desktop,34,3,22,3057.4,3.4,14.2,4.9,0,Campeones VIP,2.8473,-0.9879,0.0155
+CLI-11184,México,Hogar y Decoración,Web Desktop,47,1,26,3711.55,2.4,20.8,4.9,0,Campeones VIP,3.2909,-1.3343,0.0541
+CLI-10276,Colombia,Tecnología,Social Commerce,3,45,1,44.76,3.3,2.4,3.6,2,Nuevos / Prometedores,-2.5833,-0.5345,-0.1355
+CLI-10955,México,Salud y Belleza,Social Commerce,16,60,8,638.58,1.6,15.1,3.4,3,Clientes Leales Activos,0.2451,0.4525,0.0405
+CLI-10385,México,Moda y Accesorios,Web Desktop,3,2,3,107.74,2.1,34.3,2.9,2,Nuevos / Prometedores,-0.9875,-2.2008,0.039
+CLI-10805,México,Deportes,Web Desktop,15,204,8,728.74,2.0,16.7,3.7,1,En Riesgo / Inactivos,0.0432,1.5353,0.0139
+CLI-10343,México,Salud y Belleza,App Móvil,20,41,14,1268.85,1.5,7.0,4.5,3,Clientes Leales Activos,1.3169,0.4046,0.1837
+CLI-10769,Perú,Moda y Accesorios,Social Commerce,5,1,4,140.69,1.8,20.6,4.5,2,Nuevos / Prometedores,-0.5624,-2.3591,0.1243
+CLI-10130,Colombia,Hogar y Decoración,App Móvil,14,55,7,391.81,1.0,16.1,4.0,3,Clientes Leales Activos,-0.1449,0.2659,0.1947
+CLI-10871,Chile,Salud y Belleza,App Móvil,19,31,10,813.46,2.3,26.5,4.8,3,Clientes Leales Activos,0.7478,0.0289,0.0936
+CLI-11123,Argentina,Moda y Accesorios,App Móvil,4,11,2,56.73,3.3,16.1,3.6,2,Nuevos / Prometedores,-1.8199,-1.4339,0.104
+CLI-10087,Colombia,Tecnología,Web Desktop,13,110,5,449.87,2.4,8.6,2.4,1,En Riesgo / Inactivos,-0.5258,0.8038,-0.1724
+CLI-10330,Perú,Tecnología,App Móvil,16,20,8,640.34,2.5,9.1,4.3,3,Clientes Leales Activos,0.4687,-0.3845,-0.0042
+CLI-10466,México,Hogar y Decoración,App Móvil,13,41,10,474.17,1.6,16.8,4.0,3,Clientes Leales Activos,0.3737,0.1419,0.4322
+CLI-10121,Colombia,Moda y Accesorios,Social Commerce,3,1,3,89.35,2.0,25.4,3.9,2,Nuevos / Prometedores,-1.0122,-2.4781,0.1197
+CLI-11044,Perú,Deportes,App Móvil,3,1,2,62.46,3.0,16.8,2.8,2,Nuevos / Prometedores,-1.4653,-2.5919,-0.0016
+CLI-11095,Colombia,Tecnología,Web Desktop,23,5,21,2462.74,3.6,13.4,4.6,0,Campeones VIP,2.5759,-0.7813,0.1268
+CLI-11130,Chile,Tecnología,App Móvil,11,213,4,425.6,1.0,25.6,2.9,1,En Riesgo / Inactivos,-0.9028,1.3435,-0.3053
+CLI-10860,Chile,Hogar y Decoración,App Móvil,3,16,2,64.24,2.1,10.4,3.9,2,Nuevos / Prometedores,-1.8296,-1.1646,0.0581
+CLI-11126,Perú,Tecnología,App Móvil,27,3,21,2700.49,3.7,5.8,5.0,0,Campeones VIP,2.7088,-1.0263,0.0485

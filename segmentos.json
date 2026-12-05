@@ -1,0 +1,26 @@
+{
+  "0": {
+    "etiqueta": "Campeones VIP",
+    "descripcion": "Clientes con ~29 meses de antigüedad, 17.6 pedidos en promedio y un gasto acumulado de $2,567 USD. Su última compra fue hace ~13 días y su satisfacción promedio es 4.66/5. Representan el 18.7 % de los clientes y el 57.4 % de los ingresos. Canal predominante: App Móvil (58 %); categoría predominante: Tecnología (37 %); país con más clientes: Colombia (38 %).",
+    "oferta": "Programa VIP con beneficios exclusivos: acceso anticipado a lanzamientos y preventas, envío gratis y atención prioritaria, cashback o puntos dobles y regalos por aniversario. Programa de referidos con recompensa y comunicación personalizada por la categoría que más compran. Objetivo: retenerlos y aumentar su gasto sin recurrir a grandes descuentos.",
+    "color": "#1B4679"
+  },
+  "1": {
+    "etiqueta": "En Riesgo / Inactivos",
+    "descripcion": "Clientes con ~15 meses de antigüedad, 5.6 pedidos en promedio y un gasto acumulado de $469 USD. Su última compra fue hace ~192 días y su satisfacción promedio es 3.20/5. Representan el 25.3 % de los clientes y el 14.2 % de los ingresos. Canal predominante: Web Desktop (54 %); categoría predominante: Moda y Accesorios (26 %); país con más clientes: Colombia (35 %).",
+    "oferta": "Campaña de reactivación (win-back): mensaje personalizado con cupón de tiempo limitado, recordatorio de productos vistos y de su categoría favorita. Antes de ofrecer descuento, encuesta breve de satisfacción y gestión de los motivos de insatisfacción (servicio al cliente). Objetivo: recuperar clientes con historial valioso antes de que se pierdan definitivamente.",
+    "color": "#D9603B"
+  },
+  "2": {
+    "etiqueta": "Nuevos / Prometedores",
+    "descripcion": "Clientes con ~4 meses de antigüedad, 2.5 pedidos en promedio y un gasto acumulado de $106 USD. Su última compra fue hace ~26 días y su satisfacción promedio es 3.87/5. Representan el 24.9 % de los clientes y el 3.2 % de los ingresos. Canal predominante: Social Commerce (43 %); categoría predominante: Moda y Accesorios (36 %); país con más clientes: Colombia (34 %).",
+    "oferta": "Programa de bienvenida y onboarding: cupón de segunda compra con vigencia de 30 días, paquetes de entrada de bajo costo y contenido de producto en su canal habitual. Seguimiento automático después de la primera y la segunda compra. Objetivo: lograr la recompra temprana, que es lo que define si el cliente se queda.",
+    "color": "#E9C46A"
+  },
+  "3": {
+    "etiqueta": "Clientes Leales Activos",
+    "descripcion": "Clientes con ~15 meses de antigüedad, 8.9 pedidos en promedio y un gasto acumulado de $683 USD. Su última compra fue hace ~36 días y su satisfacción promedio es 4.22/5. Representan el 31.0 % de los clientes y el 25.3 % de los ingresos. Canal predominante: App Móvil (42 %); categoría predominante: Moda y Accesorios (28 %); país con más clientes: Colombia (33 %).",
+    "oferta": "Programa de puntos escalonado con una meta visible para subir a VIP (por ejemplo, 'te faltan 3 compras'). Paquetes (bundles) y venta cruzada en su categoría favorita, descuentos por volumen y envío gratis a partir de un monto. Objetivo: aumentar frecuencia y ticket promedio para convertirlos en VIP.",
+    "color": "#2A9D8F"
+  }
+}
